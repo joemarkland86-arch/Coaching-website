@@ -179,6 +179,13 @@
     .jm .split .lines { margin-top: 8px; }
     .jm .split .btn { margin-top: 36px; }
     @media (max-width: 800px) { .jm .lines li { font-size: 17px; padding: 18px 0; } }
+    .jm .disc-ways .offers { align-items: start; }
+    .jm .disc-ways .offer h3 { margin: 0; }
+    .jm .disc-ways .price { margin-top: 18px; }
+    .jm .disc-question { border-left: 2px solid var(--amber); padding-left: 20px; margin: 4px 0 18px; font: italic 24px/1.35 'Instrument Serif', Georgia, serif; color: var(--ink); }
+    .jm .disc-action { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+    .jm .disc-action .after-offers { margin: 0; }
+    @media (max-width: 800px) { .jm .disc-question { font-size: 21px; } .jm .disc-ways .price { font-size: 48px; } }
   </style>
 </head>
 <body>
@@ -204,36 +211,6 @@
 
     <section class="wrap section after-hero split">
       <div>
-        <h2>What you get</h2>
-      </div>
-      <div>
-        <ul class="lines">
-          <li>An online questionnaire that takes about 10 to 12 minutes.</li>
-          <li>A personal DISC report that's yours to keep.</li>
-          <li>Three graphs in your report. One looks at how you adapt to what you think others expect of you. Another looks at how you tend to respond under pressure. The third looks at how you see yourself.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="about section">
-      <div class="wrap">
-        <h2>Two ways to have it</h2>
-        <div class="offers">
-          <article class="offer">
-            <h3>On its own, £75</h3>
-            <p>You get the questionnaire and your personal report. You can read it in your own time.</p>
-          </article>
-          <article class="offer">
-            <h3>With coaching, an extra £75</h3>
-            <p>A <a href="/#sessions">Career Coaching Session</a> with a DISC profile is £200 in total. Six coaching sessions with a DISC profile come to £675. We can look at your report together during one of your booked sessions. A question I'd ask is, "Where does that fit with your experience, and where does it miss the mark?" You decide what's worth talking about.</p>
-          </article>
-        </div>
-        <p class="after-offers">You don't need a DISC profile to work with me.</p>
-      </div>
-    </section>
-
-    <section class="wrap section split">
-      <div>
         <h2>When it can help</h2>
       </div>
       <div>
@@ -241,6 +218,19 @@
           <li>You keep clashing with a manager or colleague and can't work out why.</li>
           <li>Your role asks you to work in a way that doesn't come naturally, and it's wearing you down.</li>
           <li>You're weighing up a move and want to understand what helps you work at your best.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section split" style="padding-top:0">
+      <div>
+        <h2>What you get</h2>
+      </div>
+      <div>
+        <ul class="lines">
+          <li>An online questionnaire that takes about 10 to 12 minutes.</li>
+          <li>A personal DISC report that's yours to keep.</li>
+          <li>Three graphs in your report. One looks at how you adapt to what you think others expect of you. Another looks at how you tend to respond under pressure. The third looks at how you see yourself.</li>
         </ul>
       </div>
     </section>
@@ -255,7 +245,31 @@
           <li>You might answer differently in a different role or after a particularly tough week. Read the report with your own circumstances in mind.</li>
           <li>It won't tell you which job to do.</li>
         </ul>
-        <a class="btn" href="mailto:joe@joemarkland.co.uk?subject=DISC%20profile">Ask about a DISC profile <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="about section disc-ways">
+      <div class="wrap">
+        <h2>Two ways to have it</h2>
+        <div class="offers">
+          <article class="offer">
+            <h3>On its own</h3>
+            <div class="price">£75<small>Questionnaire and personal report</small></div>
+            <p>You can read it in your own time.</p>
+          </article>
+          <article class="offer">
+            <h3>With coaching</h3>
+            <div class="price">+£75<small>Added to a session you book</small></div>
+            <p>A <a href="/#sessions">Career Coaching Session</a> with a DISC profile is £200 in total. Six coaching sessions with a DISC profile come to £675.</p>
+            <p>We can look at your report together during one of your booked sessions. A question I'd ask is:</p>
+            <blockquote class="disc-question">“Where does that fit with your experience, and where does it miss the mark?”</blockquote>
+            <p>You decide what's worth talking about.</p>
+          </article>
+        </div>
+        <div class="disc-action">
+          <a class="btn" href="mailto:joe@joemarkland.co.uk?subject=DISC%20profile">Ask about a DISC profile <span aria-hidden="true">→</span></a>
+          <p class="after-offers">You don't need a DISC profile to work with me.</p>
+        </div>
       </div>
     </section>
   </main>
