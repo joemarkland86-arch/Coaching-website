@@ -179,13 +179,22 @@
     .jm .split .lines { margin-top: 8px; }
     .jm .split .btn { margin-top: 36px; }
     @media (max-width: 800px) { .jm .lines li { font-size: 17px; padding: 18px 0; } }
-    .jm .disc-ways .offers { align-items: start; }
+    .jm .disc-report { max-width: 1240px; }
+    .jm .disc-report > * { max-width: 640px; }
+    .jm .disc-small-head { font-size: 32px; letter-spacing: -.3px; margin: 0 0 16px; }
+    .jm .disc-report p, .jm .disc-worth p { color: var(--mid); }
+    .jm .disc-report .disc-caption { font-size: 21px; line-height: 1.55; color: var(--ink); }
+    .jm .disc-question { margin-top: 44px; }
+    .jm .disc-question blockquote { border-left: 2px solid var(--amber); padding-left: 24px; margin: 0 0 18px; font: italic clamp(28px, 3vw, 38px)/1.25 'Instrument Serif', Georgia, serif; color: var(--ink); }
+    .jm .disc-question .disc-question-intro { margin-bottom: 14px; }
+    .jm .disc-worth > * { max-width: 620px; }
+    .jm .disc-ways .offers { align-items: stretch; }
     .jm .disc-ways .offer h3 { margin: 0; }
-    .jm .disc-ways .price { margin-top: 18px; }
-    .jm .disc-question { border-left: 2px solid var(--amber); padding-left: 20px; margin: 4px 0 18px; font: italic 24px/1.35 'Instrument Serif', Georgia, serif; color: var(--ink); }
-    .jm .disc-action { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
-    .jm .disc-action .after-offers { margin: 0; }
-    @media (max-width: 800px) { .jm .disc-question { font-size: 21px; } .jm .disc-ways .price { font-size: 48px; } }
+    .jm .disc-ways .price { margin: 18px 0 6px; }
+    .jm .disc-ways .offer p.disc-what { color: var(--ink); font-weight: 500; margin-bottom: 8px; }
+    .jm .disc-action { margin-top: 40px; }
+    .jm .disc-action .after-offers { margin: 18px 0 0; }
+    @media (max-width: 800px) { .jm .disc-ways .offers { align-items: start; } .jm .disc-ways .price { font-size: 48px; } .jm .disc-small-head { font-size: 28px; } }
   </style>
 </head>
 <body>
@@ -209,7 +218,18 @@
       <p class="lead">DISC describes how you tend to behave at work. That includes how you make decisions, how you respond to pressure and how you work with other people. I'm an accredited DISC practitioner through The Coaching Academy.</p>
     </section>
 
-    <section class="wrap section after-hero split">
+    <section class="wrap section after-hero disc-report">
+      <h2 class="disc-small-head">What you get</h2>
+      <p class="disc-caption">An online questionnaire that takes about 10 to 12 minutes, then a personal DISC report that's yours to keep.</p>
+      <p>Your report has three graphs. One looks at how you adapt to what you think others expect of you. Another looks at how you tend to respond under pressure. The third looks at how you see yourself.</p>
+      <div class="disc-question">
+        <p class="disc-question-intro">If we looked at your report together, I'd ask:</p>
+        <blockquote>“Where does that fit with your experience, and where does it miss the mark?”</blockquote>
+        <p>You decide what's worth talking about.</p>
+      </div>
+    </section>
+
+    <section class="wrap section split" style="padding-top:0">
       <div>
         <h2>When it can help</h2>
       </div>
@@ -222,30 +242,11 @@
       </div>
     </section>
 
-    <section class="wrap section split" style="padding-top:0">
-      <div>
-        <h2>What you get</h2>
-      </div>
-      <div>
-        <ul class="lines">
-          <li>An online questionnaire that takes about 10 to 12 minutes.</li>
-          <li>A personal DISC report that's yours to keep.</li>
-          <li>Three graphs in your report. One looks at how you adapt to what you think others expect of you. Another looks at how you tend to respond under pressure. The third looks at how you see yourself.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="wrap section split" style="padding-top:0">
-      <div>
-        <h2>Worth knowing</h2>
-      </div>
-      <div>
-        <ul class="lines">
-          <li>No DISC style is better than another. People with different styles can do the same job well.</li>
-          <li>You might answer differently in a different role or after a particularly tough week. Read the report with your own circumstances in mind.</li>
-          <li>It won't tell you which job to do.</li>
-        </ul>
-      </div>
+    <section class="wrap section disc-worth" style="padding-top:0">
+      <h2 class="disc-small-head">Worth knowing</h2>
+      <p>No DISC style is better than another. People with different styles can do the same job well.</p>
+      <p>You might answer differently in a different role or after a particularly tough week. Read the report with your own circumstances in mind.</p>
+      <p>It won't tell you which job to do.</p>
     </section>
 
     <section class="about section disc-ways">
@@ -254,16 +255,15 @@
         <div class="offers">
           <article class="offer">
             <h3>On its own</h3>
-            <div class="price">£75<small>Questionnaire and personal report</small></div>
-            <p>You can read it in your own time.</p>
+            <div class="price">£75</div>
+            <p class="disc-what">Questionnaire and personal report</p>
+            <p>Read it in your own time.</p>
           </article>
           <article class="offer">
             <h3>With coaching</h3>
-            <div class="price">+£75<small>Added to a session you book</small></div>
-            <p>A <a href="/#sessions">Career Coaching Session</a> with a DISC profile is £200 in total. Six coaching sessions with a DISC profile come to £675.</p>
-            <p>We can look at your report together during one of your booked sessions. A question I'd ask is:</p>
-            <blockquote class="disc-question">“Where does that fit with your experience, and where does it miss the mark?”</blockquote>
-            <p>You decide what's worth talking about.</p>
+            <div class="price">+£75</div>
+            <p class="disc-what">Explore your report in a booked session</p>
+            <p><a href="/#sessions">Career Coaching Session</a> with DISC: £200 total<br>Six sessions with DISC: £675 total</p>
           </article>
         </div>
         <div class="disc-action">
