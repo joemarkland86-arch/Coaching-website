@@ -3,7 +3,7 @@
 Use for website improvement requests. This extends WEBSITE_TEAM.md, not a replacement. No service runs continuously. GitHub Actions runs a deterministic check on PRs; the working assistant performs the correction loop when asked.
 
 ## Start
-Read AGENTS.md, WEBSITE_TEAM.md, this file, current source and deployment configuration. Take a baseline of the affected journey. Record:
+Read AGENTS.md, WEBSITE_TEAM.md, this file (including Lessons at the end), current source and deployment configuration. Apply every lesson in the brief before work is split. Take a baseline of the affected journey. Record:
 - objective, approved facts, exact permitted files (including generated files), out-of-scope work;
 - acceptance criteria and baseline observations;
 - source commit, time budget, and relevant manual tests.
@@ -15,7 +15,7 @@ Use a separate branch. Do not expand the agreed scope to make tests pass. If ext
 2. Researcher establishes evidence; technical inspection can run in parallel if separately delegated agents are available. Otherwise use separate review passes. No false claims of independence.
 3. Writer proposes wording from evidence. Builder implements only accepted changes, regenerates homepage prerender when required, and checks actual diff.
 4. Reviewer starts from the brief, evidence and diff, not the builder's verdict. Run the gate and manual checks below.
-5. On failure: reproduce it, route to owner, correct only within scope, rerun affected checks and the gate. Maximum three correction attempts per task; stop earlier if a missing fact, permission or external service prevents verification. Never delete or weaken tests, alter scope or mark unknowns passed to force a result.
+5. On failure: reproduce it and return only the failing unit to its owner, never the whole batch, with unit, verdict, reason, evidence (file:line or check output) and scope ("fix this file only"). Passing work is not redone. Correct only within scope, rerun affected checks and the gate. Maximum three correction attempts per task; stop earlier if a missing fact, permission or external service prevents verification. Never delete or weaken tests, alter scope or mark unknowns passed to force a result.
 6. Lead presents draft PR, actual tests and blockers. Owner alone decides whether to publish. No automatic merge, deployment, payment or external communications.
 
 ## Automated gate
@@ -39,10 +39,15 @@ For relevant changes, record PASS, FAIL, NOT TESTED or NOT APPLICABLE, with evid
 - Final: no known blockers and no mandatory check left untested. If checks cannot run, mark not ready and state what the owner needs to verify.
 
 ## Failure-to-learning rule
-Record a short public-safe PR note: failure, cause (confirmed or suspected), correction, retest and proposed reusable lesson. Only promote a recurring or consequential confirmed failure to a new rule/test after owner review. Do not record client information, private conversations, credentials, internal employer material or private business plans in this public repository.
+Record a short public-safe PR note: failure, cause (confirmed or suspected), correction, retest and proposed reusable lesson. Only promote a recurring or consequential confirmed failure to a new rule/test after owner review. A promoted rule is added to Lessons below (or to the gate if a program can check it), so every later brief starts from it. Do not record client information, private conversations, credentials, internal employer material or private business plans in this public repository.
 
 ## Measure value
 For the first three real tasks record elapsed active time, owner correction count, automated and manual failures, and whether the original acceptance criteria were met. Compare with comparable prior tasks if available; do not invent baselines. If the loop adds time without quality improvement, simplify it.
 
 ## Limits
 The script is a small deterministic regression gate, not an AI judge or autonomous agent. It does not verify copy quality, factual truth, rendered functionality, actual payment, link availability, branch protection or deployment. A passing check is not publication permission. Review workflow changes separately: a PR can still edit the workflow file itself, and the check only blocks merging if branch protection requires it. No paid service, API key or additional model subscription is required.
+
+## Lessons
+Owner-approved constraints from confirmed failures. One line each: date, rule, the failure it came from (PR number). The Lead applies all of them when writing the brief.
+
+(None yet.)
