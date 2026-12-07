@@ -14,6 +14,8 @@ from urllib.parse import urlsplit, parse_qsl
 
 URL = re.compile(r'https?://[^\s<>"\x27\x60\\]+', re.I)
 TRACKING = {"source", "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "gclid"}
+ATTR = re.compile(r'\b(?:href|src|action)\s*=\s*["\x27]([^"\x27]+)', re.I)
+SCOPE = re.compile(r'^\s*(?:[-*+]\s+)?(?:\*\*|__)?Scope:(?:\*\*|__)?\s*`?([^`\s]+)`?\s*$')
 JSONLD = re.compile(r'<script\b[^>]*type=["\x27]application/ld\+json["\x27][^>]*>(.*?)</script\s*>', re.I | re.S)
 
 def git(*args):
@@ -21,7 +23,10 @@ def git(*args):
 
 def tracked_urls(source):
     bad = collections.Counter()
-    for match in URL.findall(html.unescape(source)):
+    source = html.unescape(source)
+    # Absolute URLs anywhere, plus relative links in href/src/action attributes.
+    relative = [v for v in ATTR.findall(source) if not v.lower().startswith(("http://", "https://"))]
+    for match in URL.findall(source) + relative:
         try:
             url = urlsplit(match.rstrip(").,;"))
             for key, value in parse_qsl(url.query, keep_blank_values=True):
@@ -48,8 +53,8 @@ def scope_checks(changed, allowed):
     return [f"Outside declared scope: {p}" for p in sorted(set(changed) - set(allowed))]
 
 def declared_scope(body):
-    return [line[7:].strip() for line in body.splitlines()
-            if line.startswith("Scope: ") and line[7:].strip()]
+    # Accepts plain, indented, bulleted, bold or backticked lines, e.g. "- **Scope:** `index.html`".
+    return [m.group(1) for m in map(SCOPE.match, body.splitlines()) if m]
 
 def run(base, allowed):
     # Disable rename detection: renames require approval of both paths.
@@ -103,6 +108,14 @@ class Tests(unittest.TestCase):
         self.assertTrue(scope_checks(["about/index.html"], ["about/"]))
     def test_scope_body(self):
         self.assertEqual(declared_scope("Scope: index.html\nScope: about/index.html\nother"), ["index.html","about/index.html"])
+    def test_scope_body_markdown(self):
+        body = "    Scope: a.html\n- Scope: b.html\n**Scope:** `c.html`\nNo Scope: here"
+        self.assertEqual(declared_scope(body), ["a.html", "b.html", "c.html"])
+    def test_relative_tracking(self):
+        self.assertTrue(content_checks("", '<a href="/about/?utm_source=x">x</a>'))
+    def test_absolute_href_counted_once(self):
+        s = '<a href="https://example.com/?utm_source=x">x</a>'
+        self.assertEqual(content_checks(s, s), [])
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

@@ -15,7 +15,17 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - name: Test gate itself
+      - name: Test the PR's copy of the gate
         run: python3 .github/website_quality.py --self-test
+      - name: Use the gate from main, so a PR cannot weaken its own check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if git show "$BASE_SHA:.github/website_quality.py" > "$RUNNER_TEMP/gate.py" 2>/dev/null; then
+            echo "Using the gate from main."
+          else
+            cp .github/website_quality.py "$RUNNER_TEMP/gate.py"
+            echo "No gate on main yet; using this PR's copy."
+          fi
       - name: Check declared scope and changed source
-        run: python3 .github/website_quality.py
+        run: python3 "$RUNNER_TEMP/gate.py"
