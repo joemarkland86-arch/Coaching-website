@@ -40,3 +40,7 @@ Return failed checks to their owner, then review the updated diff.
 Deliver a focused diff, evidence for the change, applicable test results, known limitations and a reviewable PR.
 For website changes, check affected routes, mobile/desktop layouts, keyboard operation, assets, external destinations and browser console.
 For documentation-only changes, check consistency and links/paths; no application test suite is needed.
+
+
+## Quality loop
+For website changes, also read WEBSITE_QUALITY_LOOP.md. Follow its scoped, maximum-three-attempt correction loop and record actual test outcomes. Use exact `Scope: path` lines in the draft PR body. Do not treat a passing static gate as permission to merge or proof of browser, commercial or factual correctness.
