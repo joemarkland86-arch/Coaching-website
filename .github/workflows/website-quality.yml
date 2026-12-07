@@ -1,0 +1,21 @@
+name: Website quality gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test gate itself
+        run: python3 .github/website_quality.py --self-test
+      - name: Check declared scope and changed source
+        run: python3 .github/website_quality.py
