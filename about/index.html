@@ -145,6 +145,7 @@
     .jm .credentials { display: flex; justify-content: space-between; gap: 25px; font-size: 14px; color: var(--mid); }
     .jm .monogram { aspect-ratio: 1; background: var(--teal); color: var(--sand); border-radius: 50% 50% 0 0; display: flex; align-items: center; justify-content: center; position: relative; font: italic 150px 'Instrument Serif', serif; }
     .jm .monogram small { position: absolute; bottom: 33px; font: 11px 'DM Sans', sans-serif; letter-spacing: 2px; text-transform: uppercase; }
+    .jm .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50% 50% 0 0; background: var(--teal); }
     .jm .page-head { padding-top: 70px; padding-bottom: 70px; }
     .jm .page-head h1 { max-width: 900px; margin-bottom: 0; }
     .jm .split { display: grid; grid-template-columns: .8fr 1.2fr; gap: 100px; }
@@ -156,6 +157,7 @@
       .jm .credentials { flex-wrap: wrap; gap: 8px 25px; }
       .jm .split { grid-template-columns: 1fr; gap: 22px; }
       .jm .monogram { max-width: 300px; width: 100%; font-size: 120px; }
+      .jm .portrait { max-width: 300px; }
       .jm .page-head { padding-top: 34px; padding-bottom: 40px; }
     }
     /* Polish: price notes, arrow lists and quieter links (shared by every page) */
@@ -195,7 +197,7 @@
         <h1>I'm Joe Markland, a <em>Career Coach.</em></h1>
         <p class="lead">I work with capable people who are stuck at the point where knowing should have turned into doing, but hasn't.</p>
       </div>
-      <div class="monogram" aria-hidden="true">jm.<small>Joe Markland · Chorley, Lancashire</small></div>
+      <img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" alt="Joe Markland, smiling, in a striped shirt against a plain green background" />
     </section>
 
     <div class="stripe">
