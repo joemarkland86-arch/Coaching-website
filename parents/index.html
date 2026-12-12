@@ -171,7 +171,11 @@
     .jm .textlink:hover, .jm .booking-note a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
     @media (max-width: 800px) { .jm .btn { gap: 16px; } }
     @media (prefers-reduced-motion: reduce) { .jm a:not(.btn) { transition: none; } }
+    .jm section.wrap:has(h3) { max-width: 810px; padding-block: 48px; }
+    .jm section.wrap h3 { margin: 22px 0 10px; }
   </style>
+  <link rel="stylesheet" href="/navigation.css" />
+  <script defer src="/navigation.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -179,10 +183,22 @@
     <div class="nav-inner">
       <a href="/" class="brand-link">Joe Markland<span class="brand-sub">Career coaching</span></a>
       <nav class="nav-right" aria-label="Main">
-        <a href="/about/" class="nav-text-link">About</a>
-        <a href="/parents/" class="nav-text-link optional" aria-current="page">For parents</a>
-        <a href="/higher-education/" class="nav-text-link optional">For university staff</a>
-        <a href="/#sessions" class="nav-text-link navcta">Work with me</a>
+        <a href="/#approach" class="nav-text-link optional">How I coach</a>
+        <a href="/about/" class="nav-text-link optional">About</a>
+        <details>
+          <summary>Explore</summary>
+          <div class="explore-links">
+            <a href="/about/">About Joe</a>
+            <a href="/early-careers/">Early careers &amp; managers</a>
+            <a href="/dads/">Dads</a>
+            <a href="/higher-education/">University staff</a>
+            <a href="/parents/" aria-current="page">Parents &amp; supporters</a>
+            <a href="/disc/">DISC profiles</a>
+            <a href="/articles/first-job-not-going-well/">First job not going well?</a>
+            <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
+          </div>
+        </details>
+        <a href="/#sessions" class="nav-text-link navcta">Prices</a>
       </nav>
     </div>
   </header>
@@ -208,9 +224,18 @@
       </div>
     </section>
 
+    <section class="wrap section">
+      <h2>How do I bring it up?</h2>
+      <p>Try asking, “Do you want me to listen, help you think it through, or leave it alone for a bit?” Then give them a chance to answer. That last option can be a hard one to offer.</p>
+      <h3>Can I pay for a session?</h3>
+      <p>One hour costs £125. If you’d like to pay on their behalf, email me first so we can discuss arrangements. They’ll need to want the conversation themselves.</p>
+      <h3>Will I hear how it went?</h3>
+      <p>Before booking, let’s agree together what stays private and what, if anything, they’d like to share afterwards.</p>
+    </section>
+
     <section class="dark closing">
       <h2>Want to find out if <em>coaching would help?</em></h2>
-      <p style="max-width:520px">Email me and we can talk about whether coaching might suit them. If they’d like somewhere to begin on their own, the GAP Profile is free and takes about five minutes. Whether they take it, and whether they share the results, is up to them.</p>
+      <p style="max-width:520px">If you’re unsure whether coaching would help, email me a couple of lines about what’s prompted you to ask.</p>
       <a class="btn amber" href="mailto:joe@joemarkland.co.uk?subject=Coaching%20enquiry%20from%20a%20parent%20or%20supporter" style="margin-top:24px">Email me about coaching <span aria-hidden="true">→</span></a>
       <p>Or pass on the free <a href="https://gapprofile.co.uk">GAP Profile</a> for them to try.</p>
     </section>
@@ -223,8 +248,8 @@
         <a href="/about/">About</a>
         <a href="/parents/">For parents</a>
         <a href="/higher-education/">For university staff</a>
-        <a href="/early-careers/">Early careers</a>
         <a href="/dads/">For dads</a>
+        <a href="/early-careers/">Early careers</a>
         <a href="/disc/">DISC profiles</a>
         <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a>
         <a href="https://www.linkedin.com/in/joe-markland-coaching" target="_blank" rel="noopener noreferrer">LinkedIn</a>

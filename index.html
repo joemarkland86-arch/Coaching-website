@@ -13,7 +13,7 @@
   <title>Joe Markland | Career Coach in Lancashire and online</title>
   <meta name="description" content="Career coaching for capable people who feel stuck. One-to-one sessions online or in Chorley, Lancashire. Start with a free five-minute career assessment." />
   <meta property="og:title" content="Joe Markland | Career Coach in Lancashire and online" />
-  <meta property="og:description" content="If you already know what you should be doing… what's actually stopping you? Free career assessment. Five minutes, no sign-up." />
+  <meta property="og:description" content="Think through a career decision with Joe Markland. One-to-one coaching in Chorley and online across the UK." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://joemarkland.co.uk/" />
   <meta property="og:site_name" content="Joe Markland Career Coaching" />
@@ -180,7 +180,7 @@
     .jm em { font-weight: 400; color: var(--teal); }
     .jm .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 600; display: flex; gap: 12px; align-items: center; }
     .jm .eyebrow::before { content: ''; height: 7px; width: 7px; flex-shrink: 0; background: var(--teal); border-radius: 50%; }
-    .jm .hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; padding-top: 70px; padding-bottom: 80px; }
+    .jm .hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; padding-block: 52px; }
     .jm .lead { max-width: 500px; font-size: 19px; line-height: 1.7; color: var(--mid); margin-bottom: 1.4em; }
     .jm .btn { display: inline-flex; gap: 28px; align-items: center; justify-content: space-between; text-decoration: none; padding: 16px 24px; min-height: 54px; background: var(--navy); color: #fff; border: 1px solid var(--navy); font-size: 16px; font-weight: 600; transition: transform .2s, background .2s; }
     .jm .btn:hover { transform: translateY(-3px); background: #303858; }
@@ -198,7 +198,7 @@
     .jm .stripe { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0; }
     .jm .credentials { display: flex; justify-content: space-between; gap: 25px; font-size: 14px; color: var(--mid); }
     .jm .credentials strong { color: var(--ink); font-weight: 500; }
-    .jm .section { padding-top: 100px; padding-bottom: 100px; }
+    .jm .section { padding-block: 72px; }
     .jm .section-head { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; margin-bottom: 42px; }
     .jm .section-head p { align-self: end; color: var(--mid); max-width: 480px; }
     .jm .moments { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -228,24 +228,34 @@
     .jm .offers { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     .jm .offer { background: #fffaf2; border: 1px solid var(--line); padding: 38px; display: flex; flex-direction: column; }
     .jm .offer.featured { background: #e8ece4; border-color: #cbd6c9; }
-    .jm .offer-top { display: flex; justify-content: space-between; gap: 20px; font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; }
+
     .jm .price { font: 57px 'Instrument Serif', serif; margin: 24px 0 8px; }
     .jm .price small { font: 14px 'DM Sans', sans-serif; margin-left: 10px; color: var(--mid); }
     .jm .offer h3 { margin: 12px 0; }
     .jm .offer p { font-size: 16px; color: var(--mid); }
-    .jm .offer ul { list-style: none; margin: 5px 0 30px; font-size: 15px; }
-    .jm .offer li { padding: 10px 0; border-bottom: 1px solid var(--line); }
-    .jm .offer li::before { content: '\2192'; margin-right: 12px; color: var(--teal); }
+
     .jm .offer .btn { margin-top: auto; }
     .jm .offer .offer-note { font-size: 14px; margin: 18px 0 0; }
     .jm .disc-note { margin: 24px 0 0; font-size: 15px; }
     .jm .booking-note { display: grid; grid-template-columns: .7fr 1.6fr .8fr; gap: 24px; align-items: start; border-bottom: 1px solid var(--line); padding: 27px 0; }
     .jm .booking-note p { font-size: 15px; margin: 0; color: var(--mid); }
-    .jm .booking-note a { font-size: 14px; text-underline-offset: 4px; }
-    .jm .gap-box { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; padding-top: 48px; margin-top: 20px; }
-    .jm .gap-box h3 { font-size: 36px; margin-top: 18px; }
+
+    .jm .gap-box { display: grid; grid-template-columns: 1.2fr 1fr; gap: 72px; align-items: center; }
+    .jm .gap-box h2, .jm .resources h2 { margin: 16px 0 24px; }
+    .jm .gap-box .hero-art { height: 380px; }
+    .jm .hero .portrait { max-width: 426px; justify-self: center; }
+    .jm .hero h1 { font-size: clamp(43px, 4.5vw, 68px); text-wrap: pretty; }
+    .jm .credentials a { color: var(--ink); white-space: nowrap; }
+    .jm .resources { border-bottom: 1px solid var(--line); }
+    .jm .resources > div:last-child { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+    .jm .resources a { border-top: 1px solid var(--line); padding: 16px 0; color: #205f56; text-decoration: none; }
+    .jm .resources a::after { content: '→'; float: right; }
+    .jm .resources a:hover { text-decoration: underline; }
+    .jm .booking-note a { color: inherit; }
+    .jm .offer .btn { gap: 12px; }
+
     .jm .gap-box p { font-size: 16px; color: var(--mid); }
-    .jm .gap-box .fine { font-size: 14px; margin: 20px 0 0; }
+
     .jm .textlink { text-underline-offset: 6px; font-size: 16px; font-weight: 600; }
     .jm .about { background: var(--band); }
     .jm .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 100px; align-items: center; }
@@ -278,7 +288,12 @@
       .jm .art-word { font-size: 52px; }
       .jm .art-word.second { margin-top: 70px; }
       .jm .credentials { flex-wrap: wrap; gap: 8px 25px; }
-      .jm .section { padding-top: 62px; padding-bottom: 62px; }
+      .jm .section { padding-block: 42px; }
+      .jm .hero h1 { font-size: clamp(36px, 10vw, 50px); }
+      .jm .hero .portrait { max-width: 230px; }
+      .jm .gap-box .hero-art { height: 300px; }
+      .jm .resources > div:last-child { grid-template-columns: 1fr; }
+      .jm .offer .btn { padding-inline: 14px; }
       .jm .section-head, .jm .method, .jm .about-grid, .jm .faq, .jm .split, .jm .gap-box, .jm .booking-note { grid-template-columns: 1fr; gap: 22px; }
       .jm .section-head { margin-bottom: 20px; }
       .jm .moments { grid-template-columns: 1fr; }
@@ -314,8 +329,7 @@
     /* Polish: price notes, arrow lists and quieter links (shared by every page) */
     .jm .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; line-height: 1.05; margin-bottom: 14px; }
     .jm .price small { margin-left: 0; line-height: 1.5; }
-    .jm .offer li { display: flex; gap: 12px; }
-    .jm .offer li::before { margin-right: 0; flex-shrink: 0; }
+
     .jm a:not(.btn) { text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(44,42,37,.32); transition: color .15s, text-decoration-color .15s; }
     .jm a:not(.btn):hover { color: var(--teal); text-decoration-color: currentColor; }
     .jm .dark a:not(.btn) { text-decoration-color: rgba(245,240,232,.4); }
@@ -325,16 +339,17 @@
     @media (max-width: 800px) { .jm .btn { gap: 16px; } }
     @media (prefers-reduced-motion: reduce) { .jm a:not(.btn) { transition: none; } }
   </style>
+  <link rel="stylesheet" href="/navigation.css" />
+  <script defer src="/navigation.js"></script>
 </head>
 <body>
-  <div id="root"><!--prerender:start--><div style="font-family: &quot;DM Sans&quot;, system-ui, sans-serif; color: rgb(44, 42, 37); background: rgb(245, 240, 232); line-height: 1.78; min-height: 100vh;"><a class="skip-link" href="#/">Skip to content</a><header class="site-header"><div class="nav-inner"><a href="#/" class="brand-link">Joe Markland<span class="brand-sub">Career coaching</span></a><nav class="nav-right" aria-label="Main"><a href="#approach" class="nav-text-link optional">My approach</a><a href="/about/" class="nav-text-link">About</a><a href="/parents/" class="nav-text-link optional">For parents</a><a href="/higher-education/" class="nav-text-link optional">For university staff</a><a href="#sessions" class="nav-text-link navcta">Work with me</a></nav></div></header><div id="main" tabindex="-1" style="outline: none;"><main class="jm"><section class="wrap hero"><div><div class="eyebrow">Chorley, Lancashire · Online across the UK</div><h1>If you already know what you should be doing… <em>what's actually stopping you?</em></h1><p class="lead">I'm Joe. I help capable people think through what's getting in the way of their next career move, and work out what to do about it.</p><a class="btn amber" href="https://gapprofile.co.uk">Take the free GAP Profile <span aria-hidden="true">→</span></a><p class="under">Answer a few questions about a career move you keep putting off, and get a short profile of what might be getting in the way. Five minutes, free, no sign-up. Or <a href="#sessions">go straight to coaching and prices</a>.</p></div><div class="hero-art" aria-hidden="true"><div class="art-word">Thinking.</div><svg class="art-svg" viewBox="0 0 500 510" fill="none"><path d="M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330C300 395 210 370 250 310C280 270 380 320 420 375" stroke="#c7bda9" stroke-width="2"></path><path class="art-draw" d="M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330" stroke="#237a70" stroke-width="3"></path><circle cx="60" cy="190" r="7" fill="#237a70"></circle><path d="M340 330L420 375M402 349L420 375L389 376" stroke="#b77d0d" stroke-width="3"></path></svg><div class="art-word second">Doing.</div><span class="art-label">The bit in between</span></div></section><div class="stripe"><div class="wrap credentials"><span>Level 6 Career Guidance and Development</span><span>Personal Performance Life Coaching Diploma with distinction · The Coaching Academy</span></div></div><section class="wrap section"><div class="section-head"><div><div class="eyebrow">Sound familiar?</div><h2>On paper, things are fine.<br><em>But you're the one living it.</em></h2></div><p>You don't need to have your whole career worked out before we talk. These are some of the places we might start.</p></div><div class="moments"><article class="moment"><span class="num">01 / The job that stuck</span><h3>“It was only meant<br>to be temporary.”</h3><p>Now it's the default. You're not sure you want to stay, but leaving opens up questions you haven't answered.</p></article><article class="moment"><span class="num">02 / The open tab</span><h3>“I keep looking.<br>I never apply.”</h3><p>You've read the job advert enough times to know it by heart. Something happens between wanting it and pressing send.</p></article><article class="moment"><span class="num">03 / Everyone else</span><h3>“I thought I'd be<br>further on by now.”</h3><p>Other people seem to have a plan. You're trying to work out what you actually want, underneath all the comparison.</p></article></div></section><section class="dark section" id="approach"><div class="wrap method"><div><div class="eyebrow">How I coach</div><h2>You do the thinking.</h2><p>You know your situation better than I do. I'll notice the word you keep coming back to, or the thing you mentioned in passing that probably mattered.</p><div class="quote">“I'll say what I notice. You get to decide what fits.”</div></div><div class="steps"><div class="step"><span>01</span><div><h3>Work out what matters today.</h3><p>We agree what you want from the conversation. One decision, a difficult next step, or some room to untangle what's going on.</p></div></div><div class="step"><span>02</span><div><h3>Look at what's in the way.</h3><p>We look at the assumptions, concerns and practical constraints around it. I'll ask questions and offer observations for you to consider.</p></div></div><div class="step"><span>03</span><div><h3>Find a next step that fits.</h3><p>We work towards something useful you can take away: a decision to explore, a conversation to have, or a manageable action to try.</p></div></div></div></div></section><section class="try section" id="questions"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Try it now</div><h2>Five questions I might ask you.<br>Have a go on your own.</h2></div><p>Every conversation is different, because you decide what we talk about. These are the kind of questions that tend to come up. Pick the career move you keep coming back to and answer them honestly.</p></div><ol class="questions"><li class="question"><span class="num" aria-hidden="true">01</span><h3>What would make the next hour worth your time?</h3><p>Most people start with the whole tangle. Naming one useful outcome makes it smaller.</p></li><li class="question"><span class="num" aria-hidden="true">02</span><h3>What have you already tried?</h3><p>You've probably done more than you give yourself credit for.</p></li><li class="question"><span class="num" aria-hidden="true">03</span><h3>What's the part of this you haven't said out loud to anyone?</h3><p>There usually is one. It's often the part that matters.</p></li><li class="question"><span class="num" aria-hidden="true">04</span><h3>What do you already know, that you're hoping someone else will say first?</h3><p>Waiting for permission can look a lot like waiting for information.</p></li><li class="question"><span class="num" aria-hidden="true">05</span><h3>Picture yourself a year from now, and nothing has changed. What do you wish you'd done today?</h3><p>Staying put is a decision too. This is what it looks like from the other side.</p></li></ol><p class="try-close">If one of those stopped you for a moment, that's worth following. If you'd like someone to think it through with, that's what a session is for.</p><a class="btn" href="#sessions">See sessions and prices <span aria-hidden="true">→</span></a></div></section><section class="wrap section" id="sessions"><div class="section-head"><div><div class="eyebrow">Ways to work together</div><h2>A conversation.<br>Then see where you are.</h2></div><p>You can book one session without committing to more. You don't need to take the GAP Profile first.</p></div><div class="offers"><article class="offer featured"><div class="offer-top"><span>A focused starting point</span><span>01</span></div><h3>One coaching session</h3><div class="price">£125<small>60 minutes · Zoom or in Chorley</small></div><p>Bring the decision or career move you keep coming back to. We'll give it some proper attention.</p><ul><li>Agree what would make the hour useful</li><li>Explore what's keeping you stuck</li><li>Work towards a next step you can use</li></ul><a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">Book a 60-minute session <span aria-hidden="true">→</span></a><p class="offer-note">Not ready to book? <a href="mailto:joe@joemarkland.co.uk?subject=Question%20before%20booking">Email me a couple of lines about where you're stuck</a>. There's no charge for asking.</p></article><article class="offer"><div class="offer-top"><span>Space to try, reflect and adjust</span><span>02</span></div><h3>Six coaching sessions</h3><div class="price">£600<small>In full, or two payments of £300</small></div><p>For something you want to work on over time, with space between conversations to put your thinking into practice.</p><ul><li>Agree the focus and spacing together</li><li>Return to what happens between sessions</li><li>Adjust the approach as you learn</li></ul><a class="btn" href="mailto:joe@joemarkland.co.uk?subject=Six%20coaching%20sessions">Ask about six sessions <span aria-hidden="true">→</span></a><p class="offer-note">Already had a £125 session? It counts as the first of the six, so the remaining five are £475.</p></article></div><p class="disc-note"><a href="/disc/">Want to add a DISC profile? It's optional, £75.</a></p><div class="booking-note"><span class="eyebrow">What happens next</span><p>Book a single session and pay through Calendly. Sessions are on Zoom or face to face in Chorley. If you'd like to meet in person, say so when you book. For six sessions, send me a short email about what you'd like help with and we'll agree the arrangements.</p><p>Need to move? Give 24 hours' notice and we'll rebook. With less notice, the session is charged.</p><a href="mailto:joe@joemarkland.co.uk?subject=Booking%20question">Ask about booking →</a></div><div class="gap-box"><div><div class="eyebrow">Something you can do today</div><h3>Start with a little<br>thinking of your own.</h3></div><div><p>The free GAP Profile asks about a career move you feel stuck on and helps you reflect on what might be getting in the way. It takes about five minutes, with no account or sign-up.</p><p>You can also explore a matching workbook for £9.99 from your results. Coaching is there if you'd like to talk it through.</p><a class="textlink" href="https://gapprofile.co.uk">Take the free GAP Profile →</a><p style="margin-top: 16px;">Or try <a href="#questions">five questions I might ask you</a>, free, on your own.</p><p class="fine">A self-reflection tool. Your answers suggest areas to explore, and you decide what fits.</p></div></div></section><section class="about section"><div class="wrap about-grid"><img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" loading="lazy" alt="Joe Markland, smiling, in a striped shirt against a plain green background"><div><div class="eyebrow">The person you'll be talking to</div><h2>I'm Joe.<br>Nice to meet you.</h2><p>My background is in university careers and early-career professional development. I've spent a lot of time talking with people who have thought carefully about their future and still feel stuck.</p><p>I'm interested in the bit where another piece of advice doesn't seem to help. What's making this particular decision difficult? What have you already tried? What might you be overlooking?</p><p>Sessions are on Zoom, or face to face in Chorley and the surrounding area.</p><a class="textlink" href="/about/">More about me →</a></div></div></section><section class="wrap section faq"><div><div class="eyebrow">Before we talk</div><h2>A few things<br>you might be wondering.</h2></div><div><details><summary>Do I need to know what I want to do?</summary><p>No. You can bring a specific decision or a less tidy sense that something needs to change. We'll agree a useful focus for the conversation together.</p></details><details><summary>Do I need six sessions?</summary><p>You can start with one and decide afterwards. There's no deadline for deciding.</p></details><details><summary>Can I ask a question before booking?</summary><p>Of course. Email <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a> with what you'd like to know, including questions about availability or changing an appointment.</p></details><details><summary>Could I just talk this through with an AI?</summary><p>I’m a big fan of AI and I’d encourage you to use it to help with your career. Take the <a href="#questions">five questions further up this page</a> and work through them with ChatGPT or Claude. Give yourself time to answer honestly. It’s available at 2am and can help you make sense of what’s going round in your head.</p><p>What I offer is a conversation with someone who gets to know you: who notices when your energy changes, asks about the thing you mention then quickly move past, and follows up on what you said you wanted to do. Sometimes the most useful part is staying with a question you’d rather skip.</p><p>You can use both. Bring what you’ve worked through with AI, and we’ll take it from there.</p></details><details><summary>I'm looking for support for my son or daughter.</summary><p>You're welcome to get in touch. The person having coaching needs to want to take part, and we can discuss how you can support them while giving them space to make their own decisions. I've also written <a href="/parents/">a page for parents</a>.</p></details><details><summary>Is coaching the right kind of support?</summary><p>My coaching focuses on career decisions, goals and action. It doesn't provide mental health treatment. If your needs sit outside my experience or scope, I'll be open about that.</p></details></div></section><section class="dark closing"><h2>You don't have to arrive<br>with <em>the answer.</em></h2><a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">Book a Career Coaching Session <span aria-hidden="true">→</span></a><p>Rather ask something first? Email <a href="mailto:joe@joemarkland.co.uk?subject=Coaching%20enquiry">joe@joemarkland.co.uk</a>. Or take a first look with the <a href="https://gapprofile.co.uk">free GAP Profile</a>.</p></section></main></div><footer style="background: rgb(26, 31, 61); padding: 48px 24px 28px;"><div style="max-width: 1144px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between;"><div style="flex: 1 1 160px;"><p style="font-family: &quot;Instrument Serif&quot;, Georgia, serif; font-size: 1rem; color: rgba(245, 240, 232, 0.9); margin-bottom: 4px;">Joe Markland<span style="color: rgb(139, 199, 182);">.</span></p><p style="font-family: &quot;DM Sans&quot;, system-ui, sans-serif; font-size: 0.78rem; color: rgba(245, 240, 232, 0.65); line-height: 1.5;">For capable people who are stuck.</p></div><div style="flex: 1 1 120px;"><p style="font-size: 0.84rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245, 240, 232, 0.95); margin-bottom: 12px; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">Explore</p><a href="#/" class="footer-link">Home</a><a href="/about/" class="footer-link">About</a><a href="/parents/" class="footer-link">For parents</a><a href="/higher-education/" class="footer-link">For university staff</a><a href="/early-careers/" class="footer-link">Early careers</a><a href="/dads/" class="footer-link">For dads</a><a href="/disc/" class="footer-link">DISC profiles</a><a href="https://gapprofile.co.uk" class="footer-link" target="_blank" rel="noopener noreferrer">Take the GAP Profile</a></div><div style="flex: 1 1 120px;"><p style="font-size: 0.84rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245, 240, 232, 0.95); margin-bottom: 12px; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">Contact</p><a href="mailto:joe@joemarkland.co.uk" class="footer-link">joe@joemarkland.co.uk</a><a href="https://www.linkedin.com/in/joe-markland-coaching" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:joe@joemarkland.co.uk?subject=Enquiry%20about%20a%201%3A1%20session" class="footer-link">Ask about a 1:1 session</a></div></div><div style="max-width: 1144px; margin: 20px auto 0px; border-top: 1px solid rgba(245, 240, 232, 0.08); padding-top: 16px;"><p style="color: rgba(245, 240, 232, 0.65); font-size: 0.66rem; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">© 2026 Joe Markland Career Coaching. GAP Profile™ is a trademark.</p></div></footer></div><!--prerender:end--></div>
+  <div id="root"><!--prerender:start--><div style="font-family: &quot;DM Sans&quot;, system-ui, sans-serif; color: rgb(44, 42, 37); background: rgb(245, 240, 232); line-height: 1.78; min-height: 100vh;"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="nav-inner"><a href="/" class="brand-link">Joe Markland<span class="brand-sub">Career coaching</span></a><nav class="nav-right" aria-label="Main"><a href="#approach" class="nav-text-link optional">How I coach</a><a href="/about/" class="nav-text-link optional">About</a><details><summary>Explore</summary><div class="explore-links"><a href="/about/">About Joe</a><a href="/early-careers/">Early careers &amp; managers</a><a href="/dads/">Dads</a><a href="/higher-education/">University staff</a><a href="/parents/">Parents &amp; supporters</a><a href="/disc/">DISC profiles</a><a href="/articles/first-job-not-going-well/">First job not going well?</a><a href="/articles/needs-more-initiative/">What does initiative look like?</a></div></details><a href="#sessions" class="nav-text-link navcta">Prices</a></nav></div></header><div id="main" tabindex="-1" style="outline: none;"><main class="jm"><section class="wrap hero"><div><div class="eyebrow">Career coaching · Chorley &amp; online</div><h1>If you already know what you should be doing… <em>what's actually stopping you?</em></h1><p class="lead">I'm Joe. I've been helping people think through career decisions since 2013. You can come with two job offers and a spreadsheet, or just a feeling you can't do another year of this.</p><a class="btn amber" href="#sessions">Explore coaching and prices <span aria-hidden="true">→</span></a><p class="under">One hour · £125  /  <a href="https://gapprofile.co.uk">Try the free GAP Profile</a></p></div><img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" alt="Joe Markland, career coach"></section><div class="stripe"><div class="wrap credentials"><span>Level 6 Career Guidance and Development</span><span>Personal Performance Life Coaching Diploma with distinction · The Coaching Academy</span><a href="/about/">More about Joe →</a></div></div><section class="wrap section"><div class="section-head"><div><div class="eyebrow">Sound familiar?</div><h2>On paper, things are fine.<br><em>But you're the one living it.</em></h2></div><p>You don't need to have your whole career worked out before we talk. These are some of the places we might start.</p></div><div class="moments"><article class="moment"><h3>“It was only meant to be temporary.”</h3><p>You’ve been there five years. You know what you’d miss if you left. What you’d go on to do is another matter.</p></article><article class="moment"><h3>“Depends which day you ask me.”</h3><p>More money, a longer commute and two fewer evenings at home. You can make a decent case either way.</p></article><article class="moment"><h3>“I keep looking. I never apply.”</h3><p>You know the person specification by heart. The closing date was yesterday.</p></article></div></section><section class="dark section" id="approach" tabindex="-1"><div class="wrap method"><div><div class="eyebrow">How I coach</div><h2>You do the thinking.</h2><p>You know your situation better than I do. I'll notice the word you keep coming back to, or the thing you mentioned in passing that probably mattered.</p><div class="quote">“I'll say what I notice. You get to decide what fits.”</div></div><div class="steps"><div class="step"><span>01</span><div><h3>Work out what matters today.</h3><p>We agree what you want from the conversation. One decision, a difficult next step, or some room to untangle what's going on.</p></div></div><div class="step"><span>02</span><div><h3>Look at what's in the way.</h3><p>We look at the assumptions, concerns and practical constraints around it. I'll ask questions and offer observations for you to consider.</p></div></div><div class="step"><span>03</span><div><h3>Find a next step that fits.</h3><p>We work towards something useful you can take away: a decision to explore, a conversation to have, or a manageable action to try.</p></div></div></div></div></section><section class="wrap section" id="sessions" tabindex="-1"><div class="section-head"><div><div class="eyebrow">Coaching and prices</div><h2>Start with one conversation.</h2></div><p>You don’t need to take the GAP Profile first. You can decide afterwards whether another session would help.</p></div><div class="offers"><article class="offer featured"><h3>One coaching session</h3><div class="price">£125<small>60 minutes · Zoom or in Chorley</small></div><p>Bring one decision, a conversation you’re putting off or a nagging sense that something needs to change. We’ll work out what you want to leave with and what you could try next.</p><a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a><p class="offer-note">Not ready to book? <a href="mailto:joe@joemarkland.co.uk?subject=Question%20before%20booking">Email me a couple of lines about where you're stuck</a>. There's no charge for asking.</p></article><article class="offer"><h3>Six coaching sessions</h3><div class="price">£600<small>In full, or two payments of £300</small></div><p>You might talk to your manager, shadow someone or try out a new direction. We’ll agree how often to meet and use what you learn between sessions to decide where to go next.</p><a class="btn" href="mailto:joe@joemarkland.co.uk?subject=Six%20coaching%20sessions">Ask about six sessions <span aria-hidden="true">→</span></a><p class="offer-note">Already had a £125 session? It counts as the first of the six, so the remaining five are £475. There’s no deadline for deciding.</p></article></div><p class="disc-note"><a href="/disc/">Want to add a DISC profile? It's optional, £75.</a></p><div class="booking-note"><span class="eyebrow">What happens next</span><p>Choose Zoom or Chorley when you book. For six sessions, email me and we’ll agree the arrangements.</p><p>Need to move? Give 24 hours' notice and we'll rebook. With less notice, the session is charged.</p><a href="mailto:joe@joemarkland.co.uk?subject=Booking%20question">Ask about booking →</a></div></section><section class="try section" id="questions" tabindex="-1"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Try it now</div><h2>Five questions I might ask you.<br>Have a go on your own.</h2></div><p>Every conversation is different, because you decide what we talk about. These are the kind of questions that tend to come up. Pick the career move you keep coming back to and answer them honestly.</p></div><ol class="questions"><li class="question"><span class="num" aria-hidden="true">01</span><h3>What would make the next hour worth your time?</h3><p>Most people start with the whole tangle. Naming one useful outcome makes it smaller.</p></li><li class="question"><span class="num" aria-hidden="true">02</span><h3>What have you already tried?</h3><p>You've probably done more than you give yourself credit for.</p></li><li class="question"><span class="num" aria-hidden="true">03</span><h3>What's the part of this you haven't said out loud to anyone?</h3><p>There usually is one. It's often the part that matters.</p></li><li class="question"><span class="num" aria-hidden="true">04</span><h3>What do you already know, that you're hoping someone else will say first?</h3><p>Waiting for permission can look a lot like waiting for information.</p></li><li class="question"><span class="num" aria-hidden="true">05</span><h3>Picture yourself a year from now, and nothing has changed. What do you wish you'd done today?</h3><p>Staying put is a decision too. This is what it looks like from the other side.</p></li></ol><p class="try-close">If one of those stopped you for a moment, that's worth following. If you'd like someone to think it through with, that's what a session is for.</p><a class="btn" href="#sessions">See sessions and prices <span aria-hidden="true">→</span></a></div></section><section class="wrap section gap-box"><div><div class="eyebrow">Free GAP Profile™</div><h2>Know what you want to do but keep putting it off?</h2><p>Pick one move you’ve been meaning to make. Answer 23 questions and get a short profile suggesting what might be getting in the way. You decide what fits.</p><a class="btn amber" href="https://gapprofile.co.uk">Take the free GAP Profile <span aria-hidden="true">→</span></a><p class="under">About five minutes. No sign-up. Optional workbook £9.99.</p></div><div class="hero-art" aria-hidden="true"><div class="art-word">Thinking.</div><svg class="art-svg" viewBox="0 0 500 510" fill="none"><path d="M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330C300 395 210 370 250 310C280 270 380 320 420 375" stroke="#c7bda9" stroke-width="2"></path><path class="art-draw" d="M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330" stroke="#237a70" stroke-width="3"></path><circle cx="60" cy="190" r="7" fill="#237a70"></circle><path d="M340 330L420 375M402 349L420 375L389 376" stroke="#b77d0d" stroke-width="3"></path></svg><div class="art-word second">Doing.</div><span class="art-label">The bit in between</span></div></section><section class="about section"><div class="wrap about-grid"><img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" loading="lazy" alt="Joe Markland, smiling, in a striped shirt against a plain green background"><div><div class="eyebrow">The person you'll be talking to</div><h2>I'm Joe.<br>Nice to meet you.</h2><p>My background is in university careers and early-career professional development. I've spent a lot of time talking with people who have thought carefully about their future and still feel stuck.</p><p>I'm interested in the bit where another piece of advice doesn't seem to help. What's making this particular decision difficult? What have you already tried? What might you be overlooking?</p><p>Sessions are on Zoom, or face to face in Chorley and the surrounding area.</p><a class="textlink" href="/about/">More about me →</a></div></div></section><section class="wrap section resources"><div class="eyebrow">Explore</div><h2>Something more specific?</h2><div><a href="/early-careers/">Early careers &amp; managers</a><a href="/dads/">Dads</a><a href="/higher-education/">University staff</a><a href="/parents/">Parents &amp; supporters</a><a href="/disc/">DISC profiles</a><a href="/articles/first-job-not-going-well/">First job not going well?</a><a href="/articles/needs-more-initiative/">What does initiative look like?</a></div></section><section class="wrap section faq"><div><h2>Before we talk</h2></div><div><details><summary>Do I need to know what I want to do?</summary><p>No. You can bring a specific decision or a less tidy sense that something needs to change. We'll agree a useful focus for the conversation together.</p></details><details><summary>Do I need six sessions?</summary><p>You can start with one and decide afterwards. There's no deadline for deciding.</p></details><details><summary>Can I ask a question before booking?</summary><p>Of course. Email <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a> with what you'd like to know, including questions about availability or changing an appointment.</p></details><details><summary>Could I just talk this through with an AI?</summary><p>I’m a big fan of AI and I’d encourage you to use it to help with your career. Take the <a href="#questions">five questions further up this page</a> and work through them with ChatGPT or Claude. Give yourself time to answer honestly. It’s available at 2am and can help you make sense of what’s going round in your head.</p><p>What I offer is a conversation with someone who gets to know you: who notices when your energy changes, asks about the thing you mention then quickly move past, and follows up on what you said you wanted to do. Sometimes the most useful part is staying with a question you’d rather skip.</p><p>You can use both. Bring what you’ve worked through with AI, and we’ll take it from there.</p></details><details><summary>I'm looking for support for my son or daughter.</summary><p>You're welcome to get in touch. The person having coaching needs to want to take part, and we can discuss how you can support them while giving them space to make their own decisions. I've also written <a href="/parents/">a page for parents</a>.</p></details><details><summary>Is coaching the right kind of support?</summary><p>My coaching focuses on career decisions, goals and action. It doesn't provide mental health treatment. If your needs sit outside my experience or scope, I'll be open about that.</p></details></div></section><section class="dark closing"><h2>You don't have to arrive<br>with <em>the answer.</em></h2><a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">Book a Career Coaching Session <span aria-hidden="true">→</span></a><p>Rather ask something first? Email <a href="mailto:joe@joemarkland.co.uk?subject=Coaching%20enquiry">joe@joemarkland.co.uk</a>. Or take a first look with the <a href="https://gapprofile.co.uk">free GAP Profile</a>.</p></section></main></div><footer style="background: rgb(26, 31, 61); padding: 48px 24px 28px;"><div style="max-width: 1144px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between;"><div style="flex: 1 1 160px;"><p style="font-family: &quot;Instrument Serif&quot;, Georgia, serif; font-size: 1rem; color: rgba(245, 240, 232, 0.9); margin-bottom: 4px;">Joe Markland<span style="color: rgb(139, 199, 182);">.</span></p><p style="font-family: &quot;DM Sans&quot;, system-ui, sans-serif; font-size: 0.78rem; color: rgba(245, 240, 232, 0.65); line-height: 1.5;">For capable people who are stuck.</p></div><div style="flex: 1 1 120px;"><p style="font-size: 0.84rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245, 240, 232, 0.95); margin-bottom: 12px; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">Explore</p><a href="/" class="footer-link">Home</a><a href="/about/" class="footer-link">About</a><a href="/parents/" class="footer-link">For parents</a><a href="/higher-education/" class="footer-link">For university staff</a><a href="/dads/" class="footer-link">For dads</a><a href="/early-careers/" class="footer-link">Early careers</a><a href="/disc/" class="footer-link">DISC profiles</a><a href="https://gapprofile.co.uk" class="footer-link" target="_blank" rel="noopener noreferrer">Take the GAP Profile</a></div><div style="flex: 1 1 120px;"><p style="font-size: 0.84rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245, 240, 232, 0.95); margin-bottom: 12px; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">Contact</p><a href="mailto:joe@joemarkland.co.uk" class="footer-link">joe@joemarkland.co.uk</a><a href="https://www.linkedin.com/in/joe-markland-coaching" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:joe@joemarkland.co.uk?subject=Enquiry%20about%20a%201%3A1%20session" class="footer-link">Ask about a 1:1 session</a></div></div><div style="max-width: 1144px; margin: 20px auto 0px; border-top: 1px solid rgba(245, 240, 232, 0.08); padding-top: 16px;"><p style="color: rgba(245, 240, 232, 0.65); font-size: 0.66rem; font-family: &quot;DM Sans&quot;, system-ui, sans-serif;">© 2026 Joe Markland Career Coaching. GAP Profile™ is a trademark.</p></div></footer></div><!--prerender:end--></div>
 
   <script>
     (function () {
       'use strict';
 
       var e = React.createElement;
-      var useState = React.useState;
       var useEffect = React.useEffect;
 
       var C = {
@@ -361,41 +376,43 @@
       var GAP = 'https://gapprofile.co.uk';
       var strong = { color: C.ink, fontWeight: 500 };
 
+      var exploreLinks = [
+        ["/early-careers/","Early careers & managers"],
+        ["/dads/","Dads"],
+        ["/higher-education/","University staff"],
+        ["/parents/","Parents & supporters"],
+        ["/disc/","DISC profiles"],
+        ["/articles/first-job-not-going-well/","First job not going well?"],
+        ["/articles/needs-more-initiative/","What does initiative look like?"]
+      ];
 
+      function exploreLink(item) {
+        return e('a', { key: item[0], href: item[0] }, item[1]);
+      }
 
-      function Nav(props) {
-        var toPage = function (p) {
-          return function (ev) { ev.preventDefault(); props.setPage(p); window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); };
-        };
-        var toSection = function (id) {
-          return function (ev) {
-            ev.preventDefault();
-            props.setPage('home');
-            setTimeout(function () {
-              var el = document.getElementById(id);
-              if (el) { el.scrollIntoView(); if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); }
-            }, 80);
-          };
-        };
+      function Nav() {
         return e('header', { className: 'site-header' },
           e('div', { className: 'nav-inner' },
-            e('a', { href: '#/', className: 'brand-link', onClick: toPage('home') },
-              'Joe Markland',
-              e('span', { className: 'brand-sub' }, 'Career coaching')
+            e('a', { href: '/', className: 'brand-link' },
+              'Joe Markland', e('span', { className: 'brand-sub' }, 'Career coaching')
             ),
             e('nav', { className: 'nav-right', 'aria-label': 'Main' },
-              e('a', { href: '#approach', className: 'nav-text-link optional', onClick: toSection('approach') }, 'My approach'),
-              e('a', { href: '/about/', className: 'nav-text-link' }, 'About'),
-              e('a', { href: '/parents/', className: 'nav-text-link optional' }, 'For parents'),
-              e('a', { href: '/higher-education/', className: 'nav-text-link optional' }, 'For university staff'),
-              e('a', { href: '#sessions', className: 'nav-text-link navcta', onClick: toSection('sessions') }, 'Work with me')
+              e('a', { href: '#approach', className: 'nav-text-link optional' }, 'How I coach'),
+              e('a', { href: '/about/', className: 'nav-text-link optional' }, 'About'),
+              e('details', null,
+                e('summary', null, 'Explore'),
+                e('div', { className: 'explore-links' },
+                  e('a', { href: '/about/' }, 'About Joe'),
+                  exploreLinks.map(exploreLink)
+                )
+              ),
+              e('a', { href: '#sessions', className: 'nav-text-link navcta' }, 'Prices')
             )
           )
         );
       }
 
       function Footer(props) {
-        var setPage = props.setPage;
         var colHead = {
           fontSize: '.84rem',
           fontWeight: 700,
@@ -436,12 +453,12 @@
             ),
             e('div', { style: { flex: '1 1 120px' } },
               e('p', { style: colHead }, 'Explore'),
-              e('a', { href: '#/', className: 'footer-link', onClick: function (ev) { ev.preventDefault(); setPage('home'); window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } }, 'Home'),
+              e('a', { href: '/', className: 'footer-link' }, 'Home'),
               e('a', { href: '/about/', className: 'footer-link' }, 'About'),
               e('a', { href: '/parents/', className: 'footer-link' }, 'For parents'),
               e('a', { href: '/higher-education/', className: 'footer-link' }, 'For university staff'),
-              e('a', { href: '/early-careers/', className: 'footer-link' }, 'Early careers'),
               e('a', { href: '/dads/', className: 'footer-link' }, 'For dads'),
+              e('a', { href: '/early-careers/', className: 'footer-link' }, 'Early careers'),
               e('a', { href: '/disc/', className: 'footer-link' }, 'DISC profiles'),
               e('a', { href: GAP, className: 'footer-link', target: '_blank', rel: 'noopener noreferrer' }, 'Take the GAP Profile')
             ),
@@ -464,23 +481,16 @@
         );
       }
 
-      function HomePage(props) {
+      function HomePage() {
         var CAL = 'https://calendly.com/joemarkland86/career-coaching-session';
         var MAIL = 'mailto:joe@joemarkland.co.uk';
-        var toSection = function (id) {
-          return function (ev) {
-            ev.preventDefault();
-            var el = document.getElementById(id);
-            if (el) { el.scrollIntoView(); if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); }
-          };
-        };
         var arrow = function () { return e('span', { 'aria-hidden': 'true' }, '→'); };
         var eyebrow = function (t) { return e('div', { className: 'eyebrow' }, t); };
 
         var moments = [
-          { n: '01 / The job that stuck', q: ['“It was only meant', 'to be temporary.”'], p: "Now it's the default. You're not sure you want to stay, but leaving opens up questions you haven't answered." },
-          { n: '02 / The open tab', q: ['“I keep looking.', 'I never apply.”'], p: "You've read the job advert enough times to know it by heart. Something happens between wanting it and pressing send." },
-          { n: '03 / Everyone else', q: ["“I thought I'd be", 'further on by now.”'], p: "Other people seem to have a plan. You're trying to work out what you actually want, underneath all the comparison." }
+          { q: '“It was only meant to be temporary.”', p: 'You’ve been there five years. You know what you’d miss if you left. What you’d go on to do is another matter.' },
+          { q: '“Depends which day you ask me.”', p: 'More money, a longer commute and two fewer evenings at home. You can make a decent case either way.' },
+          { q: '“I keep looking. I never apply.”', p: 'You know the person specification by heart. The closing date was yesterday.' }
         ];
         var steps = [
           { t: 'Work out what matters today.', p: "We agree what you want from the conversation. One decision, a difficult next step, or some room to untangle what's going on." },
@@ -499,7 +509,7 @@
           { q: 'Do I need six sessions?', a: ['You can start with one and decide afterwards. There\'s no deadline for deciding.'] },
           { q: 'Can I ask a question before booking?', a: ['Of course. Email ', e('a', { key: 'm', href: MAIL }, 'joe@joemarkland.co.uk'), " with what you'd like to know, including questions about availability or changing an appointment."] },
           { q: 'Could I just talk this through with an AI?', paras: [
-            ["I’m a big fan of AI and I’d encourage you to use it to help with your career. Take the ", e('a', { key: 'q', href: '#questions', onClick: toSection('questions') }, 'five questions further up this page'), " and work through them with ChatGPT or Claude. Give yourself time to answer honestly. It’s available at 2am and can help you make sense of what’s going round in your head."],
+            ["I’m a big fan of AI and I’d encourage you to use it to help with your career. Take the ", e('a', { key: 'q', href: '#questions' }, 'five questions further up this page'), " and work through them with ChatGPT or Claude. Give yourself time to answer honestly. It’s available at 2am and can help you make sense of what’s going round in your head."],
             ["What I offer is a conversation with someone who gets to know you: who notices when your energy changes, asks about the thing you mention then quickly move past, and follows up on what you said you wanted to do. Sometimes the most useful part is staying with a question you’d rather skip."],
             ["You can use both. Bring what you’ve worked through with AI, and we’ll take it from there."]
           ] },
@@ -512,29 +522,20 @@
           /* ── Hero ── */
           e('section', { className: 'wrap hero' },
             e('div', null,
-              eyebrow('Chorley, Lancashire · Online across the UK'),
+              eyebrow('Career coaching · Chorley & online'),
               e('h1', null, 'If you already know what you should be doing… ', e('em', null, "what's actually stopping you?")),
-              e('p', { className: 'lead' }, "I'm Joe. I help capable people think through what's getting in the way of their next career move, and work out what to do about it."),
-              e('a', { className: 'btn amber', href: GAP }, 'Take the free GAP Profile ', arrow()),
-              e('p', { className: 'under' }, 'Answer a few questions about a career move you keep putting off, and get a short profile of what might be getting in the way. Five minutes, free, no sign-up. Or ',e('a', { href: '#sessions', onClick: toSection('sessions') }, 'go straight to coaching and prices'), '.')
+              e('p', { className: 'lead' }, "I'm Joe. I've been helping people think through career decisions since 2013. You can come with two job offers and a spreadsheet, or just a feeling you can't do another year of this."),
+              e('a', { className: 'btn amber', href: '#sessions' }, 'Explore coaching and prices ', arrow()),
+              e('p', { className: 'under' }, 'One hour · £125  /  ', e('a', { href: GAP }, 'Try the free GAP Profile'))
             ),
-            e('div', { className: 'hero-art', 'aria-hidden': 'true' },
-              e('div', { className: 'art-word' }, 'Thinking.'),
-              e('svg', { className: 'art-svg', viewBox: '0 0 500 510', fill: 'none' },
-                e('path', { d: 'M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330C300 395 210 370 250 310C280 270 380 320 420 375', stroke: '#c7bda9', strokeWidth: 2 }),
-                e('path', { className: 'art-draw', d: 'M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330', stroke: '#237a70', strokeWidth: 3 }),
-                e('circle', { cx: 60, cy: 190, r: 7, fill: '#237a70' }),
-                e('path', { d: 'M340 330L420 375M402 349L420 375L389 376', stroke: '#b77d0d', strokeWidth: 3 })
-              ),
-              e('div', { className: 'art-word second' }, 'Doing.'),
-              e('span', { className: 'art-label' }, 'The bit in between')
-            )
+            e('img', { className: 'portrait', src: '/images/joe-markland.jpg', width: 800, height: 800, alt: 'Joe Markland, career coach' })
           ),
 
           e('div', { className: 'stripe' },
             e('div', { className: 'wrap credentials' },
               e('span', null, 'Level 6 Career Guidance and Development'),
-              e('span', null, 'Personal Performance Life Coaching Diploma with distinction · The Coaching Academy')
+              e('span', null, 'Personal Performance Life Coaching Diploma with distinction · The Coaching Academy'),
+              e('a', { href: '/about/' }, 'More about Joe →')
             )
           ),
 
@@ -550,8 +551,7 @@
             e('div', { className: 'moments' },
               moments.map(function (m, i) {
                 return e('article', { key: i, className: 'moment' },
-                  e('span', { className: 'num' }, m.n),
-                  e('h3', null, m.q[0], e('br'), m.q[1]),
+                  e('h3', null, m.q),
                   e('p', null, m.p)
                 );
               })
@@ -559,7 +559,7 @@
           ),
 
           /* ── How I coach ── */
-          e('section', { className: 'dark section', id: 'approach' },
+          e('section', { className: 'dark section', id: 'approach', tabIndex: -1 },
             e('div', { className: 'wrap method' },
               e('div', null,
                 eyebrow('How I coach'),
@@ -578,8 +578,42 @@
             )
           ),
 
+          /* ── Coaching and prices ── */
+          e('section', { className: 'wrap section', id: 'sessions', tabIndex: -1 },
+            e('div', { className: 'section-head' },
+              e('div', null,
+                eyebrow('Coaching and prices'),
+                e('h2', null, 'Start with one conversation.')
+              ),
+              e('p', null, "You don’t need to take the GAP Profile first. You can decide afterwards whether another session would help.")
+            ),
+            e('div', { className: 'offers' },
+              e('article', { className: 'offer featured' },
+                e('h3', null, 'One coaching session'),
+                e('div', { className: 'price' }, '£125', e('small', null, '60 minutes · Zoom or in Chorley')),
+                e('p', null, "Bring one decision, a conversation you’re putting off or a nagging sense that something needs to change. We’ll work out what you want to leave with and what you could try next."),
+                e('a', { className: 'btn', href: CAL }, 'See available times ', arrow()),
+                e('p', { className: 'offer-note' }, 'Not ready to book? ', e('a', { href: MAIL + '?subject=Question%20before%20booking' }, "Email me a couple of lines about where you're stuck"), ". There's no charge for asking.")
+              ),
+              e('article', { className: 'offer' },
+                e('h3', null, 'Six coaching sessions'),
+                e('div', { className: 'price' }, '£600', e('small', null, 'In full, or two payments of £300')),
+                e('p', null, 'You might talk to your manager, shadow someone or try out a new direction. We’ll agree how often to meet and use what you learn between sessions to decide where to go next.'),
+                e('a', { className: 'btn', href: MAIL + '?subject=Six%20coaching%20sessions' }, 'Ask about six sessions ', arrow()),
+                e('p', { className: 'offer-note' }, 'Already had a £125 session? It counts as the first of the six, so the remaining five are £475. There’s no deadline for deciding.')
+              )
+            ),
+            e('p', { className: 'disc-note' }, e('a', { href: '/disc/' }, "Want to add a DISC profile? It's optional, £75.")),
+            e('div', { className: 'booking-note' },
+              e('span', { className: 'eyebrow' }, 'What happens next'),
+              e('p', null, "Choose Zoom or Chorley when you book. For six sessions, email me and we’ll agree the arrangements."),
+              e('p', null, "Need to move? Give 24 hours' notice and we'll rebook. With less notice, the session is charged."),
+              e('a', { href: MAIL + '?subject=Booking%20question' }, 'Ask about booking →')
+            )
+          ),
+
           /* ── Try it now ── */
-          e('section', { className: 'try section', id: 'questions' },
+          e('section', { className: 'try section', id: 'questions', tabIndex: -1 },
             e('div', { className: 'wrap' },
               e('div', { className: 'section-head' },
                 e('div', null,
@@ -598,66 +632,29 @@
                 })
               ),
               e('p', { className: 'try-close' }, "If one of those stopped you for a moment, that's worth following. If you'd like someone to think it through with, that's what a session is for."),
-              e('a', { className: 'btn', href: '#sessions', onClick: toSection('sessions') }, 'See sessions and prices ', arrow())
+              e('a', { className: 'btn', href: '#sessions' }, 'See sessions and prices ', arrow())
             )
           ),
 
-          /* ── Ways to work together ── */
-          e('section', { className: 'wrap section', id: 'sessions' },
-            e('div', { className: 'section-head' },
-              e('div', null,
-                eyebrow('Ways to work together'),
-                e('h2', null, 'A conversation.', e('br'), 'Then see where you are.')
-              ),
-              e('p', null, "You can book one session without committing to more. You don't need to take the GAP Profile first.")
+          /* ── GAP Profile ── */
+          e('section', { className: 'wrap section gap-box' },
+            e('div', null,
+              eyebrow('Free GAP Profile™'),
+              e('h2', null, 'Know what you want to do but keep putting it off?'),
+              e('p', null, 'Pick one move you’ve been meaning to make. Answer 23 questions and get a short profile suggesting what might be getting in the way. You decide what fits.'),
+              e('a', { className: 'btn amber', href: GAP }, 'Take the free GAP Profile ', arrow()),
+              e('p', { className: 'under' }, 'About five minutes. No sign-up. Optional workbook £9.99.')
             ),
-            e('div', { className: 'offers' },
-              e('article', { className: 'offer featured' },
-                e('div', { className: 'offer-top' }, e('span', null, 'A focused starting point'), e('span', null, '01')),
-                e('h3', null, 'One coaching session'),
-                e('div', { className: 'price' }, '£125', e('small', null, '60 minutes · Zoom or in Chorley')),
-                e('p', null, "Bring the decision or career move you keep coming back to. We'll give it some proper attention."),
-                e('ul', null,
-                  e('li', null, 'Agree what would make the hour useful'),
-                  e('li', null, "Explore what's keeping you stuck"),
-                  e('li', null, 'Work towards a next step you can use')
-                ),
-                e('a', { className: 'btn', href: CAL }, 'Book a 60-minute session ', arrow()),
-                e('p', { className: 'offer-note' }, 'Not ready to book? ', e('a', { href: MAIL + '?subject=Question%20before%20booking' }, "Email me a couple of lines about where you're stuck"), ". There's no charge for asking.")
+            e('div', { className: 'hero-art', 'aria-hidden': 'true' },
+              e('div', { className: 'art-word' }, 'Thinking.'),
+              e('svg', { className: 'art-svg', viewBox: '0 0 500 510', fill: 'none' },
+                e('path', { d: 'M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330C300 395 210 370 250 310C280 270 380 320 420 375', stroke: '#c7bda9', strokeWidth: 2 }),
+                e('path', { className: 'art-draw', d: 'M60 190C220 90 390 150 320 245C270 310 100 300 140 230C185 150 400 240 340 330', stroke: '#237a70', strokeWidth: 3 }),
+                e('circle', { cx: 60, cy: 190, r: 7, fill: '#237a70' }),
+                e('path', { d: 'M340 330L420 375M402 349L420 375L389 376', stroke: '#b77d0d', strokeWidth: 3 })
               ),
-              e('article', { className: 'offer' },
-                e('div', { className: 'offer-top' }, e('span', null, 'Space to try, reflect and adjust'), e('span', null, '02')),
-                e('h3', null, 'Six coaching sessions'),
-                e('div', { className: 'price' }, '£600', e('small', null, 'In full, or two payments of £300')),
-                e('p', null, 'For something you want to work on over time, with space between conversations to put your thinking into practice.'),
-                e('ul', null,
-                  e('li', null, 'Agree the focus and spacing together'),
-                  e('li', null, 'Return to what happens between sessions'),
-                  e('li', null, 'Adjust the approach as you learn')
-                ),
-                e('a', { className: 'btn', href: MAIL + '?subject=Six%20coaching%20sessions' }, 'Ask about six sessions ', arrow()),
-                e('p', { className: 'offer-note' }, 'Already had a £125 session? It counts as the first of the six, so the remaining five are £475.')
-              )
-            ),
-            e('p', { className: 'disc-note' }, e('a', { href: '/disc/' }, "Want to add a DISC profile? It's optional, £75.")),
-            e('div', { className: 'booking-note' },
-              e('span', { className: 'eyebrow' }, 'What happens next'),
-              e('p', null, "Book a single session and pay through Calendly. Sessions are on Zoom or face to face in Chorley. If you'd like to meet in person, say so when you book. For six sessions, send me a short email about what you'd like help with and we'll agree the arrangements."),
-              e('p', null, "Need to move? Give 24 hours' notice and we'll rebook. With less notice, the session is charged."),
-              e('a', { href: MAIL + '?subject=Booking%20question' }, 'Ask about booking →')
-            ),
-            e('div', { className: 'gap-box' },
-              e('div', null,
-                eyebrow('Something you can do today'),
-                e('h3', null, 'Start with a little', e('br'), 'thinking of your own.')
-              ),
-              e('div', null,
-                e('p', null, 'The free GAP Profile asks about a career move you feel stuck on and helps you reflect on what might be getting in the way. It takes about five minutes, with no account or sign-up.'),
-                e('p', null, "You can also explore a matching workbook for £9.99 from your results. Coaching is there if you'd like to talk it through."),
-                e('a', { className: 'textlink', href: GAP }, 'Take the free GAP Profile →'),
-                e('p', { style: { marginTop: 16 } }, 'Or try ', e('a', { href: '#questions', onClick: toSection('questions') }, 'five questions I might ask you'), ', free, on your own.'),
-                e('p', { className: 'fine' }, 'A self-reflection tool. Your answers suggest areas to explore, and you decide what fits.')
-              )
+              e('div', { className: 'art-word second' }, 'Doing.'),
+              e('span', { className: 'art-label' }, 'The bit in between')
             )
           ),
 
@@ -676,11 +673,16 @@
             )
           ),
 
+          e('section', { className: 'wrap section resources' },
+            eyebrow('Explore'),
+            e('h2', null, 'Something more specific?'),
+            e('div', null, exploreLinks.map(exploreLink))
+          ),
+
           /* ── Before we talk ── */
           e('section', { className: 'wrap section faq' },
             e('div', null,
-              eyebrow('Before we talk'),
-              e('h2', null, 'A few things', e('br'), 'you might be wondering.')
+              e('h2', null, 'Before we talk')
             ),
             e('div', null,
               faqs.map(function (f, i) {
@@ -698,19 +700,20 @@
         );
       }
 
-      var startHash = window.location.hash;
-
       function App() {
-        var pageState = useState('home');
-        var setPage = pageState[1];
-
         useEffect(function () {
-          var id = startHash === '#/questions' ? 'questions' : startHash === '#sessions' ? 'sessions' : startHash === '#approach' ? 'approach' : '';
-          if (!id) return;
-          setTimeout(function () {
-            var el = document.getElementById(id);
-            if (el) { el.scrollIntoView(); if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); }
-          }, 80);
+          function followSection() {
+            var id = window.location.hash.replace(/^#\/?/, '');
+            var target = document.getElementById(id);
+            if (target) {
+              if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+              target.focus({ preventScroll: true });
+              target.scrollIntoView();
+            }
+          }
+          followSection();
+          window.addEventListener('hashchange', followSection);
+          return function () { window.removeEventListener('hashchange', followSection); };
         }, []);
 
         return e('div', {
@@ -722,12 +725,12 @@
             minHeight: '100vh'
           }
         },
-          e('a', { className: 'skip-link', href: '#/', onClick: function (ev) { ev.preventDefault(); var m = document.getElementById('main'); if (m) m.focus(); } }, 'Skip to content'),
-          e(Nav, { page: 'home', setPage: setPage }),
+          e('a', { className: 'skip-link', href: '#main' }, 'Skip to content'),
+          e(Nav),
           e('div', { id: 'main', tabIndex: -1, style: { outline: 'none' } },
-            e(HomePage, { setPage: setPage })
+            e(HomePage)
           ),
-          e(Footer, { setPage: setPage, wide: true })
+          e(Footer, { wide: true })
         );
       }
 
