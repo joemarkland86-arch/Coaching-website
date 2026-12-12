@@ -149,6 +149,8 @@
     @media (max-width: 800px) { .jm .btn { gap: 16px; } }
     @media (prefers-reduced-motion: reduce) { .jm a:not(.btn) { transition: none; } }
   </style>
+  <link rel="stylesheet" href="/navigation.css" />
+  <script defer src="/navigation.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -156,10 +158,22 @@
     <div class="nav-inner">
       <a href="/" class="brand-link">Joe Markland<span class="brand-sub">Career coaching</span></a>
       <nav class="nav-right" aria-label="Main">
-        <a href="/about/" class="nav-text-link">About</a>
-        <a href="/parents/" class="nav-text-link optional">For parents</a>
-        <a href="/higher-education/" class="nav-text-link optional" aria-current="page">For university staff</a>
-        <a href="#sessions" class="nav-text-link navcta">Work with me</a>
+        <a href="/#approach" class="nav-text-link optional">How I coach</a>
+        <a href="/about/" class="nav-text-link optional">About</a>
+        <details>
+          <summary>Explore</summary>
+          <div class="explore-links">
+            <a href="/about/">About Joe</a>
+            <a href="/early-careers/">Early careers &amp; managers</a>
+            <a href="/dads/">Dads</a>
+            <a href="/higher-education/" aria-current="page">University staff</a>
+            <a href="/parents/">Parents &amp; supporters</a>
+            <a href="/disc/">DISC profiles</a>
+            <a href="/articles/first-job-not-going-well/">First job not going well?</a>
+            <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
+          </div>
+        </details>
+        <a href="#sessions" class="nav-text-link navcta">Prices</a>
       </nav>
     </div>
   </header>
@@ -301,6 +315,7 @@
         <a href="/parents/">For parents</a>
         <a href="/higher-education/">For university staff</a>
         <a href="/dads/">For dads</a>
+        <a href="/early-careers/">Early careers</a>
         <a href="/disc/">DISC profiles</a>
         <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a>
         <a href="https://www.linkedin.com/in/joe-markland-coaching" target="_blank" rel="noopener noreferrer">LinkedIn</a>

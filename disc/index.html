@@ -195,7 +195,10 @@
     .jm .disc-action { margin-top: 40px; }
     .jm .disc-action .after-offers { margin: 18px 0 0; }
     @media (max-width: 800px) { .jm .disc-ways .offers { align-items: start; } .jm .disc-ways .price { font-size: 48px; } .jm .disc-small-head { font-size: 28px; } }
+    .disc-action > p:first-child { max-width: 580px; margin: 0 auto 22px; }
   </style>
+  <link rel="stylesheet" href="/navigation.css" />
+  <script defer src="/navigation.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -203,10 +206,22 @@
     <div class="nav-inner">
       <a href="/" class="brand-link">Joe Markland<span class="brand-sub">Career coaching</span></a>
       <nav class="nav-right" aria-label="Main">
-        <a href="/about/" class="nav-text-link">About</a>
-        <a href="/parents/" class="nav-text-link optional">For parents</a>
-        <a href="/higher-education/" class="nav-text-link optional">For university staff</a>
-        <a href="/#sessions" class="nav-text-link navcta">Work with me</a>
+        <a href="/#approach" class="nav-text-link optional">How I coach</a>
+        <a href="/about/" class="nav-text-link optional">About</a>
+        <details>
+          <summary>Explore</summary>
+          <div class="explore-links">
+            <a href="/about/">About Joe</a>
+            <a href="/early-careers/">Early careers &amp; managers</a>
+            <a href="/dads/">Dads</a>
+            <a href="/higher-education/">University staff</a>
+            <a href="/parents/">Parents &amp; supporters</a>
+            <a href="/disc/" aria-current="page">DISC profiles</a>
+            <a href="/articles/first-job-not-going-well/">First job not going well?</a>
+            <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
+          </div>
+        </details>
+        <a href="/#sessions" class="nav-text-link navcta">Prices</a>
       </nav>
     </div>
   </header>
@@ -268,6 +283,7 @@
           </article>
         </div>
         <div class="disc-action">
+          <p>Tell me whether you’d like the report on its own or want to discuss it in a session. I’ll explain how to pay, how you’ll receive the questionnaire and when to expect your report.</p>
           <a class="btn" href="mailto:joe@joemarkland.co.uk?subject=DISC%20profile">Email me about a DISC profile <span aria-hidden="true">→</span></a>
           <p class="after-offers">You don't need a DISC profile to work with me.</p>
         </div>
@@ -283,6 +299,7 @@
         <a href="/parents/">For parents</a>
         <a href="/higher-education/">For university staff</a>
         <a href="/dads/">For dads</a>
+        <a href="/early-careers/">Early careers</a>
         <a href="/disc/">DISC profiles</a>
         <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a>
         <a href="https://www.linkedin.com/in/joe-markland-coaching" target="_blank" rel="noopener noreferrer">LinkedIn</a>
