@@ -152,6 +152,15 @@
     @media (prefers-reduced-motion: reduce) { .jm a:not(.btn) { transition: none; } }
   </style>
   <style>
+    /* Two audiences of equal weight, so both cards stay light here */
+    .jm .offers .offer.featured { background: #e8ece4; border-color: #cbd6c9; color: var(--ink); }
+    .jm .offers .offer.featured :is(p, .offer-top, .price small) { color: var(--mid); }
+    .jm .offers .offer.featured a:not(.btn) { color: inherit; text-decoration-color: rgba(44,42,37,.32); }
+    .jm .offers .offer.featured :focus-visible { outline-color: var(--teal); }
+    .jm .offer .card-title { font-size: clamp(24px, 2vw, 29px); letter-spacing: 0; line-height: 1.15; margin: 0 0 12px; }
+    .jm .offer .price { margin-top: auto; }
+    .jm .offer .price + .btn { margin-top: 0; }
+    .jm .offer > p { margin-bottom: 14px; }
     .jm .article { max-width: 720px; }
     .jm .article h2 { font-size: clamp(32px, 3.6vw, 44px); margin: 56px 0 18px; }
     .jm .article p, .jm .article li { font-size: 18px; line-height: 1.75; }
@@ -203,7 +212,7 @@
       <div class="offers">
         <article class="offer featured" id="starting-out">
           <div class="offer-top"><span>For people early in their careers</span><span>01</span></div>
-          <h3>Finding your feet</h3>
+          <h2 class="card-title">Finding your feet</h2>
           <p>You might be a few months into a first job and finding it harder than you expected. You might be doing fine on paper and quietly wondering whether you're in the right place. Or you might know what you want to do next and keep not doing it.</p>
           <p>You bring what's on your mind. I won't tell you what to do. I'll ask questions that help you work out what you think, what's getting in the way, and what you want to do about it.</p>
           <p>Maybe you've decided to speak to your manager, and the bit you keep putting off is what to say. Bring that conversation to the session. We can work out what you want them to understand, try the opening out loud and think through what you'll do if their answer surprises you.</p>
@@ -213,7 +222,7 @@
         </article>
         <article class="offer" id="managers">
           <div class="offer-top"><span>For managers of early-career staff</span><span>02</span></div>
-          <h3>Supporting someone new</h3>
+          <h2 class="card-title">Supporting someone new</h2>
           <p>Most managers were never shown how to support someone in their first job. They learnt by doing it, and some of the doing is hard on both sides.</p>
           <p>Bring one conversation you've been putting off. Perhaps you've written “needs more initiative” in your notes, and you know it won't help them much to hear that. We can use the hour to work out what you've actually seen, what you need to say and where you want to hear their side.</p>
           <!-- GAP (Joe): price and format for managers. Suggested: the same £125, 60-minute session, with anything employer-funded as a separate enquiry. Decide after the outside-work policy check. -->
