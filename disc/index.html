@@ -191,6 +191,13 @@
     .jm .disc-action { margin-top: 28px; max-width: 640px; }
     .jm .disc-action > p:first-child { margin-bottom: 20px; }
     .jm .disc-action .after-offers { margin: 16px 0 0; }
+    /* Phones: name and price share a line, so the email button is on screen with the prices */
+    @media (max-width: 800px) {
+      .jm .disc-ways .offer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 0 16px; }
+      .jm .disc-ways .offer .price { margin: 0 0 4px; }
+      .jm .disc-ways .offer > p { grid-column: 1 / -1; }
+      .jm .disc-action { margin-top: 22px; }
+    }
   </style>
   <link rel="stylesheet" href="/navigation.css" />
   <script defer src="/navigation.js"></script>
@@ -212,6 +219,7 @@
             <a href="/dads/">Dads</a>
             <a href="/higher-education/">University staff</a>
             <a href="/parents/">Parents &amp; supporters</a>
+            <a href="/career-coach-manchester/">Career coaching for Manchester</a>
             <a href="/disc/" aria-current="page">DISC profiles</a>
             <a href="/articles/first-job-not-going-well/">First job not going well?</a>
             <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
