@@ -1,0 +1,10 @@
+# GitHub Pages also builds this repository directly, outside .github/workflows/static.yml.
+# This keeps the working notes off joemarkland.co.uk in that build too.
+# Keep this list in step with the rsync excludes in static.yml.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
+  - WEBSITE_TEAM.md
+  - WEBSITE_QUALITY_LOOP.md
+  - "*.md"
