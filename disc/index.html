@@ -172,30 +172,25 @@
     @media (max-width: 800px) { .jm .btn { gap: 16px; } }
     @media (prefers-reduced-motion: reduce) { .jm a:not(.btn) { transition: none; } }
     /* DISC page */
-    .jm .page-head .lead { margin-top: 28px; margin-bottom: 0; }
     .jm .offer h3 { font-size: 32px; }
     .jm .offer p:last-child { margin-bottom: 0; }
     .jm .after-offers { max-width: 760px; margin: 32px 0 0; color: var(--mid); }
-    .jm .split .lines { margin-top: 8px; }
-    .jm .split .btn { margin-top: 36px; }
     @media (max-width: 800px) { .jm .lines li { font-size: 17px; padding: 18px 0; } }
-    .jm .page-head, .jm .disc-report { max-width: 736px; }
-    .jm .disc-report > * { max-width: 640px; }
-    .jm .disc-small-head { font-size: 32px; letter-spacing: -.3px; margin: 0 0 16px; }
-    .jm .disc-report p, .jm .disc-worth p { color: var(--mid); }
-    .jm .disc-report .disc-caption { font-size: 21px; line-height: 1.55; color: var(--ink); }
-    .jm .disc-question { margin-top: 44px; }
-    .jm .disc-question blockquote { border-left: 2px solid var(--amber); padding-left: 24px; margin: 0 0 18px; font: italic clamp(28px, 3vw, 38px)/1.25 'Instrument Serif', Georgia, serif; color: var(--ink); }
-    .jm .disc-question .disc-question-intro { margin-bottom: 14px; }
-    .jm .disc-worth > * { max-width: 620px; }
-    .jm .disc-ways .offers { align-items: stretch; }
-    .jm .disc-ways .offer h3 { margin: 0; }
-    .jm .disc-ways .price { margin: 18px 0 6px; }
-    .jm .disc-ways .offer p.disc-what { color: var(--ink); font-weight: 500; margin-bottom: 8px; }
-    .jm .disc-action { margin-top: 40px; }
-    .jm .disc-action .after-offers { margin: 18px 0 0; }
-    @media (max-width: 800px) { .jm .disc-ways .offers { align-items: start; } .jm .disc-ways .price { font-size: 48px; } .jm .disc-small-head { font-size: 28px; } }
-    .disc-action > p:first-child { max-width: 580px; margin: 0 auto 22px; }
+    .jm .page-head .lead { max-width: 700px; margin-top: 22px; }
+    .jm .disc-glance { max-width: 700px; margin-top: 24px; padding-left: 20px; border-left: 3px solid var(--amber); }
+    .jm .disc-glance p { margin-bottom: 4px; color: var(--mid); }
+    .jm .disc-glance .disc-glance-price { color: var(--ink); font-size: 19px; font-weight: 600; }
+    .jm .disc-sample { display: inline-block; padding: 12px 18px; border: 1px solid var(--navy); color: var(--navy); font-weight: 600; font-size: 16px; line-height: 1.4; text-decoration: none; }
+    .jm .disc-sample:hover { background: var(--navy); color: #fff; }
+    .jm .disc-question { margin-top: 28px; }
+    .jm .disc-question blockquote { border-left: 2px solid var(--amber); padding-left: 22px; margin: 0 0 16px; font: italic clamp(25px, 2.2vw, 31px)/1.25 'Instrument Serif', Georgia, serif; color: var(--ink); text-wrap: balance; }
+    .jm .split .lines { margin-top: 0; }
+    .jm .disc-ways .price { margin: 10px 0 8px; }
+    .jm .disc-ways .offer p { margin-bottom: 4px; }
+    .jm .disc-ways .offer p.disc-what { color: var(--ink); font-weight: 500; }
+    .jm .disc-action { margin-top: 28px; max-width: 640px; }
+    .jm .disc-action > p:first-child { margin-bottom: 20px; }
+    .jm .disc-action .after-offers { margin: 16px 0 0; }
   </style>
   <link rel="stylesheet" href="/navigation.css" />
   <script defer src="/navigation.js"></script>
@@ -222,7 +217,7 @@
             <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
           </div>
         </details>
-        <a href="/#sessions" class="nav-text-link navcta">Prices</a>
+        <a href="#prices" class="nav-text-link navcta">Prices</a>
       </nav>
     </div>
   </header>
@@ -232,6 +227,11 @@
     <section class="wrap page-head">
       <h1>DISC profiles</h1>
       <p class="lead">DISC describes how you tend to behave at work. That includes how you make decisions, how you respond to pressure and how you work with other people. It can put words to patterns you've probably noticed about yourself but never quite pinned down. I'm an accredited DISC practitioner through The Coaching Academy.</p>
+      <div class="disc-glance">
+        <p class="disc-glance-price">£75 · Online questionnaire and personal report</p>
+        <p>Available on its own or alongside coaching.</p>
+        <p><a class="textlink" href="#prices">See prices and how to order →</a></p>
+      </div>
     </section>
 
     <section class="wrap section after-hero split">
@@ -249,19 +249,23 @@
       </div>
     </section>
 
-    <section class="wrap section disc-report" style="padding-top:0">
-      <h2 class="disc-small-head">What you get</h2>
-      <p class="disc-caption">An online questionnaire that takes about 10 to 12 minutes, then a personal DISC report that's yours to keep.</p>
+    <section class="wrap section split">
+      <div>
+        <h2>What you get</h2>
+      </div>
+      <div>
+      <p class="big">An online questionnaire that takes about 10 to 12 minutes, then a personal DISC report that's yours to keep.</p>
       <p>Your report has three graphs. One looks at how you adapt to what you think others expect of you. Another looks at how you tend to respond under pressure. The third looks at how you see yourself.</p>
-      <p><a href="https://info.peoplekeys.com/hubfs/Sample%20Reports/English%20%28US%29/504%20-%20DISC%20Report.pdf#page=13">See the three graphs in a sample DISC report (PDF, page 13)</a></p>
+      <p><a class="disc-sample" href="https://info.peoplekeys.com/hubfs/Sample%20Reports/English%20%28US%29/504%20-%20DISC%20Report.pdf#page=13">See the three graphs in a sample DISC report (PDF, page 13)</a></p>
       <div class="disc-question">
         <p class="disc-question-intro">If we looked at your report together, I'd ask:</p>
         <blockquote>“Where does that fit with your experience, and where does it miss the mark?”</blockquote>
         <p>You decide what's worth talking about.</p>
       </div>
+      </div>
     </section>
 
-    <section class="wrap section split" style="padding-top:0">
+    <section class="wrap section split">
       <div>
         <h2>When it can help</h2>
       </div>
@@ -274,14 +278,18 @@
       </div>
     </section>
 
-    <section class="wrap section disc-worth" style="padding-top:0">
-      <h2 class="disc-small-head">Worth knowing</h2>
+    <section class="wrap section split">
+      <div>
+        <h2>Worth knowing</h2>
+      </div>
+      <div>
       <p>No DISC style is better than another. People with different styles can do the same job well.</p>
       <p>You might answer differently in a different role or after a particularly tough week. Read the report with your own circumstances in mind.</p>
       <p>It won't tell you which job to do.</p>
+      </div>
     </section>
 
-    <section class="about section disc-ways">
+    <section class="about section disc-ways" id="prices">
       <div class="wrap">
         <h2>Two ways to have it</h2>
         <div class="offers">
