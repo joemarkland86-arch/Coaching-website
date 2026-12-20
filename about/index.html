@@ -145,6 +145,7 @@
     .jm .credentials { display: flex; justify-content: space-between; gap: 25px; font-size: 14px; color: var(--mid); }
     .jm .monogram { aspect-ratio: 1; background: var(--teal); color: var(--sand); border-radius: 50% 50% 0 0; display: flex; align-items: center; justify-content: center; position: relative; font: italic 150px 'Instrument Serif', serif; }
     .jm .monogram small { position: absolute; bottom: 33px; font: 11px 'DM Sans', sans-serif; letter-spacing: 2px; text-transform: uppercase; }
+    .jm .hero .portrait { max-width: 426px; justify-self: center; }
     .jm .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50% 50% 0 0; background: var(--teal); }
     .jm .page-head { padding-top: 70px; padding-bottom: 70px; }
     .jm .page-head h1 { max-width: 900px; margin-bottom: 0; }
@@ -157,9 +158,14 @@
       .jm .credentials { flex-wrap: wrap; gap: 8px 25px; }
       .jm .split { grid-template-columns: 1fr; gap: 22px; }
       .jm .monogram { max-width: 300px; width: 100%; font-size: 120px; }
-      .jm .portrait { max-width: 300px; }
+      .jm .hero .portrait { max-width: 230px; }
       .jm .page-head { padding-top: 34px; padding-bottom: 40px; }
     }
+    /* About page */
+    .jm .credentials span { text-wrap: balance; }
+    .jm .closing .closing-lead { max-width: 520px; margin: 0 auto 24px; font-size: 18px; color: var(--sand); }
+    .jm .closing .closing-terms { margin: 14px auto 20px; color: var(--sand); font-weight: 500; }
+    .jm .closing .closing-terms ~ p { margin-top: 4px; }
     /* Polish: price notes, arrow lists and quieter links (shared by every page) */
     .jm .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; line-height: 1.05; margin-bottom: 14px; }
     .jm .price small { margin-left: 0; line-height: 1.5; }
@@ -210,7 +216,8 @@
       <div>
         <div class="eyebrow">About</div>
         <h1>I'm Joe Markland, a <em>Career Coach.</em></h1>
-        <p class="lead">I work with capable people who are stuck at the point where knowing should have turned into doing, but hasn't.</p>
+        <p class="lead">I've been helping people think through career decisions since 2013. My background is in university careers and early-career professional development.</p>
+        <p class="lead">Some people come to me knowing exactly what they want to do. Others would quite like to work that bit out first.</p>
       </div>
       <img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" alt="Joe Markland, smiling, in a striped shirt against a plain green background" />
     </section>
@@ -226,12 +233,15 @@
     <section class="wrap section split">
       <div>
         <div class="eyebrow">Why this work</div>
-        <h2>Why I built the GAP Profile.</h2>
+        <h2>How do we decide what we're capable of?</h2>
       </div>
       <div>
-        <p class="big">I'm less interested in giving people more career advice, and more interested in understanding why they still feel stuck when they already know what to do.</p>
-        <p>That's the bit that got me. I kept seeing the same pattern in capable people: they had the insight, they had the advice, they usually had the plan. They just weren't acting on it.</p>
-        <p>So I built the GAP Profile as a starting point for that conversation. It explores four areas that may be relevant to feeling stuck. Your answers can help you reflect on what fits, what does not, and what you want to explore next.</p>
+        <p class="big">I'm fascinated by how we decide what's possible for ourselves.</p>
+        <p>You can have years of experience, a manager encouraging you to apply for a promotion and a succession of excellent performance reviews, and still be fairly convinced you're winging it.</p>
+        <p>Or you can spend years working towards a job, finally get it and find yourself wondering why you wanted it in the first place.</p>
+        <p>I'm interested in both.</p>
+        <p>What do you actually want? Where have your ideas about what you're capable of come from? And how much of what you've ruled out have you ever really explored?</p>
+        <p>That curiosity is also what led me to develop the GAP Profile, a free assessment that explores four areas that may be relevant to feeling stuck. Your answers can help you reflect on what fits, what does not, and what you want to explore next.</p>
       </div>
     </section>
 
@@ -265,10 +275,12 @@
     </section>
 
     <section class="dark closing">
-      <h2>My aim is for you to <em>not need me.</em></h2>
-      <p style="max-width:520px">Not sure where to start? You can take the free GAP Profile on your own, as a way to reflect before deciding anything, or get in touch about coaching directly. You don't need to do one before the other.</p>
-      <a class="btn amber" href="https://gapprofile.co.uk" style="margin-top:24px">Take the free GAP Profile <span aria-hidden="true">→</span></a>
-      <p>Or <a href="https://calendly.com/joemarkland86/career-coaching-session">book a 60-minute session</a> or <a href="mailto:joe@joemarkland.co.uk?subject=Enquiry%20about%20a%201%3A1%20session">email me about coaching</a>. One session is £125. Six are £600. <a href="/#sessions">See how it works</a>.</p>
+      <h2>My aim is for you <em>not to need me.</em></h2>
+      <p class="closing-lead">If there's something about your career you'd like to talk through, we can start with an hour.</p>
+      <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">Book a Career Coaching Session <span aria-hidden="true">→</span></a>
+      <p class="closing-terms">£125 · 60 minutes · Zoom or Chorley</p>
+      <p>Or <a href="mailto:joe@joemarkland.co.uk?subject=Enquiry%20about%20a%201%3A1%20session">email me first</a> if there's anything you'd like to ask.</p>
+      <p>You can also try the <a href="https://gapprofile.co.uk">free GAP Profile</a> in your own time.</p>
     </section>
   </main>
 
