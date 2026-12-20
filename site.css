@@ -1,0 +1,99 @@
+/* Shared spacing, type scale and column grid for every page.
+   Loaded last in <head>, so these values win over the older ones in each page's own <style>.
+   Change spacing or type sizes here, not page by page. */
+
+.jm {
+  --space-section: 44px;      /* ordinary section, top and bottom */
+  --space-major: 56px;        /* navy bands, and the total gap between two sections on the same background */
+  --space-head: 26px;         /* heading to whatever it introduces */
+  --space-column: clamp(32px, 4.4vw, 56px);
+  --eyebrow-drop: 34px;       /* lines right-hand text up with the heading, not the small label above it */
+}
+html { scroll-padding-top: 76px; }
+
+/* Type */
+.jm h1 { font-size: clamp(44px, 4.6vw, 66px); letter-spacing: -1.6px; margin: 0 0 24px; text-wrap: balance; }
+.jm h2 { font-size: clamp(36px, 3.5vw, 50px); letter-spacing: -.7px; margin: 0 0 var(--space-head); text-wrap: balance; }
+.jm h3 { font-size: clamp(24px, 2vw, 29px); line-height: 1.15; margin: 0 0 12px; text-wrap: balance; }
+.jm p, .jm li { text-wrap: pretty; }
+.jm .eyebrow { margin-bottom: 14px; }
+.jm .lead { line-height: 1.65; margin-bottom: 1em; }
+.jm :is(section, article, div, li) > p:last-child { margin-bottom: 0; }
+
+/* Teal text needs to be darker on the stone band to reach 4.5:1 */
+.jm .about, .jm .try { --teal: #1d675e; }
+
+/* Vertical rhythm */
+.jm .hero { padding-block: var(--space-section); }
+.jm .page-head { padding-block: var(--space-section); }
+.jm .section { padding-block: var(--space-section); }
+.jm .dark.section, .jm .closing { padding-block: var(--space-major); }
+/* Two sections in a row on the same background: one gap, not two stacked together */
+.jm .section.after-hero,
+.jm .page-head + .wrap.section,
+.jm .wrap.section:not(.resources) + .wrap.section { padding-top: calc(var(--space-major) - var(--space-section)); }
+
+/* One centre line for every two-column section */
+.jm :is(.section-head, .split, .method, .faq) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-column); }
+.jm .section-head { margin-bottom: 28px; }
+.jm .section-head p { align-self: start; max-width: none; }
+@media (min-width: 801px) {
+  .jm :is(.section-head, .split, .method) > div:first-child:has(> .eyebrow) + * { padding-top: var(--eyebrow-drop); }
+}
+.jm .steps { margin-top: 0; }
+.jm .step { padding: 18px 0; }
+.jm .step h3 { margin-bottom: 4px; }
+.jm .moment { padding-block: 24px; }
+.jm .moment h3 { margin-bottom: 10px; }
+.jm .lines li { padding: 15px 0; font-size: 18px; }
+/* The whole FAQ row is the tap target, not just the words */
+.jm details { padding: 0; }
+.jm details summary { padding: 17px 0; }
+.jm details p { margin: 0 30px 14px 0; }
+.jm details p:last-child { margin-bottom: 20px; }
+
+/* Prices: the £125 session is the one to see first */
+.jm .offer { padding: 32px; }
+.jm .offer h3 { margin: 0; }
+.jm .offer h3 + p { margin-top: 12px; }
+.jm .offer-top { margin-bottom: 12px; }
+.jm .price { margin: 12px 0; }
+.jm .offer p { margin-bottom: 20px; }
+.jm .offer .offer-note { margin: 16px 0 0; }
+.jm .offer.featured { background: var(--navy); border-color: var(--navy); color: var(--sand); }
+.jm .offer.featured :is(p, .offer-top, .price small) { color: #cfd0d9; }
+.jm .offer.featured a:not(.btn) { text-decoration-color: rgba(245,240,232,.4); }
+.jm .offer.featured a:not(.btn):hover { color: #8bc7b6; }
+.jm .offer.featured .btn { background: var(--amber); border-color: var(--amber); color: var(--navy); }
+.jm .offer.featured .btn:hover { background: #f0b23a; }
+.jm .offer.featured :focus-visible { outline-color: var(--amber); }
+
+/* GAP Profile note under the prices */
+.jm .section .gap-box { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-column); margin-top: 32px; padding-top: 32px; }
+.jm .section .gap-box h3 { margin: 0; font-size: clamp(25px, 2.2vw, 31px); }
+
+/* Closing invitation */
+.jm .closing h2 { font-size: clamp(36px, 3.5vw, 50px); margin-bottom: var(--space-head); }
+
+/* Footer links: comfortable to tap */
+.site-footer a { min-height: 32px; line-height: 32px; }
+
+@media (max-width: 800px) {
+  .jm { --space-section: 34px; --space-major: 40px; --space-head: 18px; --space-column: 16px; }
+  html { scroll-padding-top: 68px; }
+  .jm h1 { font-size: clamp(36px, 10.2vw, 44px); letter-spacing: -.8px; margin-bottom: 18px; }
+  .jm h2 { font-size: clamp(30px, 8vw, 36px); letter-spacing: -.5px; }
+  .jm h3 { font-size: 25px; }
+  .jm p { margin-bottom: .85em; }
+  .jm .closing h2 { font-size: clamp(30px, 8vw, 36px); }
+  .jm .hero { gap: 28px; }
+  .jm .section-head { margin-bottom: 22px; }
+  /* Stacked columns: the grid gap does the spacing, so the heading's own margin goes */
+  .jm :is(.section-head, .split, .method, .faq) > div:first-child > :last-child { margin-bottom: 0; }
+  .jm .offers { gap: 16px; }
+  .jm :is(.section-head, .split, .method, .faq), .jm .section .gap-box { grid-template-columns: minmax(0, 1fr); }
+  .jm .offer { padding: 24px 22px; }
+  .jm .method { gap: 26px; }
+  .jm .moment, .jm .moment + .moment { padding: 20px 0; }
+  .jm .lines li { font-size: 17px; padding: 13px 0; }
+}
