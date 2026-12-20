@@ -170,6 +170,16 @@
     .jm .article blockquote { border-left: 3px solid var(--teal); padding: 4px 0 4px 22px; margin: 0 0 1.2em; font-style: italic; color: var(--mid); }
     .jm .article .source { font-size: 14px; color: var(--mid); border-top: 1px solid var(--line); padding-top: 18px; margin-top: 48px; }
     .jm .article .cta-box { background: #fffaf2; border: 1px solid var(--line); padding: 30px; margin-top: 40px; }
+    /* GAP Profile note: belongs to the early-career card, so it sits under that column and before the managers' card on a phone */
+    .jm .gap-note { padding: 0 32px; }
+    .jm .gap-note h3 { font-size: 24px; margin-bottom: 8px; }
+    .jm .gap-note p { font-size: 16px; color: var(--mid); margin-bottom: 8px; }
+    .jm .gap-note .textlink { color: #205f56; display: inline-block; padding: 4px 0; }
+    @media (min-width: 801px) {
+      .jm .gap-note { grid-area: 2 / 1; }
+      .jm #managers { grid-area: 1 / 2; }
+    }
+    @media (max-width: 800px) { .jm .gap-note { padding: 6px 22px 14px; } }
   </style>
   <link rel="stylesheet" href="/navigation.css" />
   <script defer src="/navigation.js"></script>
@@ -183,9 +193,11 @@
       <nav class="nav-right" aria-label="Main">
         <a href="/#approach" class="nav-text-link optional">How I coach</a>
         <a href="/about/" class="nav-text-link optional">About</a>
+        <a href="https://gapprofile.co.uk/" class="nav-text-link optional">Free GAP Profile</a>
         <details>
           <summary>Explore</summary>
           <div class="explore-links">
+            <a href="https://gapprofile.co.uk/" class="small-only">Free GAP Profile</a>
             <a href="/about/">About Joe</a>
             <a href="/early-careers/" aria-current="page">Early careers &amp; managers</a>
             <a href="/dads/">Dads</a>
@@ -222,6 +234,11 @@
           <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">Book a 60-minute session <span aria-hidden="true">→</span></a>
           <p class="offer-note"><a href="/articles/first-job-not-going-well/">Read: First job not going how you hoped?</a></p>
         </article>
+        <div class="gap-note">
+          <h3>Know what you'd like to do next?</h3>
+          <p>If you've been meaning to apply, speak to your manager or put yourself forward for something, the free GAP Profile can help you explore what might be getting in the way.</p>
+          <p><a class="textlink" href="https://gapprofile.co.uk/">Try the free GAP Profile <span aria-hidden="true">→</span></a></p>
+        </div>
         <article class="offer" id="managers">
           <div class="offer-top"><span>For managers of early-career staff</span><span>02</span></div>
           <h2 class="card-title">Supporting someone new</h2>

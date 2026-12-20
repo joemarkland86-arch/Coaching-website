@@ -47,12 +47,17 @@
   padding: 12px 0;
 }
 .explore-links a + a { border-top: 1px solid #ded5c4; }
+/* Free GAP Profile sits in the header on wide screens and at the top of this menu on small ones */
+.explore-links .small-only { display: none; }
+.explore-links .small-only + a { border-top: 0; }
 .explore-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .site-header :focus-visible { outline: 2px solid #20665e; outline-offset: 3px; }
 @media (max-width: 800px) {
   .site-header .nav-text-link.optional { display: none; }
   .site-header .nav-right { font-size: 15px; gap: 16px; }
   .explore-links { position: fixed; inset: 68px 12px auto; width: auto; }
+  .explore-links .small-only { display: block; font-weight: 700; }
+  .explore-links .small-only + a { border-top: 1px solid #ded5c4; }
 }
 @media (max-width: 370px) {
   .site-header .nav-inner { padding-inline: 12px; }
