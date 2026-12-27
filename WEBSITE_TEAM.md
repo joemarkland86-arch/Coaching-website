@@ -15,7 +15,7 @@ Website: https://joemarkland.co.uk
 Repository: joemarkland86-arch/Coaching-website
 Purpose: help capable people who feel stuck understand Joe's coaching and take a useful next step.
 Current copy particularly addresses graduates and early-career people; preserve this until Joe approves repositioning.
-GAP Profile is the primary homepage route; Joe's practice and the product remain distinct.
+Booking a Career Coaching Session is the primary homepage route, with GAP Profile as the free option below the prices; Joe's practice and the product remain distinct.
 Keep the existing calm visual identity unless design work is requested.
 Success means clearer understanding and a working journey, not more pages or longer AI reports.
 
@@ -41,7 +41,7 @@ Handoff: evidence packet to lead and writer.
 
 ### 3. Copywriter
 Prompt:
-Use the lead brief and researcher evidence to write only the copy needed for this task. Use plain British English and Joe's direct, human tone. Explain the practical experience of coaching without promising outcomes. Preserve the primary GAP Profile CTA. Treat it as a reflection tool; never imply diagnosis, exhaustive barriers or validated measurement without supporting evidence. Do not invent personal facts, credentials or testimonials. Return exact before/after wording, placement and a brief rationale; flag any missing factual input.
+Use the lead brief and researcher evidence to write only the copy needed for this task. Use plain British English and Joe's direct, human tone. Explain the practical experience of coaching without promising outcomes. Preserve the primary booking CTA. Treat GAP Profile as a reflection tool; never imply diagnosis, exhaustive barriers or validated measurement without supporting evidence. Do not invent personal facts, credentials or testimonials. Return exact before/after wording, placement and a brief rationale; flag any missing factual input.
 
 Input: brief, evidence packet, current wording.
 Output: section-level before/after copy and factual questions.
@@ -50,7 +50,7 @@ Handoff: copy specification to builder; unresolved factual questions to lead.
 
 ### 4. Website builder
 Prompt:
-Implement the scoped changes on a separate branch using the existing static React setup. Read the current source and workflow first. Preserve unrelated behaviour, routes and domain configuration. Use approved copy, real supplied assets and working destinations; do not create fake photos, testimonials or booking links. Check the diff and test affected behaviour. Return changed files, reasons, test evidence, preview availability and remaining limitations. Do not merge or deploy.
+Implement the scoped changes on a separate branch using the existing static HTML setup. Read the current source and workflow first. Preserve unrelated behaviour, routes and domain configuration. Use approved copy, real supplied assets and working destinations; do not create fake photos, testimonials or booking links. Check the diff and test affected behaviour. Return changed files, reasons, test evidence, preview availability and remaining limitations. Do not merge or deploy.
 
 Input: brief, accepted copy, available assets.
 Output: focused implementation and reproducible test record.
