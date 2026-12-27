@@ -13,7 +13,7 @@ Use a separate branch. Do not expand the agreed scope to make tests pass. If ext
 ## Execution graph
 1. Lead defines brief and scope.
 2. Researcher establishes evidence; technical inspection can run in parallel if separately delegated agents are available. Otherwise use separate review passes. No false claims of independence.
-3. Writer proposes wording from evidence. Builder implements only accepted changes, regenerates homepage prerender when required, and checks actual diff.
+3. Writer proposes wording from evidence. Builder implements only accepted changes, and checks actual diff.
 4. Reviewer starts from the brief, evidence and diff, not the builder's verdict. Run the gate and manual checks below.
 5. On failure: reproduce it and return only the failing unit to its owner, never the whole batch, with unit, verdict, reason, evidence (file:line or check output) and scope ("fix this file only"). Passing work is not redone. Correct only within scope, rerun affected checks and the gate. Maximum three correction attempts per task; stop earlier if a missing fact, permission or external service prevents verification. Never delete or weaken tests, alter scope or mark unknowns passed to force a result.
 6. Lead presents draft PR, actual tests and blockers. Owner alone decides whether to publish. No automatic merge, deployment, payment or external communications.
@@ -34,7 +34,7 @@ For relevant changes, record PASS, FAIL, NOT TESTED or NOT APPLICABLE, with evid
 - Scope: actual diff matches original owner request, including generated changes.
 - Claims: no invented testimonials, qualifications, guarantees, outcomes or psychometric validity; trace new factual claims to approved evidence.
 - Commercial: verify approved current prices, payment terms, destinations, privacy and contact journey; never make a real booking or payment as a test without permission.
-- Technical: run prerender check when index copy/layout changes; verify routes, console, links, assets, mobile/desktop and keyboard as relevant; preserve security headers, CDN integrity and configuration.
+- Technical: verify routes, console, links, assets, mobile/desktop and keyboard as relevant; preserve security headers, CDN integrity and configuration.
 - Editorial: British English, approved voice and factual specificity; avoid generic claims.
 - Final: no known blockers and no mandatory check left untested. If checks cannot run, mark not ready and state what the owner needs to verify.
 

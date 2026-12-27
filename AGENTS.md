@@ -7,14 +7,14 @@ Optimise for visitor understanding, justified trust and a working next step.
 
 ## Read first
 Read WEBSITE_TEAM.md, the current index.html, CNAME and deployment workflow before edits.
-Current implementation: static index.html with React 18 loaded from CDN; no package manifest or build pipeline.
-Home is a single React page whose rendered HTML is also stored inside <div id="root"> in index.html (between the prerender markers) so search engines and AI assistants can read it without JavaScript. After ANY change to homepage copy or layout, run `python3 .github/prerender.py` and commit the result; `--check` reports whether it is out of date. About (/about/), For parents (/parents/), For dads (/dads/) and For university staff (/higher-education/) are static HTML pages so search engines can index each one; keep them in sitemap.xml. Old #/about and #/parents links redirect to the new pages, so preserve that redirect. Preserve direct links, refresh and back/forward navigation.
+Current implementation: static HTML pages, including the homepage (index.html); no framework, package manifest or build pipeline.
+About (/about/), For parents (/parents/), For dads (/dads/) and For university staff (/higher-education/) are static HTML pages so search engines can index each one; keep them in sitemap.xml. Old #/about and #/parents links redirect to the new pages, so preserve that redirect. Preserve direct links, refresh and back/forward navigation.
 Keep the existing stack unless a specific requirement justifies a change.
 
 ## Working rules
 - Use plain British English. Be specific, warm and credible; avoid generic coaching promises.
 - Never add source=chatgpt or other unrequested attribution parameters to links.
-- Keep GAP Profile as the primary homepage CTA. Preserve secondary contact routes.
+- Booking a Career Coaching Session is the primary homepage CTA (Joe, December 2026). GAP Profile sits below the prices as the free option. Preserve secondary contact routes.
 - Never invent testimonials, qualifications, client results, validation or scientific support.
 - Treat existing website claims as copy to verify, not evidence that they are true.
 - Do not describe GAP Profile as a diagnosis or a validated instrument without evidence.
