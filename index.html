@@ -171,14 +171,15 @@
     .jm .strip li { padding: 0; font-size: 15px; color: var(--mid); }
 
     /* Three situations, each with a question behind it */
-    .jm .card h3 { font-size: 23px; letter-spacing: -.2px; text-wrap: wrap; }
-    .jm .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; margin-bottom: 24px; }
-    .jm .card { background: #fffaf2; border: 1px solid var(--line); padding: 26px 26px 4px; }
+    .jm .card h3 { letter-spacing: -.2px; }
+    .jm .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-column); align-items: start; }
+    .jm .card { border-top: 1px solid var(--line); padding: 22px 0 0; }
     .jm .card > p { font-size: 16px; color: var(--mid); margin-bottom: 18px; }
-    @media (min-width: 1001px) { .jm .card > p { min-height: 5em; } }
-    .jm .card details, .jm .card details:first-child { border-bottom: 0; border-top: 1px solid var(--line); }
-    .jm .card summary { font-size: 16px; color: var(--teal); font-weight: 600; }
-    .jm .card .ask { display: grid; grid-template-columns: 48px 1fr; gap: 14px; margin-bottom: 22px; }
+    @media (min-width: 1001px) {
+      .jm .card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; align-self: stretch; }
+    }
+    .jm .card details { border: 0; padding: 0 0 12px; }
+    .jm .card summary { font-size: 16px; color: var(--teal); font-weight: 600; min-height: 44px; align-items: center; }
     .jm .paper { --teal: #1d675e; }
     .jm .meet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px var(--space-column); }
     .jm .meet p { color: var(--mid); }
@@ -189,29 +190,23 @@
       .jm .open-grid { gap: 26px; padding-top: 26px; padding-bottom: 28px; }
       .jm .opening .lead { font-size: 17px; }
       .jm .arch { justify-self: center; max-width: 250px; }
-      .jm .card { padding: 22px 20px 2px; }
+      .jm .card { padding: 20px 0 0; }
+      .jm .card > p { margin-bottom: 6px; }
     }
 
-    /* Written reflection, example conversation and booking steps */
+    /* Written reflection, coaching approach and booking steps */
     .jm .stone { background: var(--stone); --teal: #1d675e; }
     .jm .write h2 { max-width: 900px; margin-bottom: 26px; }
     .jm .write textarea { display: block; width: 100%; resize: none; overflow: hidden; background: transparent; color: var(--amber); border: 0; border-bottom: 2px solid #6b7090; border-radius: 0; padding: 6px 0 12px; font: clamp(26px, 3vw, 40px)/1.25 'Instrument Serif', Georgia, serif; }
     .jm .write textarea::placeholder { color: #a5a8bd; opacity: 1; }
-    .jm .write textarea:focus { outline: 0; border-color: var(--amber); }
-    .jm .write-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 18px; min-height: 54px; }
-    .jm .write-foot p { font-size: 15px; color: var(--pale); margin: 0; max-width: 430px; }
-    .jm .write-go:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-    .jm .write-go p:first-child { color: var(--sand); font-size: 17px; }
-    .jm .talk-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: var(--space-column); align-items: center; }
-    .jm .talk { background: #fffaf2; border: 1px solid var(--line); padding: 30px 32px 22px; }
-    .jm .talk b { display: block; font: 600 14px/1.4 'DM Sans', sans-serif; color: var(--mid); margin-bottom: 2px; }
-    .jm .talk .you { font-size: 18px; line-height: 1.5; margin: 0; }
-    .jm .talk .gap-line { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--mid); margin: 18px 0; }
-    .jm .talk .gap-line::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
-    .jm .talk .joe { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: center; margin: 24px 0 20px; }
-    .jm .talk .joe img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
-    .jm .talk .joe p { font: clamp(28px, 2.7vw, 38px)/1.12 'Instrument Serif', Georgia, serif; color: var(--navy); margin: 0; }
-    .jm .talk figcaption { font-size: 14px; color: var(--mid); }
+    .jm .write textarea:focus { border-color: var(--amber); }
+    .jm .answer { max-width: 760px; padding: 0; border: 0; }
+    .jm .answer summary { width: fit-content; min-height: 44px; align-items: center; color: var(--amber); gap: 12px; }
+    .jm .answer summary::after { color: inherit; }
+    .jm .answer p { color: var(--pale); margin: 10px 0 0; font-size: 15px; }
+    .jm .answer textarea { margin-top: 14px; }
+    .jm .approach-grid { display: grid; gap: var(--space-column); }
+    .jm .approach-grid > div > p:not(.eyebrow) { color: var(--mid); }
     .jm .flow { list-style: none; }
     .jm .flow li { padding: 16px 0; border-top: 1px solid var(--line); }
     .jm .flow h3 { font-size: 24px; margin: 0 0 4px; }
@@ -222,10 +217,7 @@
     .jm #echo { color: var(--pale); font-size: 17px; margin: 12px 0 0; }
     .book-bar { display: none; }
     @media (max-width: 800px) {
-      .jm .talk-grid, .jm .after { grid-template-columns: minmax(0, 1fr); }
-      .jm .talk { padding: 22px 20px 18px; }
-      .jm .talk .joe { grid-template-columns: 52px 1fr; gap: 14px; }
-      .jm .talk .joe img { width: 52px; height: 52px; }
+      .jm .approach-grid, .jm .after { grid-template-columns: minmax(0, 1fr); }
       .jm .after { gap: 10px; }
       .book-bar:not([hidden]) { position: fixed; inset: auto 0 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fffaf2; border-top: 1px solid #d9d2c6; padding: 10px 23px calc(10px + env(safe-area-inset-bottom)); font: 500 15px 'DM Sans', sans-serif; color: #2c2a25; }
       .book-bar .btn { background: #e9a319; color: #1a1f3d; font-weight: 600; text-decoration: none; padding: 12px 18px; }
@@ -241,12 +233,9 @@
     .jm .textlink:hover, .jm .strip a:hover { text-decoration: underline; }
     .jm .card .ask { display: block; border-left: 2px solid var(--amber); padding-left: 16px; margin: 0 0 24px; font: 25px/1.2 'Instrument Serif', Georgia, serif; color: var(--navy); }
     .jm .write textarea { padding-bottom: 10px; }
-    .jm .write-foot { min-height: 0; margin-top: 20px; }
-    @media (min-width: 1100px) { .jm .write-foot .write-go p { max-width: none; } }
-    .jm .write-copy:not([hidden]) { flex-basis: 100%; max-width: none; margin-top: -4px; }
-    .jm .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-    .jm .talk-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-    .jm .quote { border-left: 2px solid var(--amber); padding-left: 23px; margin: 28px 0 0; font: italic 29px/1.3 'Instrument Serif', Georgia, serif; }
+    .jm .answer summary:hover { color: #ffce60; }
+    .jm .answer .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .jm .approach-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
     .jm .flow li { display: grid; grid-template-columns: 35px 1fr; gap: 15px; padding: 22px 0; border-top: 0; border-bottom: 1px solid var(--line); }
     .jm .flow li:first-child { border-top: 1px solid var(--line); }
     .jm .flow li > span { font: italic 22px/1.3 'Instrument Serif', Georgia, serif; color: var(--teal); }
@@ -273,17 +262,11 @@
     .jm .result .result-line { font: italic 22px/1.35 'Instrument Serif', Georgia, serif; color: var(--mid); margin-bottom: 14px; }
     .jm .result p { font-size: 16px; line-height: 1.55; }
     .jm .result .reflection { font-weight: 600; color: var(--teal); margin: 0; }
-    .jm .explore { display: grid; grid-template-columns: .7fr 1.3fr; gap: 20px var(--space-column); }
-    .jm .explore h2 { margin: 0; }
-    .jm .explore-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
-    .jm .explore-grid a { border-top: 1px solid var(--line); padding: 14px 0; color: var(--teal); text-decoration: none; }
-    .jm .explore-grid a::after { content: '\2192'; float: right; }
-    .jm .explore-grid a:hover { text-decoration: underline; }
     .jm #echo { font: italic 24px/1.3 'Instrument Serif', Georgia, serif; overflow-wrap: anywhere; }
     @media (max-width: 800px) {
-      .jm .talk-grid, .jm .offers, .jm .after, .jm .gap-grid, .jm .explore, .jm .explore-grid { grid-template-columns: minmax(0, 1fr); }
-      .jm .quote { font-size: 26px; margin-top: 22px; padding-left: 18px; }
+      .jm .approach-grid, .jm .offers, .jm .after, .jm .gap-grid { grid-template-columns: minmax(0, 1fr); }
       .jm .flow { margin-top: 6px; }
+      .jm .flow li { padding: 17px 0; grid-template-columns: 25px 1fr; gap: 10px; }
       .jm .flow h3 { font-size: 25px; }
       .jm .offer { padding: 28px 22px; }
       .jm .price { font-size: 52px; }
@@ -312,12 +295,9 @@
           <div class="explore-links">
             <a href="https://gapprofile.co.uk/" class="small-only">Free GAP Profile</a>
             <a href="/about/">About Joe</a>
-            <a href="/early-careers/">Early careers &amp; managers</a>
-            <a href="/dads/">Dads</a>
-            <a href="/higher-education/">University staff</a>
-            <a href="/parents/">Parents &amp; supporters</a>
-            <a href="/career-coach-manchester/">Career coaching for Manchester</a>
-            <a href="/disc/">DISC profiles</a>
+            <a class="small-only" href="#approach">How I coach</a>
+            <a href="#questions">Coaching questions</a>
+            <a href="#faq">Before we talk</a>
             <a href="/articles/first-job-not-going-well/">First job not going well?</a>
             <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
           </div>
@@ -334,7 +314,7 @@
         <div>
           <p class="eyebrow">Career coaching · Chorley &amp; online</p>
           <h1>If you already know what you should be doing… <em>what's actually stopping you?</em></h1>
-          <p class="lead">I'm Joe. I've been helping people think through career decisions since 2013. You can come with two job offers and a spreadsheet, or just a feeling you can't do another year of this.</p>
+          <p class="lead">I'm Joe. I've been helping people think through career decisions since 2013. You can come with two job offers and a spreadsheet, a promotion you're talking yourself out of, or no idea what you want to do next.</p>
           <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
           <p class="under">60 minutes · £125. <a href="#sessions">See all prices</a> or <a href="#gap-profile">try the free GAP Profile</a>.</p>
         </div>
@@ -352,31 +332,31 @@
         <div class="section-head">
           <div><p class="eyebrow">Sound familiar?</p>
           <h2>On paper, things are fine. <em>But you're the one living it.</em></h2></div>
-          <p>You might be in line for a promotion you're not sure you want, or have had that conversation with your manager several times already. Admittedly, only in the car on the way home.</p>
+          <p>Your last appraisal went well. So did the one before it. You're still doing exactly the same job.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <h3>“It was only meant to be temporary.”</h3>
-            <p>You've been there five years. You know what you'd miss if you left. What you'd go on to do is another matter.</p>
-            <details open>
+            <h3>“I thought I'd be further ahead by now.”</h3>
+            <p>Someone you helped train has just been promoted. You're genuinely pleased for them. You're also wondering what on earth you're doing wrong.</p>
+            <details>
               <summary>What I might ask you</summary>
               <p class="ask">What did you think you'd be doing by now?</p>
             </details>
           </article>
           <article class="card">
-            <h3>“Depends which day you ask me.”</h3>
-            <p>More money, a longer commute and two fewer evenings at home. You can make a decent case either way.</p>
+            <h3>“I know I could do that job.”</h3>
+            <p>You meet most of the criteria. Unfortunately, you've become particularly interested in the two you don't.</p>
             <details>
               <summary>What I might ask you</summary>
-              <p class="ask">What changes on the days you want to take it?</p>
+              <p class="ask">What have you done that you haven't given yourself credit for?</p>
             </details>
           </article>
           <article class="card">
-            <h3>“I keep looking. I never apply.”</h3>
-            <p>You know the person specification by heart. The closing date was yesterday.</p>
+            <h3>“I actually quite like my job.”</h3>
+            <p>You like the people and the flexibility. You'd just quite like to be learning something again.</p>
             <details>
               <summary>What I might ask you</summary>
-              <p class="ask">How did you feel when you realised you'd missed the closing date?</p>
+              <p class="ask">When did you last feel stretched in a way you enjoyed?</p>
             </details>
           </article>
         </div>
@@ -386,42 +366,27 @@
     <section class="dark write" id="write">
       <div class="wrap section">
         <h2 id="write-q">Picture yourself a year from now, and nothing has changed. What do you wish you'd done today?</h2>
-        <textarea id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
-        <div class="write-foot">
-          <p id="write-note">Writing it down is optional. It stays on this page and isn't sent or saved anywhere.</p>
-          <div class="write-go">
-            <p>If that stopped you for a moment, that's worth following.</p>
-            <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied">to paste into the booking form, if you'd like to bring them.</span></p>
-        </div>
+        <details class="answer">
+          <summary>Write your answer</summary>
+          <textarea autocomplete="off" id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
+          <p id="write-note">Your answer stays on this page. You can copy it into the booking form if you'd like to bring it along.</p>
+          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied"></span></p>
+        </details>
       </div>
     </section>
 
     <section class="wrap section" id="approach">
-      <div class="section-head">
-        <div><p class="eyebrow">How I coach</p>
-        <h2>What it sounds like.</h2></div>
+      <div class="approach-grid">
         <div>
-          <p>You know your situation better than I do. I'll notice the word you keep coming back to, or the thing you mentioned in passing that probably mattered.</p>
+          <p class="eyebrow">How I coach</p>
+          <h2>What happens in a session?</h2>
           <p>I'm interested in the things you've ruled out for yourself, and how you came to the conclusion they weren't for you.</p>
-        </div>
-      </div>
-      <div class="talk-grid">
-        <div>
-          <figure class="talk">
-            <p class="you"><b>You</b>Leaving would be daft. The pension's good, I know everyone and it's ten minutes from home.</p>
-            <p class="gap-line">Twenty minutes later</p>
-            <p class="you"><b>You</b>I mean, I look at jobs most Sundays. But everyone does that.</p>
-            <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
-            <figcaption>An illustration, not a client's story.</figcaption>
-          </figure>
-          <p class="quote">“I'll say what I notice. You get to decide what fits.”</p>
+          <p>You might come along wondering whether you'd get a particular job. I'd be just as interested in whether you'd enjoy it.</p>
         </div>
         <ol class="flow">
-          <li><span aria-hidden="true">01</span><div><h3>Work out what matters today.</h3><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></div></li>
-          <li><span aria-hidden="true">02</span><div><h3>Look at what's in the way.</h3><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></div></li>
-          <li><span aria-hidden="true">03</span><div><h3>Decide what to do with it.</h3><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></div></li>
+          <li><span aria-hidden="true">01</span><div><h3>What do you want more of?</h3><p>The next job up involves managing a team. How much of your week would you actually like to spend managing people?</p></div></li>
+          <li><span aria-hidden="true">02</span><div><h3>What's making you hesitate?</h3><p>Perhaps you'd love to lead the team, but you've never formally managed anyone. What do people already come to you for?</p></div></li>
+          <li><span aria-hidden="true">03</span><div><h3>What could you find out?</h3><p>We could work out what to ask someone doing the job, or rehearse that conversation you've already had with your manager several times. Admittedly, only in the car on the way home.</p></div></li>
         </ol>
       </div>
     </section>
@@ -431,7 +396,8 @@
         <div><p class="eyebrow">The person you'll be talking to</p>
         <h2>I'm Joe.<br /><em>Nice to meet you.</em></h2></div>
         <div>
-          <p>My background is in university careers. I now work in graduate development, coaching people and running workshops across the UK. I've spent much of my career helping other people work out what to do with theirs.</p>
+          <p>I've spent much of my career helping other people work out what to do with theirs.</p>
+          <p>My background is in university careers. I now work in graduate development, coaching people and designing and delivering workshops across the UK.</p>
           <p>I've always been interested in how what we believe about ourselves shapes the careers we end up having. What we go after, what we talk ourselves out of and what we never even consider.</p>
           <p>I also follow Manchester United, so I do understand sticking with something long after it stopped making you happy.</p>
           <p><a class="textlink" href="/about/">More about me <span aria-hidden="true">→</span></a></p>
@@ -444,20 +410,20 @@
         <div class="section-head">
           <div><p class="eyebrow">Coaching and prices</p>
           <h2>Start with one conversation.</h2></div>
-          <p>One session is a complete piece of work on its own, and there's no pressure to book more. If another hour would help in a fortnight or in six months, you can book again for £125.</p>
+          <p>You can book a single session and leave it there. If you decide you'd like three, the first one counts towards the price.</p>
         </div>
         <div class="offers">
           <article class="offer featured">
             <h3>Career Coaching Session</h3>
             <div class="price">£125<small>60 minutes · Zoom or in Chorley</small></div>
-            <p>Bring one decision, a conversation you're putting off or a nagging sense that something needs to change. We'll work out what you want to leave with and what you could try next.</p>
+            <p>We could talk through a role you're considering, look at what's been happening in interviews or practise asking your manager for the opportunity to lead a project.</p>
             <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
             <p class="offer-note">Not ready to book? <a href="mailto:joe@joemarkland.co.uk?subject=Question%20before%20booking">Email me a couple of lines about where you are</a>. There's no charge for asking.</p>
           </article>
           <article class="offer">
             <h3>Three coaching sessions</h3>
             <div class="price">£325<small>60 minutes each · Zoom or in Chorley</small></div>
-            <p>Have you had enough of the job, or just the place you work? We could work out what you'd like to change, talk through how to raise it with your manager and pick it up again once you've had that conversation.</p>
+            <p>Sometimes the interesting bit happens between conversations. You might speak to your manager or put yourself forward for something. We can pick up what happened, what you learnt and what you'd like to do next.</p>
             <a class="btn" href="mailto:joe@joemarkland.co.uk?subject=Three%20coaching%20sessions">Ask about three sessions <span aria-hidden="true">→</span></a>
             <p class="offer-note">Already had a £125 session? It counts as the first of the three, so the other two cost £200 altogether. There's no deadline for deciding.</p>
           </article>
@@ -495,7 +461,7 @@
       </div>
     </div></section>
 
-    <section class="wrap section faq-sec">
+    <section class="wrap section faq-sec" id="faq">
       <div class="faq">
         <div>
           <h2>Before we talk.</h2>
@@ -510,8 +476,12 @@
             <p>One might be enough. If another would help in a fortnight or in six months, you can book it then. My aim is for you not to need me.</p>
           </details>
           <details>
-            <summary>What if I decide to stay where I am?</summary>
-            <p>That's a decision too. Choosing to stay is different from never getting round to leaving.</p>
+            <summary>What if I want to stay where I work?</summary>
+            <p>What would you like to be different about the job you've got? We could explore the work you'd like more of and how to raise it with your manager.</p>
+          </details>
+          <details>
+            <summary>Can I bring an application or an interview question?</summary>
+            <p>Yes. Bring the job advert or a question you struggled with. We can explore what you want the employer to understand about you and practise putting it into your own words.</p>
           </details>
           <details>
             <summary>Could I just talk this through with an AI?</summary>
@@ -521,9 +491,9 @@
           </details>
           <details>
             <summary>Do I actually need a coach?</summary>
-            <p>You might not. For help with a CV, or to find out what a job involves, try a careers adviser. The <a href="https://nationalcareers.service.gov.uk/">National Careers Service</a> is free in England. To find out what the work is really like, talk to someone who does it.</p>
+            <p>You might not. If you just want information about a role or help with the layout of your CV, a careers adviser is a good place to start. The <a href="https://nationalcareers.service.gov.uk/">National Careers Service</a> is free in England. To find out what the work is really like, talk to someone who does it.</p>
             <p>If this is affecting your health, start with your GP. Coaching doesn't provide mental health treatment.</p>
-            <p>If you've got the information and you're still stuck, that's what I do.</p>
+            <p>If you've got the information and you're still going round in circles, that's something we can work through together.</p>
           </details>
           <details>
             <summary>I'm looking for support for my son or daughter.</summary>
@@ -532,21 +502,6 @@
         </div>
       </div>
     </section>
-
-    <section class="stone"><div class="wrap section explore">
-      <div><p class="eyebrow">Explore</p>
-      <h2>Something more specific?</h2></div>
-      <div class="explore-grid">
-        <a href="/early-careers/">Early careers &amp; managers</a>
-        <a href="/dads/">Dads</a>
-        <a href="/higher-education/">University staff</a>
-        <a href="/parents/">Parents &amp; supporters</a>
-        <a href="/career-coach-manchester/">Career coaching for Manchester</a>
-        <a href="/disc/">DISC profiles</a>
-        <a href="/articles/first-job-not-going-well/">First job not going well?</a>
-        <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
-      </div>
-    </div></section>
 
     <section class="dark closing">
       <div class="wrap">
@@ -571,6 +526,9 @@
         <a href="/dads/">For dads</a>
         <a href="/early-careers/">Early careers</a>
         <a href="/disc/">DISC profiles</a>
+        <a href="/career-coach-manchester/">Career coaching for Manchester</a>
+        <a href="/articles/first-job-not-going-well/">First job not going well?</a>
+        <a href="/articles/needs-more-initiative/">What does initiative look like?</a>
         <a href="mailto:joe@joemarkland.co.uk">joe@joemarkland.co.uk</a>
         <a href="https://www.linkedin.com/in/joe-markland-coaching" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
