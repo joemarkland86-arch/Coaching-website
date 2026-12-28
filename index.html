@@ -337,6 +337,10 @@
     .jm.home .write { background: none; text-align: center; padding-top: var(--space-section); }
     .jm.home .write .wrap { background: var(--deep); border-radius: var(--round); }
     .jm.home .write h2 { max-width: 860px; margin: 0 auto 12px; font-size: clamp(36px, 4.2vw, 60px); }
+    .jm.home .sell { display: grid; gap: 14px; border-top: 1px solid var(--line); padding: 24px 0 32px; }
+    .jm.home .sell p { color: var(--mid); margin: 0 0 10px; }
+    .jm.home .sell h3 { font-size: clamp(30px, 3.2vw, 46px); line-height: 1.08; color: var(--navy); margin: 0; }
+    .jm.home .sell .sell-last { font: italic clamp(25px, 2.3vw, 32px)/1.2 'Instrument Serif', Georgia, serif; color: var(--teal); margin: 16px 0 0; }
     .jm.home .write-sub { font: italic clamp(22px, 2.2vw, 30px)/1.3 'Instrument Serif', Georgia, serif; color: #dbe7e3; margin: 0 auto 30px; }
     .jm.home .answer { margin-inline: auto; }
     .jm.home .answer summary { margin-inline: auto; border: 1px solid var(--amber); border-radius: 99px; padding: 10px 26px; }
@@ -458,6 +462,23 @@
       .jm.home .open-grid > div { padding: 44px 0; }
       .jm.home h1 em { white-space: normal; }
       .jm.home .arch { min-height: 480px; }
+    }
+    @media (min-width: 1001px) {
+      /* Prices: the words read straight down the left, into the £125 card beside them */
+      .jm.home #sessions .section { display: grid; grid-template: "head card" auto "sell card" 1fr "three three" auto "after after" auto / minmax(0, 1fr) minmax(0, 1fr); column-gap: 72px; }
+      .jm.home #sessions .section-head { grid-area: head; display: block; margin: 0 0 28px; }
+      .jm.home #sessions .section-head > p { margin: 14px 0 0; }
+      .jm.home .sell { grid-area: sell; align-content: start; padding: 28px 0 0; }
+      .jm.home .sell p:not(.sell-last) { font-size: 20px; line-height: 1.55; }
+      .jm.home .offers { display: contents; }
+      .jm.home .offer.featured { grid-area: card; }
+      .jm.home .offer:not(.featured) { grid-area: three; display: grid; grid-template: auto 1fr / minmax(210px, 3fr) minmax(0, 5fr) minmax(286px, 4fr); column-gap: clamp(28px, 3.4vw, 48px); align-items: start; margin-top: 28px; padding: 34px 44px; }
+      .jm.home .offer:not(.featured) .price { display: block; font-size: 60px; margin: -8px 0 0; }
+      .jm.home .offer:not(.featured) .price small { display: block; margin-top: 8px; text-wrap: balance; }
+      .jm.home .offer:not(.featured) > p:not(.offer-note) { grid-area: 1 / 2 / 3 / 3; margin: 0; }
+      .jm.home .offer:not(.featured) .btn { grid-area: 1 / 3; justify-self: start; margin: 0; white-space: nowrap; }
+      .jm.home .offer:not(.featured) .offer-note { grid-area: 2 / 3; }
+      .jm.home .after { grid-area: after; }
     }
     @media (min-width: 801px) and (max-width: 1000px) {
       .jm.home .talk-grid, .jm.home .meet, .jm.home #questions .section { display: block; }
@@ -626,6 +647,16 @@
           <div><p class="eyebrow">Coaching and prices</p>
           <h2>Start with one conversation.</h2></div>
           <p>You can book a single session and leave it there. If you decide you'd like three, the first one counts towards the price.</p>
+        </div>
+        <div class="sell">
+          <div>
+            <p>This is the direct ‘what it boils down to’ hard sell.</p>
+            <h3>How long have you been thinking about this?</h3>
+          </div>
+          <div>
+            <p>If you'd known then that you'd still be thinking about it now, would you have paid £125 for an hour to help you work out what to do next?</p>
+            <p class="sell-last">And what about this time next year?</p>
+          </div>
         </div>
         <div class="offers">
           <article class="offer featured">
