@@ -199,12 +199,11 @@
     .jm .write h2 { max-width: 900px; margin-bottom: 26px; }
     .jm .write textarea { display: block; width: 100%; resize: none; overflow: hidden; background: transparent; color: var(--amber); border: 0; border-bottom: 2px solid #6b7090; border-radius: 0; padding: 6px 0 12px; font: clamp(26px, 3vw, 40px)/1.25 'Instrument Serif', Georgia, serif; }
     .jm .write textarea::placeholder { color: #a5a8bd; opacity: 1; }
-    .jm .write textarea:focus { border-color: var(--amber); }
-    .jm .answer { max-width: 760px; padding: 0; border: 0; }
-    .jm .answer summary { width: fit-content; min-height: 44px; align-items: center; color: var(--amber); gap: 12px; }
-    .jm .answer summary::after { color: inherit; }
-    .jm .answer p { color: var(--pale); margin: 10px 0 0; font-size: 15px; }
-    .jm .answer textarea { margin-top: 14px; }
+    .jm .write textarea:focus { outline: 0; border-color: var(--amber); }
+    .jm .write-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 18px; min-height: 54px; }
+    .jm .write-foot p { font-size: 15px; color: var(--pale); margin: 0; max-width: 430px; }
+    .jm .write-go:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+    .jm .write-go p:first-child { color: var(--sand); font-size: 17px; }
     .jm .approach-grid { display: grid; gap: var(--space-column); }
     .jm .approach-grid > div > p:not(.eyebrow) { color: var(--mid); }
     .jm .flow { list-style: none; }
@@ -233,8 +232,10 @@
     .jm .textlink:hover, .jm .strip a:hover { text-decoration: underline; }
     .jm .card .ask { display: block; border-left: 2px solid var(--amber); padding-left: 16px; margin: 0 0 24px; font: 25px/1.2 'Instrument Serif', Georgia, serif; color: var(--navy); }
     .jm .write textarea { padding-bottom: 10px; }
-    .jm .answer summary:hover { color: #ffce60; }
-    .jm .answer .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .jm .write-foot { min-height: 0; margin-top: 20px; }
+    @media (min-width: 1100px) { .jm .write-foot .write-go p { max-width: none; } }
+    .jm .write-copy:not([hidden]) { flex-basis: 100%; max-width: none; margin-top: -4px; }
+    .jm .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
     .jm .approach-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
     .jm .flow li { display: grid; grid-template-columns: 35px 1fr; gap: 15px; padding: 22px 0; border-top: 0; border-bottom: 1px solid var(--line); }
     .jm .flow li:first-child { border-top: 1px solid var(--line); }
@@ -366,12 +367,15 @@
     <section class="dark write" id="write">
       <div class="wrap section">
         <h2 id="write-q">Picture yourself a year from now, and nothing has changed. What do you wish you'd done today?</h2>
-        <details class="answer">
-          <summary>Write your answer</summary>
-          <textarea autocomplete="off" id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
-          <p id="write-note">Your answer stays on this page. You can copy it into the booking form if you'd like to bring it along.</p>
-          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied"></span></p>
-        </details>
+        <textarea id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
+        <div class="write-foot">
+          <p id="write-note">Writing it down is optional. It stays on this page and isn't sent or saved anywhere.</p>
+          <div class="write-go">
+            <p>If that stopped you for a moment, that's worth following.</p>
+            <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied">to paste into the booking form, if you'd like to bring them.</span></p>
+        </div>
       </div>
     </section>
 
@@ -416,7 +420,7 @@
           <article class="offer featured">
             <h3>Career Coaching Session</h3>
             <div class="price">£125<small>60 minutes · Zoom or in Chorley</small></div>
-            <p>We could compare two job offers, practise an interview answer or work out what it is about Monday morning that starts bothering you on Sunday afternoon.</p>
+            <p>Bring a career decision, a conversation you are putting off or a move you want to explore. In 60 minutes on Zoom or in Chorley, we can examine your assumptions and circumstances and work through what you want to do next. You can book with or without a GAP Profile result.</p>
             <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
             <p class="offer-note">Not ready to book? <a href="mailto:joe@joemarkland.co.uk?subject=Question%20before%20booking">Email me a couple of lines about where you are</a>. There's no charge for asking.</p>
           </article>
@@ -494,7 +498,7 @@
             <summary>Do I actually need a coach?</summary>
             <p>You might not. If you just want information about a role or help with the layout of your CV, a careers adviser is a good place to start. The <a href="https://nationalcareers.service.gov.uk/">National Careers Service</a> is free in England. To find out what the work is really like, talk to someone who does it.</p>
             <p>If this is affecting your health, start with your GP. Coaching doesn't provide mental health treatment.</p>
-            <p>If you've got the information and you're still going round in circles, that's something we can work through together.</p>
+            <p>If you've got the information and you're still stuck, that's what I do.</p>
           </details>
           <details>
             <summary>I'm looking for support for my son or daughter.</summary>
