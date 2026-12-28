@@ -199,13 +199,22 @@
     .jm .write h2 { max-width: 900px; margin-bottom: 26px; }
     .jm .write textarea { display: block; width: 100%; resize: none; overflow: hidden; background: transparent; color: var(--amber); border: 0; border-bottom: 2px solid #6b7090; border-radius: 0; padding: 6px 0 12px; font: clamp(26px, 3vw, 40px)/1.25 'Instrument Serif', Georgia, serif; }
     .jm .write textarea::placeholder { color: #a5a8bd; opacity: 1; }
-    .jm .write textarea:focus { outline: 0; border-color: var(--amber); }
-    .jm .write-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 18px; min-height: 54px; }
-    .jm .write-foot p { font-size: 15px; color: var(--pale); margin: 0; max-width: 430px; }
-    .jm .write-go:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-    .jm .write-go p:first-child { color: var(--sand); font-size: 17px; }
-    .jm .approach-grid { display: grid; gap: var(--space-column); }
-    .jm .approach-grid > div > p:not(.eyebrow) { color: var(--mid); }
+    .jm .write textarea:focus { border-color: var(--amber); }
+    .jm .answer { max-width: 760px; padding: 0; border: 0; }
+    .jm .answer summary { width: fit-content; min-height: 44px; align-items: center; color: var(--amber); gap: 12px; }
+    .jm .answer summary::after { color: inherit; }
+    .jm .answer p { color: var(--pale); margin: 10px 0 0; font-size: 15px; }
+    .jm .answer textarea { margin-top: 14px; }
+    .jm .talk-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: var(--space-column); align-items: center; }
+    .jm .talk { background: #fffaf2; border: 1px solid var(--line); padding: 30px 32px 22px; }
+    .jm .talk b { display: block; font: 600 14px/1.4 'DM Sans', sans-serif; color: var(--mid); margin-bottom: 2px; }
+    .jm .talk .you { font-size: 18px; line-height: 1.5; margin: 0; }
+    .jm .talk .gap-line { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--mid); margin: 18px 0; }
+    .jm .talk .gap-line::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
+    .jm .talk .joe { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: center; margin: 24px 0 20px; }
+    .jm .talk .joe img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+    .jm .talk .joe p { font: clamp(28px, 2.7vw, 38px)/1.12 'Instrument Serif', Georgia, serif; color: var(--navy); margin: 0; }
+    .jm .talk figcaption { font-size: 14px; color: var(--mid); }
     .jm .flow { list-style: none; }
     .jm .flow li { padding: 16px 0; border-top: 1px solid var(--line); }
     .jm .flow h3 { font-size: 24px; margin: 0 0 4px; }
@@ -216,7 +225,10 @@
     .jm #echo { color: var(--pale); font-size: 17px; margin: 12px 0 0; }
     .book-bar { display: none; }
     @media (max-width: 800px) {
-      .jm .approach-grid, .jm .after { grid-template-columns: minmax(0, 1fr); }
+      .jm .talk-grid, .jm .after { grid-template-columns: minmax(0, 1fr); }
+      .jm .talk { padding: 22px 20px 18px; }
+      .jm .talk .joe { grid-template-columns: 52px 1fr; gap: 14px; }
+      .jm .talk .joe img { width: 52px; height: 52px; }
       .jm .after { gap: 10px; }
       .book-bar:not([hidden]) { position: fixed; inset: auto 0 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fffaf2; border-top: 1px solid #d9d2c6; padding: 10px 23px calc(10px + env(safe-area-inset-bottom)); font: 500 15px 'DM Sans', sans-serif; color: #2c2a25; }
       .book-bar .btn { background: #e9a319; color: #1a1f3d; font-weight: 600; text-decoration: none; padding: 12px 18px; }
@@ -232,11 +244,10 @@
     .jm .textlink:hover, .jm .strip a:hover { text-decoration: underline; }
     .jm .card .ask { display: block; border-left: 2px solid var(--amber); padding-left: 16px; margin: 0 0 24px; font: 25px/1.2 'Instrument Serif', Georgia, serif; color: var(--navy); }
     .jm .write textarea { padding-bottom: 10px; }
-    .jm .write-foot { min-height: 0; margin-top: 20px; }
-    @media (min-width: 1100px) { .jm .write-foot .write-go p { max-width: none; } }
-    .jm .write-copy:not([hidden]) { flex-basis: 100%; max-width: none; margin-top: -4px; }
-    .jm .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-    .jm .approach-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+    .jm .answer summary:hover { color: #ffce60; }
+    .jm .answer .write-copy button { font: inherit; font-weight: 600; color: var(--amber); background: none; border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .jm .talk-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+    .jm .quote { border-left: 2px solid var(--amber); padding-left: 23px; margin: 28px 0 0; font: italic 29px/1.3 'Instrument Serif', Georgia, serif; }
     .jm .flow li { display: grid; grid-template-columns: 35px 1fr; gap: 15px; padding: 22px 0; border-top: 0; border-bottom: 1px solid var(--line); }
     .jm .flow li:first-child { border-top: 1px solid var(--line); }
     .jm .flow li > span { font: italic 22px/1.3 'Instrument Serif', Georgia, serif; color: var(--teal); }
@@ -265,7 +276,8 @@
     .jm .result .reflection { font-weight: 600; color: var(--teal); margin: 0; }
     .jm #echo { font: italic 24px/1.3 'Instrument Serif', Georgia, serif; overflow-wrap: anywhere; }
     @media (max-width: 800px) {
-      .jm .approach-grid, .jm .offers, .jm .after, .jm .gap-grid { grid-template-columns: minmax(0, 1fr); }
+      .jm .talk-grid, .jm .offers, .jm .after, .jm .gap-grid { grid-template-columns: minmax(0, 1fr); }
+      .jm .quote { font-size: 26px; margin-top: 22px; padding-left: 18px; }
       .jm .flow { margin-top: 6px; }
       .jm .flow li { padding: 17px 0; grid-template-columns: 25px 1fr; gap: 10px; }
       .jm .flow h3 { font-size: 25px; }
@@ -333,7 +345,7 @@
         <div class="section-head">
           <div><p class="eyebrow">Sound familiar?</p>
           <h2>On paper, things are fine. <em>But you're the one living it.</em></h2></div>
-          <p>Your last appraisal went well. So did the one before it. You're still doing exactly the same job.</p>
+          <p>You might be in line for a promotion you're not sure you want, or have had that conversation with your manager several times already. Admittedly, only in the car on the way home.</p>
         </div>
         <div class="cards">
           <article class="card">
@@ -345,11 +357,11 @@
             </details>
           </article>
           <article class="card">
-            <h3>“I know I could do that job.”</h3>
-            <p>You keep getting interviews. Someone else keeps getting the job. You can think of a brilliant answer to that last question now.</p>
+            <h3>“Depends which day you ask me.”</h3>
+            <p>More money, a longer commute and two fewer evenings at home. You can make a decent case either way.</p>
             <details>
               <summary>What I might ask you</summary>
-              <p class="ask">What did you want them to know about you that you didn't get across?</p>
+              <p class="ask">What changes on the days you want to take it?</p>
             </details>
           </article>
           <article class="card">
@@ -367,30 +379,39 @@
     <section class="dark write" id="write">
       <div class="wrap section">
         <h2 id="write-q">Picture yourself a year from now, and nothing has changed. What do you wish you'd done today?</h2>
-        <textarea id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
-        <div class="write-foot">
-          <p id="write-note">Writing it down is optional. It stays on this page and isn't sent or saved anywhere.</p>
-          <div class="write-go">
-            <p>If that stopped you for a moment, that's worth following.</p>
-            <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied">to paste into the booking form, if you'd like to bring them.</span></p>
-        </div>
+        <details class="answer">
+          <summary>Write your answer</summary>
+          <textarea autocomplete="off" id="words" rows="1" maxlength="280" aria-labelledby="write-q" aria-describedby="write-note" placeholder="A few words, if you like."></textarea>
+          <p id="write-note">Your answer stays on this page. You can copy it into the booking form if you'd like to bring it along.</p>
+          <p class="write-copy" hidden><button type="button" id="copy">Copy my words</button> <span role="status" id="copied"></span></p>
+        </details>
       </div>
     </section>
 
     <section class="wrap section" id="approach">
-      <div class="approach-grid">
+      <div class="section-head">
+        <div><p class="eyebrow">How I coach</p>
+        <h2>What happens in a session?</h2></div>
         <div>
-          <p class="eyebrow">How I coach</p>
-          <h2>What happens in a session?</h2>
+          <p>You know your situation better than I do. I'll notice the word you keep coming back to, or the thing you mentioned in passing that probably mattered.</p>
           <p>I'm interested in the things you've ruled out for yourself, and how you came to the conclusion they weren't for you.</p>
-          <p>You might come along wondering whether you'd get a particular job. I'd be just as interested in whether you'd enjoy it.</p>
+        </div>
+      </div>
+      <div class="talk-grid">
+        <div>
+          <figure class="talk">
+            <p class="you"><b>You</b>Leaving would be daft. The pension's good, I know everyone and it's ten minutes from home.</p>
+            <p class="gap-line">Twenty minutes later</p>
+            <p class="you"><b>You</b>I mean, I look at jobs most Sundays. But everyone does that.</p>
+            <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
+            <figcaption>An illustration, not a client's story.</figcaption>
+          </figure>
+          <p class="quote">“I'll say what I notice. You get to decide what fits.”</p>
         </div>
         <ol class="flow">
-          <li><span aria-hidden="true">01</span><div><h3>What do you want more of?</h3><p>Think about the last time you really enjoyed a day at work. How much of your week do you get to spend doing that?</p></div></li>
-          <li><span aria-hidden="true">02</span><div><h3>What's making you hesitate?</h3><p>You meet most of the criteria for a job you like. Unfortunately, you've become particularly interested in the two you don't. How much do those two matter?</p></div></li>
-          <li><span aria-hidden="true">03</span><div><h3>What could you find out?</h3><p>We could work out what to ask someone doing the job, or rehearse that conversation you've already had with your manager several times. Admittedly, only in the car on the way home.</p></div></li>
+          <li><span aria-hidden="true">01</span><div><h3>Work out what matters today.</h3><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></div></li>
+          <li><span aria-hidden="true">02</span><div><h3>Look at what's in the way.</h3><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></div></li>
+          <li><span aria-hidden="true">03</span><div><h3>Decide what to do with it.</h3><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></div></li>
         </ol>
       </div>
     </section>
@@ -420,7 +441,7 @@
           <article class="offer featured">
             <h3>Career Coaching Session</h3>
             <div class="price">£125<small>60 minutes · Zoom or in Chorley</small></div>
-            <p>Bring a career decision, a conversation you are putting off or a move you want to explore. In 60 minutes on Zoom or in Chorley, we can examine your assumptions and circumstances and work through what you want to do next. You can book with or without a GAP Profile result.</p>
+            <p>Bring one decision, a conversation you're putting off or a nagging sense that something needs to change. We'll work out what you want to leave with and what you could try next.</p>
             <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
             <p class="offer-note">Not ready to book? <a href="mailto:joe@joemarkland.co.uk?subject=Question%20before%20booking">Email me a couple of lines about where you are</a>. There's no charge for asking.</p>
           </article>
@@ -498,7 +519,7 @@
             <summary>Do I actually need a coach?</summary>
             <p>You might not. If you just want information about a role or help with the layout of your CV, a careers adviser is a good place to start. The <a href="https://nationalcareers.service.gov.uk/">National Careers Service</a> is free in England. To find out what the work is really like, talk to someone who does it.</p>
             <p>If this is affecting your health, start with your GP. Coaching doesn't provide mental health treatment.</p>
-            <p>If you've got the information and you're still stuck, that's what I do.</p>
+            <p>If you've got the information and you're still going round in circles, that's something we can work through together.</p>
           </details>
           <details>
             <summary>I'm looking for support for my son or daughter.</summary>
