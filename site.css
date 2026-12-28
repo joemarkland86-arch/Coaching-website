@@ -24,7 +24,7 @@ html { scroll-padding-top: 76px; }
 .jm .about, .jm .try { --teal: #1d675e; }
 
 /* Buttons */
-.jm .btn { min-height: 52px; padding: 13px 26px; border-radius: 4px; transition: background-color .15s; }
+.jm .btn { min-height: 52px; padding: 13px 28px; border-radius: 99px; transition: background-color .15s; }
 
 /* Vertical rhythm */
 .jm .hero { padding-block: var(--space-section); }
