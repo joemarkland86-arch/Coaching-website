@@ -337,6 +337,10 @@
     .jm.home .write { background: none; text-align: center; padding-top: var(--space-section); }
     .jm.home .write .wrap { background: var(--deep); border-radius: var(--round); }
     .jm.home .write h2 { max-width: 860px; margin: 0 auto 12px; font-size: clamp(36px, 4.2vw, 60px); }
+    .jm.home .sell { display: grid; gap: 14px; border-top: 1px solid var(--line); padding: 24px 0 32px; }
+    .jm.home .sell p { color: var(--mid); margin: 0 0 10px; }
+    .jm.home .sell h3 { font-size: clamp(30px, 3.2vw, 46px); line-height: 1.08; color: var(--navy); margin: 0; }
+    .jm.home .sell .sell-last { font: italic clamp(25px, 2.3vw, 32px)/1.2 'Instrument Serif', Georgia, serif; color: var(--teal); margin: 16px 0 0; }
     .jm.home .write-sub { font: italic clamp(22px, 2.2vw, 30px)/1.3 'Instrument Serif', Georgia, serif; color: #dbe7e3; margin: 0 auto 30px; }
     .jm.home .answer { margin-inline: auto; }
     .jm.home .answer summary { margin-inline: auto; border: 1px solid var(--amber); border-radius: 99px; padding: 10px 26px; }
@@ -424,6 +428,7 @@
       .jm.home .write .wrap { width: min(1144px, 100% - 96px); padding: 64px 48px 56px; }
 
       /* Prices */
+      .jm.home .sell { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-column); padding: 32px 0 40px; }
       .jm.home .offers { gap: 24px; }
       .jm.home .offer { padding: 40px 44px; }
       .jm.home .price { font-size: 84px; }
@@ -626,6 +631,16 @@
           <div><p class="eyebrow">Coaching and prices</p>
           <h2>Start with one conversation.</h2></div>
           <p>You can book a single session and leave it there. If you decide you'd like three, the first one counts towards the price.</p>
+        </div>
+        <div class="sell">
+          <div>
+            <p>This is as close as I get to a hard sell.</p>
+            <h3>How long have you been thinking about this?</h3>
+          </div>
+          <div>
+            <p>If you'd known then that you'd still be thinking about it now, would it have been worth £125 to spend an hour talking it through and leave with a clearer idea of what to do next?</p>
+            <p class="sell-last">And what about this time next year?</p>
+          </div>
         </div>
         <div class="offers">
           <article class="offer featured">
