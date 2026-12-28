@@ -154,7 +154,6 @@
     }
 
     /* Shared pieces */
-    .jm .paper { background: var(--stone); }
     .jm .btn.line { background: transparent; color: var(--navy); }
     .jm .btn.line:hover { background: var(--navy); color: #fff; }
     .jm .closing h2 + p { font-size: 17px; margin-top: 10px; }
@@ -180,7 +179,6 @@
     }
     .jm .card details { border: 0; padding: 0 0 12px; }
     .jm .card summary { font-size: 16px; color: var(--teal); font-weight: 600; min-height: 44px; align-items: center; }
-    .jm .paper { --teal: #1d675e; }
     .jm .meet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px var(--space-column); }
     .jm .meet p { color: var(--mid); }
     .jm .meet h2 { margin: 0; }
@@ -283,6 +281,75 @@
       .jm .gap-grid { gap: 26px; }
       .jm .result { padding: 22px; }
     }
+    /* Homepage layout. Loaded before site.css, so .home gives these rules priority. */
+    .jm.home #questions .section { padding-top: 0; }
+    .jm.home .open-grid + .wrap { padding-bottom: var(--space-section); }
+    .jm.home #gap-profile { padding-top: 0; }
+    .jm.home .gap-grid { padding: 28px 22px; }
+    .jm.home .talk .joe p { margin: 0; }
+    .jm.home .quote { margin: 0; }
+    .jm.home .flow { margin-top: 24px; }
+    .jm.home .faq { gap: 0 var(--space-column); }
+    @media (max-width: 800px) {
+      .jm.home .faq > div + div details:first-child { border-top: 0; }
+      .jm.home .talk-grid { gap: 22px; }
+    }
+    @media (min-width: 801px) {
+      /* One twelve-part grid: wide column seven, narrow column five, thirds for sets of three */
+      .jm.home { --space-section: 56px; --space-major: 60px; --space-column: 48px; }
+      .jm.home :is(.open-grid, .section-head, .closing .wrap) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-column); }
+      .jm.home .section-head { align-items: end; margin-bottom: 36px; }
+      .jm.home .section-head > div:first-child:has(> .eyebrow) + * { padding-top: 0; align-self: end; margin-bottom: 6px; }
+
+      /* Opening: the photo stands on the line beneath it */
+      .jm.home .open-grid { align-items: end; padding-top: 40px; padding-bottom: 0; }
+      .jm.home .open-grid > div { padding-bottom: 44px; align-self: center; }
+      .jm.home h1 em { display: block; white-space: nowrap; }
+      .jm.home .open-grid h1 { max-width: none; font-size: clamp(38px, 4.3vw, 61px); }
+      .jm.home .arch { max-width: 440px; border-radius: 220px 220px 0 0; }
+
+      .jm.home .card { border-top: 2px solid var(--navy); padding-top: 20px; }
+      .jm.home .card details { padding-bottom: 0; }
+      .jm.home .card summary { justify-content: flex-start; gap: 10px; }
+      .jm.home .card summary::after { color: inherit; }
+
+      /* The one question that gets the room to itself */
+      .jm.home .write { text-align: center; }
+      .jm.home .write h2 { max-width: 880px; margin-inline: auto; }
+      .jm.home .answer { margin-inline: auto; }
+      .jm.home .answer summary { margin-inline: auto; }
+      .jm.home .answer textarea { text-align: center; }
+
+      .jm.home .talk-grid { grid-template: "words talk" auto "quote talk" 1fr / minmax(0, 5fr) minmax(0, 7fr); gap: 24px var(--space-column); }
+      .jm.home .talk-intro { grid-area: words; }
+      .jm.home .talk-intro p:not(.eyebrow) { color: var(--mid); }
+      .jm.home .quote { grid-area: quote; align-self: end; }
+      .jm.home .talk { grid-area: talk; padding: 40px 44px 30px; }
+      .jm.home .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-column); margin-top: 48px; }
+      .jm.home .flow li { display: block; border: 0; border-top: 1px solid var(--line); padding: 18px 0 0; }
+      .jm.home .flow li > span { display: block; margin-bottom: 6px; }
+
+      .jm.home .meet { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+      .jm.home .meet-text { display: grid; grid-template-columns: 1fr 1fr; gap: 16px var(--space-column); }
+      .jm.home .meet-text p { font-size: 16px; margin: 0; }
+      .jm.home .meet-text .meet-lead { grid-column: 1 / -1; font: 32px/1.2 'Instrument Serif', Georgia, serif; color: var(--ink); margin-bottom: 8px; }
+
+      .jm.home .offers { grid-template-columns: 1fr 1fr; gap: 0; }
+      .jm.home .offer { padding: 40px 44px; }
+      .jm.home .offer:not(.featured) { border-left: 0; }
+      .jm.home .after { gap: var(--space-column); margin-top: 32px; }
+
+      .jm.home .gap-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); padding: 48px 44px; }
+
+      .jm.home .faq-sec { padding-top: 0; }
+      .jm.home .faq { align-items: start; }
+      .jm.home .faq details:first-child { border-top: 1px solid var(--line); }
+    }
+    @media (min-width: 801px) and (max-width: 1000px) {
+      .jm.home .talk-grid, .jm.home .meet { display: block; }
+      .jm.home .talk, .jm.home .quote, .jm.home .meet-text { margin: 24px 0 0; }
+      .jm.home .flow { gap: 28px; }
+    }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
   <link rel="stylesheet" href="/navigation.css" />
@@ -315,7 +382,7 @@
     </div>
   </header>
 
-  <main class="jm" id="main">
+  <main class="jm home" id="main">
 
     <section class="opening">
       <div class="wrap open-grid">
@@ -335,7 +402,7 @@
       </ul></div>
     </section>
 
-    <section class="paper" id="questions">
+    <section id="questions">
       <div class="wrap section">
         <div class="section-head">
           <div><p class="eyebrow">Sound familiar?</p>
@@ -384,39 +451,35 @@
     </section>
 
     <section class="wrap section" id="approach">
-      <div class="section-head">
-        <div><p class="eyebrow">How I coach</p>
-        <h2>What happens in a session?</h2></div>
-        <div>
+      <div class="talk-grid">
+        <div class="talk-intro">
+          <p class="eyebrow">How I coach</p>
+          <h2>What happens in a session?</h2>
           <p>You know your situation better than I do. I'll notice the word you keep coming back to, or the thing you mentioned in passing that probably mattered.</p>
           <p>I'm interested in the things you've ruled out for yourself, and how you came to the conclusion they weren't for you.</p>
         </div>
+        <figure class="talk">
+          <p class="you"><b>You</b>Leaving would be daft. The pension's good, I know everyone and it's ten minutes from home.</p>
+          <p class="gap-line">Twenty minutes later</p>
+          <p class="you"><b>You</b>I mean, I look at jobs most Sundays. But everyone does that.</p>
+          <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
+          <figcaption>An illustration, not a client's story.</figcaption>
+        </figure>
+        <p class="quote">“I'll say what I notice. You get to decide what fits.”</p>
       </div>
-      <div class="talk-grid">
-        <div>
-          <figure class="talk">
-            <p class="you"><b>You</b>Leaving would be daft. The pension's good, I know everyone and it's ten minutes from home.</p>
-            <p class="gap-line">Twenty minutes later</p>
-            <p class="you"><b>You</b>I mean, I look at jobs most Sundays. But everyone does that.</p>
-            <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
-            <figcaption>An illustration, not a client's story.</figcaption>
-          </figure>
-          <p class="quote">“I'll say what I notice. You get to decide what fits.”</p>
-        </div>
-        <ol class="flow">
-          <li><span aria-hidden="true">01</span><div><h3>Work out what matters today.</h3><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></div></li>
-          <li><span aria-hidden="true">02</span><div><h3>Look at what's in the way.</h3><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></div></li>
-          <li><span aria-hidden="true">03</span><div><h3>Decide what to do with it.</h3><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></div></li>
-        </ol>
-      </div>
+      <ol class="flow">
+        <li><span aria-hidden="true">01</span><div><h3>Work out what matters today.</h3><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></div></li>
+        <li><span aria-hidden="true">02</span><div><h3>Look at what's in the way.</h3><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></div></li>
+        <li><span aria-hidden="true">03</span><div><h3>Decide what to do with it.</h3><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></div></li>
+      </ol>
     </section>
 
     <section class="stone"><div class="wrap section">
       <div class="meet">
         <div><p class="eyebrow">The person you'll be talking to</p>
         <h2>I'm Joe.<br /><em>Nice to meet you.</em></h2></div>
-        <div>
-          <p>I've spent much of my career helping other people work out what to do with theirs.</p>
+        <div class="meet-text">
+          <p class="meet-lead">I've spent much of my career helping other people work out what to do with theirs.</p>
           <p>My background is in university careers. I now work in graduate development, coaching people and designing and delivering workshops across the UK.</p>
           <p>I've always been interested in how what we believe about ourselves shapes the careers we end up having. What we go after, what we talk ourselves out of and what we never even consider.</p>
           <p>I also follow Manchester United, so I do understand sticking with something long after it stopped making you happy.</p>
@@ -456,8 +519,8 @@
       </div>
     </section>
 
-    <section class="stone" id="gap-profile"><div class="wrap section">
-      <div class="gap-grid">
+    <section class="wrap section" id="gap-profile">
+      <div class="gap-grid stone">
         <div>
           <p class="eyebrow">Free GAP Profile™</p>
           <h2>Know what you want to do but keep putting it off?</h2>
@@ -474,13 +537,11 @@
           <p class="reflection">Which gaps actually matter for the move you're considering?</p>
         </figure>
       </div>
-    </div></section>
+    </section>
 
     <section class="wrap section faq-sec" id="faq">
+      <h2>Before we talk.</h2>
       <div class="faq">
-        <div>
-          <h2>Before we talk.</h2>
-        </div>
         <div>
           <details>
             <summary>Do I need to know what I want to do?</summary>
@@ -499,6 +560,8 @@
             <summary>Can I bring an application or an interview question?</summary>
             <p>Yes. Bring the job advert or a question you struggled with. We can explore what you want the employer to understand about you and practise putting it into your own words.</p>
           </details>
+        </div>
+        <div>
           <details>
             <summary>Could I just talk this through with an AI?</summary>
             <p>I'm a big fan of AI and I'd encourage you to use it to help with your career. It's available at 2am and can help you make sense of what's going round in your head.</p>
