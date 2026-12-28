@@ -295,7 +295,10 @@
       .jm.home .talk-grid { gap: 22px; }
     }
     @media (min-width: 801px) {
-      .jm.home { --space-section: 64px; --space-major: 64px; --space-column: 56px; --round: 24px; --deep: #17514a; }
+      .jm.home { --space-section: 64px; --space-major: 64px; --space-column: 56px; --round: 24px; --deep: #17514a; --mid: #4a463f; }
+      .jm.home .wrap p.eyebrow { font: italic 24px/1.3 'Instrument Serif', Georgia, serif; letter-spacing: 0; text-transform: none; color: var(--teal); margin-bottom: 8px; }
+      .jm.home .wrap p.eyebrow::before { display: none; }
+      .jm.home :is(.card, .flow, .offer, .after, .result, .faq details) p:not(.ask, .offer-note, .result-line) { font-size: 17px; }
       .jm.home :is(.section-head, .closing .wrap) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-column); }
       .jm.home .section-head { align-items: end; margin-bottom: 36px; }
       .jm.home .section-head > div:first-child:has(> .eyebrow) + * { padding-top: 0; align-self: end; margin-bottom: 6px; }
@@ -305,8 +308,8 @@
       .jm.home .open-grid > div { align-self: center; padding: 60px 0; }
       .jm.home .open-grid h1 { max-width: none; font-size: clamp(40px, 4.7vw, 70px); }
       .jm.home h1 em { display: block; white-space: nowrap; color: #8bc7b6; }
-      .jm.home .opening :is(.eyebrow, .lead) { color: var(--sand); }
-      .jm.home .opening .eyebrow::before { background: var(--amber); }
+      .jm.home .opening .lead { color: var(--sand); }
+      .jm.home .opening .wrap p.eyebrow { color: var(--pale); }
       .jm.home .opening .under { color: var(--pale); }
       .jm.home .opening .under a:hover { color: var(--amber); }
       .jm.home .open-grid :focus-visible { outline-color: var(--amber); }
@@ -357,7 +360,7 @@
 
       .jm.home .meet { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
       .jm.home .meet-text { display: grid; grid-template-columns: 1fr 1fr; gap: 16px var(--space-column); }
-      .jm.home .meet-text p { font-size: 16px; margin: 0; }
+      .jm.home .meet-text p { font-size: 17px; margin: 0; }
       .jm.home .meet-text .meet-lead { grid-column: 1 / -1; font: clamp(30px, 2.9vw, 42px)/1.14 'Instrument Serif', Georgia, serif; color: var(--ink); margin-bottom: 12px; }
 
       .jm.home .offers { gap: 24px; }
