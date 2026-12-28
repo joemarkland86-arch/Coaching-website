@@ -288,6 +288,83 @@
   <link rel="stylesheet" href="/navigation.css" />
   <script defer src="/navigation.js"></script>
   <link rel="stylesheet" href="/site.css" />
+  <style>
+    /* Homepage desktop layout (December 2026): one calm page with room to breathe.
+       Loaded after site.css so it wins. Wording, colours and fonts are unchanged. Mobile is untouched. */
+    @media (min-width: 801px) {
+      .jm { --space-section: 84px; --mid: #4a463f; }
+
+      /* One sand page. Navy marks the two pauses; stone is kept only for the GAP Profile. */
+      .jm .paper, .jm section.stone:not(#gap-profile) { background: var(--sand); --teal: #237a70; }
+      /* Where two sand sections meet, a fine rule inside the column instead of a colour change */
+      .jm section.stone:not(#gap-profile) > .wrap, .jm #sessions > .wrap {
+        background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 96px) 1px no-repeat;
+      }
+
+      /* Section labels: quiet italic, not tracked capitals */
+      .jm .eyebrow { text-transform: none; letter-spacing: 0; font: italic 400 22px/1.3 'Instrument Serif', Georgia, serif; color: var(--teal); margin-bottom: 10px; }
+      .jm .eyebrow::before { display: none; }
+      .jm :is(.meet, .gap-grid) p.eyebrow { font-size: 22px; color: var(--teal); }
+
+      /* Heading, then its introduction underneath, then the content: reads top to bottom */
+      .jm :is(#questions, #approach, #sessions) .section-head { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 780px; margin-bottom: 56px; }
+      .jm :is(#questions, #approach, #sessions) .section-head > div + * { padding-top: 0; margin-top: 24px; }
+      .jm :is(#questions, #approach, #sessions) .section-head p:not(.eyebrow) { font-size: 20px; line-height: 1.6; color: var(--ink); max-width: 640px; }
+      .jm h2 { font-size: clamp(44px, 4vw, 58px); }
+
+      /* Opening */
+      .jm .open-grid { padding-top: 80px; padding-bottom: 80px; gap: 96px; }
+      .jm .opening h1 { font-size: clamp(56px, 5.2vw, 76px); }
+      .jm .opening .lead { font-size: 20px; }
+      .jm .strip { padding: 22px 0 26px; }
+
+      /* Three situations */
+      .jm .cards { gap: 56px; }
+      .jm .card { padding-top: 30px; }
+      .jm .card h3 { font-size: 28px; }
+      .jm .card > p { font-size: 17px; }
+
+      /* The year-from-now question: a centred pause */
+      .jm #write > .wrap { padding-block: 112px; text-align: center; }
+      .jm .write h2 { font-size: clamp(46px, 4.4vw, 64px); max-width: 980px; margin: 0 auto 40px; }
+      .jm .answer { margin: 0 auto; }
+      .jm .answer summary { margin: 0 auto; font-size: 18px; }
+      .jm .write textarea { text-align: center; }
+
+      /* How I coach */
+      .jm #approach .talk-grid { gap: 80px; }
+      .jm .talk { padding: 40px 44px 30px; }
+      .jm .flow h3 { font-size: 31px; }
+      .jm .flow p { font-size: 17px; }
+      .jm .flow li { padding: 28px 0; }
+
+      /* Meet Joe: heading stays in view while the text scrolls past */
+      .jm .meet { gap: 32px 96px; }
+      .jm .meet > div:first-child { position: sticky; top: 130px; align-self: start; }
+      .jm .meet p { font-size: 18px; max-width: 600px; }
+
+      /* Prices */
+      .jm .offers { gap: 32px; }
+      .jm .offer { padding: 48px 52px; }
+      .jm .offer p { font-size: 17px; }
+      .jm .after { margin-top: 72px; padding-top: 44px; border-top: 1px solid var(--line); gap: 8px 48px; }
+      .jm .after p { font-size: 17px; }
+
+      /* GAP Profile */
+      .jm .gap-grid { gap: 96px; }
+      .jm .gap-grid > div p:not(.eyebrow) { font-size: 18px; }
+
+      /* Questions before booking */
+      .jm .faq { gap: 96px; }
+      .jm .faq > div:first-child { position: sticky; top: 130px; align-self: start; }
+      .jm .faq summary { font-size: 18px; }
+      .jm .faq details p { font-size: 17px; }
+
+      /* Closing */
+      .jm .closing { padding-block: 104px; }
+      .jm .closing h2 { font-size: clamp(48px, 4.6vw, 66px); }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
