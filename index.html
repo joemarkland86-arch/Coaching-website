@@ -436,9 +436,9 @@
     @media (max-width: 599px) {
       .jm.home .open-grid { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 0 38px; }
       .jm.home .open-grid > div { padding: 30px 23px 0; }
-      .jm.home .intro { display: grid; grid-template-columns: clamp(72px, 25vw, 100px) minmax(0, 1fr); gap: 16px; align-items: start; margin-bottom: 16px; }
+      .jm.home .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(72px, 25vw, 100px); gap: 16px; align-items: start; margin: 30px 0 16px; }
       .jm.home .opening .intro .lead { margin: -5px 0 0; }
-      .jm.home .portrait { width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; }
+      .jm.home .portrait { order: 1; width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; }
       .jm.home .opening .btn { margin-top: 4px; }
     }
     @media (min-width: 600px) {
