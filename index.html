@@ -428,7 +428,6 @@
       .jm.home .write .wrap { width: min(1144px, 100% - 96px); padding: 64px 48px 56px; }
 
       /* Prices */
-      .jm.home .sell { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-column); padding: 32px 0 40px; }
       .jm.home .offers { gap: 24px; }
       .jm.home .offer { padding: 40px 44px; }
       .jm.home .price { font-size: 84px; }
@@ -463,6 +462,22 @@
       .jm.home .open-grid > div { padding: 44px 0; }
       .jm.home h1 em { white-space: normal; }
       .jm.home .arch { min-height: 480px; }
+    }
+    @media (min-width: 1001px) {
+      /* Prices: the words read straight down the left, into the £125 card beside them */
+      .jm.home #sessions .section { display: grid; grid-template: "head card" auto "sell card" 1fr "three three" auto "after after" auto / minmax(0, 1fr) minmax(0, 1fr); column-gap: 72px; }
+      .jm.home #sessions .section-head { grid-area: head; display: block; margin: 0 0 28px; }
+      .jm.home #sessions .section-head > p { margin: 14px 0 0; }
+      .jm.home .sell { grid-area: sell; align-content: start; padding: 28px 0 0; }
+      .jm.home .offers { display: contents; }
+      .jm.home .offer.featured { grid-area: card; }
+      .jm.home .offer:not(.featured) { grid-area: three; display: grid; grid-template: auto 1fr / minmax(210px, 3fr) minmax(0, 5fr) minmax(286px, 4fr); column-gap: clamp(28px, 3.4vw, 48px); align-items: start; margin-top: 28px; padding: 34px 44px; }
+      .jm.home .offer:not(.featured) .price { display: block; font-size: 60px; margin: -8px 0 0; }
+      .jm.home .offer:not(.featured) .price small { display: block; margin-top: 8px; text-wrap: balance; }
+      .jm.home .offer:not(.featured) > p:not(.offer-note) { grid-area: 1 / 2 / 3 / 3; margin: 0; }
+      .jm.home .offer:not(.featured) .btn { grid-area: 1 / 3; justify-self: start; margin: 0; white-space: nowrap; }
+      .jm.home .offer:not(.featured) .offer-note { grid-area: 2 / 3; }
+      .jm.home .after { grid-area: after; }
     }
     @media (min-width: 801px) and (max-width: 1000px) {
       .jm.home .talk-grid, .jm.home .meet, .jm.home #questions .section { display: block; }
