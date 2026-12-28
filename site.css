@@ -23,6 +23,9 @@ html { scroll-padding-top: 76px; }
 /* Teal text needs to be darker on the stone band to reach 4.5:1 */
 .jm .about, .jm .try { --teal: #1d675e; }
 
+/* Buttons */
+.jm .btn { min-height: 52px; padding: 13px 28px; border-radius: 99px; transition: background-color .15s; }
+
 /* Vertical rhythm */
 .jm .hero { padding-block: var(--space-section); }
 .jm .page-head { padding-block: var(--space-section); }
@@ -77,6 +80,12 @@ html { scroll-padding-top: 76px; }
 
 /* Footer links: comfortable to tap */
 .site-footer a { min-height: 32px; line-height: 32px; }
+
+@media (min-width: 801px) {
+  .site-footer { padding-inline: 48px; }
+  .site-footer .inner > div:has(> :nth-child(12)) { flex: 1 1 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px 48px; }
+  .site-footer .inner > div:has(> :nth-child(12)) a { margin-right: 0; }
+}
 
 @media (max-width: 800px) {
   .jm { --space-section: 34px; --space-major: 40px; --space-head: 18px; --space-column: 16px; }
