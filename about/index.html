@@ -166,6 +166,17 @@
     .jm .closing .closing-lead { max-width: 520px; margin: 0 auto 24px; font-size: 18px; color: var(--sand); }
     .jm .closing .closing-terms { margin: 14px auto 20px; color: var(--sand); font-weight: 500; }
     .jm .closing .closing-terms ~ p { margin-top: 4px; }
+    .jm .last-day img { display: block; width: 100%; height: auto; border-radius: 14px; }
+    .jm .last-day figcaption { font-size: 15px; font-style: italic; color: var(--mid); margin: 12px 0 14px; text-wrap: balance; }
+    .jm .last-day p:last-child { margin-bottom: 0; }
+    .jm .last-day a { color: var(--teal); }
+    @media (min-width: 801px) {
+      /* The photo fills the space under the heading; the text runs alongside both */
+      .jm .split.why { grid-template-rows: auto 1fr; row-gap: 8px; }
+      .jm .why > :nth-child(2) { grid-column: 2; grid-row: 1 / 3; }
+      .jm .last-day { max-width: 400px; }
+    }
+    @media (max-width: 800px) { .jm .last-day { margin-top: 12px; } }
     /* Polish: price notes, arrow lists and quieter links (shared by every page) */
     .jm .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; line-height: 1.05; margin-bottom: 14px; }
     .jm .price small { margin-left: 0; line-height: 1.5; }
@@ -236,7 +247,7 @@
       </div>
     </div>
 
-    <section class="wrap section split">
+    <section class="wrap section split why">
       <div>
         <div class="eyebrow">Why I coach</div>
         <h2>How do we decide what we're capable of?</h2>
@@ -248,6 +259,12 @@
         <p>What do you actually want? Where have your ideas about what you're capable of come from? And how much of what you've ruled out have you ever really explored?</p>
         <p>It's also what led me to develop the <a href="https://gapprofile.co.uk/">GAP Profile</a>. I wanted to explore why someone can be perfectly capable of making a career move, genuinely want to make it and still find themselves in exactly the same position six months later.</p>
       </div>
+      <figure class="last-day">
+        <img src="/images/joe-markland-last-day.webp" width="1000" height="667" loading="lazy" alt="Joe Markland smiling and waving beside the University of Lancashire sign" />
+        <figcaption>My last day at the University of Lancashire, May 2026.</figcaption>
+        <p>The last email I opened before closing my laptop was from someone I'd worked with, telling me they'd got the job.</p>
+        <p>Couldn't have asked for a better one to finish on.</p>
+      </figure>
     </section>
 
     <section class="about section">
