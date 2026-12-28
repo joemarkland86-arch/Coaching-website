@@ -165,7 +165,6 @@
     .jm .opening .lead { max-width: 560px; font-size: 19px; }
     .jm .opening .btn { margin-top: 6px; }
     .jm .opening .under { font-size: 15px; color: var(--mid); margin: 14px 0 0; }
-    .jm .arch { width: 100%; max-width: 420px; height: auto; justify-self: end; border-radius: 210px 210px 0 0; display: block; }
     .jm .strip { list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 28px; border-top: 1px solid var(--line); padding: 16px 0 18px; }
     .jm .strip li { padding: 0; font-size: 15px; color: var(--mid); }
 
@@ -187,7 +186,6 @@
       .jm .open-grid, .jm .meet { grid-template-columns: minmax(0, 1fr); }
       .jm .open-grid { gap: 26px; padding-top: 26px; padding-bottom: 28px; }
       .jm .opening .lead { font-size: 17px; }
-      .jm .arch { justify-self: center; max-width: 250px; }
       .jm .card { padding: 20px 0 0; }
       .jm .card > p { margin-bottom: 6px; }
     }
@@ -293,6 +291,8 @@
     .jm.home .opening .wrap p.eyebrow { color: var(--pale); }
     .jm.home h1 em { color: #8bc7b6; }
     .jm.home .opening .lead { color: var(--sand); }
+    .jm.home .portrait { display: block; object-fit: cover; }
+    .jm.home .opening .intro .lead { margin-bottom: 14px; }
     .jm.home .opening .under { color: var(--pale); margin: 16px 0 0; }
     .jm.home .open-grid :focus-visible { outline-color: var(--amber); }
     .jm.home .gap-link { margin: 22px 0 0; padding-top: 18px; border-top: 1px solid rgba(207,208,217,.25); max-width: 420px; font-size: 15px; color: var(--pale); }
@@ -301,11 +301,6 @@
     .jm.home .gap-link > span { display: block; }
 
     /* Credentials */
-    .jm.home .creds { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--line); padding: 30px 0; }
-    .jm.home .creds li { display: flex; flex-direction: column; gap: 6px; padding: 0 32px; border-left: 1px solid var(--line); }
-    .jm.home .creds li:first-child { padding-left: 0; border-left: 0; }
-    .jm.home .creds strong { font: 400 clamp(28px, 2.6vw, 38px)/1.05 'Instrument Serif', Georgia, serif; color: var(--navy); }
-    .jm.home .creds span { font-size: 15px; line-height: 1.5; color: var(--mid); }
 
     /* Situations */
     .jm.home .card h3 { color: var(--navy); }
@@ -362,11 +357,6 @@
 
     @media (max-width: 800px) {
       .jm.home { --round: 20px; }
-      .jm.home .creds { grid-template-columns: minmax(0, 1fr); padding: 8px 0; }
-      .jm.home .creds li { display: grid; grid-template-columns: 112px 1fr; align-items: baseline; gap: 12px; padding: 14px 0; border-left: 0; border-top: 1px solid var(--line); }
-      .jm.home .creds li:first-child { border-top: 0; }
-      .jm.home .creds strong { font-size: 25px; }
-      .jm.home .creds span { font-size: 14px; }
       .jm.home #questions .section { padding-top: var(--space-section); }
       .jm.home .card .ask { font-size: 23px; }
       .jm.home .talk-grid { gap: 22px; }
@@ -392,7 +382,6 @@
       .jm.home .section-head { align-items: end; margin-bottom: 36px; }
       .jm.home .section-head > div:first-child:has(> .eyebrow) + * { padding-top: 0; align-self: end; margin-bottom: 6px; }
 
-      .jm.home .open-grid + .wrap { padding-bottom: 0; }
 
       /* Situations: heading stays put; each quote, explanation and question read as one block */
       .jm.home #questions .section { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-column); padding-top: var(--space-section); }
@@ -446,22 +435,23 @@
     /* Opening: photo on top on phones; beside the words from 600px */
     @media (max-width: 599px) {
       .jm.home .open-grid { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 0 38px; }
-      .jm.home .open-grid > div { order: 2; padding: 28px 23px 0; }
-      .jm.home .arch { order: 1; justify-self: stretch; width: 100%; max-width: none; height: clamp(210px, 58vw, 320px); object-fit: cover; object-position: 50% 26%; border-radius: 0 0 0 clamp(90px, 30vw, 150px); }
+      .jm.home .open-grid > div { padding: 30px 23px 0; }
+      .jm.home .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(72px, 25vw, 100px); gap: 16px; align-items: start; margin: 30px 0 16px; }
+      .jm.home .opening .intro .lead { margin: -5px 0 0; }
+      .jm.home .portrait { order: 1; margin-top: 28px; /* one line of text down */ width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; }
       .jm.home .opening .btn { margin-top: 4px; }
     }
     @media (min-width: 600px) {
-      .jm.home .open-grid { grid-template-columns: minmax(0, 57fr) minmax(0, 43fr); gap: 40px; align-items: stretch; padding: 0 0 0 max(48px, calc(50vw - 572px)); }
-      .jm.home .open-grid > div { align-self: center; padding: 60px 0; }
+      .jm.home .open-grid { display: block; padding: 0 max(48px, calc(50vw - 572px)); }
+      /* The portrait sits in the space to the right of the words */
+      .jm.home .open-grid > div { position: relative; padding: 56px calc(var(--portrait) + 40px) 56px 0; --portrait: clamp(230px, 25vw, 340px); }
+      .jm.home .portrait { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: var(--portrait); height: var(--portrait); border-radius: 24px; }
       .jm.home .open-grid h1 { max-width: none; font-size: clamp(40px, 4.7vw, 70px); }
       .jm.home h1 em { display: block; white-space: nowrap; }
-      .jm.home .arch { max-width: none; height: 100%; min-height: 560px; object-fit: cover; object-position: 50% 30%; border-radius: clamp(180px, 22vw, 400px) 0 0 0; }
     }
     @media (min-width: 600px) and (max-width: 800px) {
-      .jm.home .open-grid { padding-left: 23px; gap: 28px; }
-      .jm.home .open-grid > div { padding: 44px 0; }
+      .jm.home .open-grid { padding-inline: 23px; }
       .jm.home h1 em { white-space: normal; }
-      .jm.home .arch { min-height: 480px; }
     }
     @media (min-width: 1001px) {
       /* Prices: the words read straight down the left, into the £125 card beside them */
@@ -488,7 +478,6 @@
       .jm.home .meet-why { padding: 32px 0 0; margin-top: 32px; border-left: 0; border-top: 1px solid #cfc6b6; }
       .jm.home .flow { gap: 28px; }
       .jm.home .offer { padding: 32px 28px; }
-      .jm.home .creds li { padding: 0 20px; }
       .jm.home .gap-grid { grid-template: "text" "result" "action" / minmax(0, 1fr); }
       .jm.home .result { margin: 24px 0; }
     }
@@ -531,18 +520,16 @@
         <div>
           <p class="eyebrow">Career coaching · Chorley &amp; online</p>
           <h1>If you already know what you should be doing… <em>what's actually stopping you?</em></h1>
-          <p class="lead">I'm Joe. I've been helping people think through career decisions since 2013. You can come with two job offers and a spreadsheet, a promotion you're talking yourself out of, or just a feeling you can't do another year of this.</p>
+          <div class="intro">
+            <img class="portrait" src="/images/joe-markland.jpg" width="800" height="800" alt="Joe Markland, smiling, in a striped shirt against a plain green background" />
+            <p class="lead">I'm Joe. I'm qualified in both coaching and career guidance, and I've spent much of my career helping people work out what to do with theirs.</p>
+          </div>
+          <p class="lead">You can come with two job offers and a spreadsheet, a promotion you're talking yourself out of, or just a feeling you can't do another year of this.</p>
           <a class="btn amber" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
           <p class="under">60 minutes · £125 · Zoom or Chorley</p>
           <p class="gap-link"><a href="https://gapprofile.co.uk/">Try the free GAP Profile <span aria-hidden="true">→</span></a><span>About five minutes. No sign-up.</span></p>
         </div>
-        <img class="arch" src="/images/joe-markland.jpg" width="800" height="800" alt="Joe Markland, smiling, in a striped shirt against a plain green background" />
       </div>
-      <div class="wrap"><ul class="creds">
-        <li><strong>Since 2013</strong><span>Careers and professional development</span></li>
-        <li><strong>Level 6</strong><span>Career Guidance and Development</span></li>
-        <li><strong>Distinction</strong><span>Personal Performance Life Coaching Diploma, The Coaching Academy</span></li>
-      </ul></div>
     </section>
 
     <section id="questions">
@@ -613,8 +600,8 @@
         <div class="meet-who">
           <p class="eyebrow">The person you'll be talking to</p>
           <h2>I'm Joe.<br /><em>Nice to meet you.</em></h2>
-          <p>I've spent much of my career helping other people work out what to do with theirs.</p>
           <p>My background is in university careers. I now work in graduate development in the defence sector, coaching individuals and designing and delivering workshops across the UK.</p>
+          <p>I have a Level 6 qualification in Career Guidance and Development and a Personal Performance Life Coaching Diploma from The Coaching Academy.</p>
           <p>I also follow Manchester United, so I do understand sticking with something long after it stopped making you happy.</p>
           <p><a class="textlink" href="/about/">More about me <span aria-hidden="true">→</span></a></p>
         </div>
