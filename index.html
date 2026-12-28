@@ -436,10 +436,11 @@
     @media (max-width: 599px) {
       .jm.home .open-grid { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 0 38px; }
       .jm.home .open-grid > div { padding: 30px 23px 0; }
-      .jm.home .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(72px, 25vw, 100px); gap: 16px; align-items: start; margin: 30px 0 16px; }
-      .jm.home .opening .intro .lead { margin: -5px 0 0; }
-      .jm.home .portrait { order: 1; margin-top: 28px; /* one line of text down */ width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; }
+      .jm.home .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(84px, 28vw, 116px); gap: 16px; align-items: center; margin: 25px 0 16px; }
+      .jm.home .opening .intro .lead { margin: 0; }
+      .jm.home .portrait { order: 1; width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; }
       .jm.home .opening .btn { margin-top: 4px; }
+      .jm.home .opening .under { margin-top: 10px; }
     }
     @media (min-width: 600px) {
       .jm.home .open-grid { display: block; padding: 0 max(48px, calc(50vw - 572px)); }
