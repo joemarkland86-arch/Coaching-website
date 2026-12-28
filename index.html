@@ -191,7 +191,6 @@
 
     /* Coaching approach and booking steps */
     .jm .stone { background: var(--stone); --teal: #1d675e; }
-    .jm .write h2 { max-width: 900px; margin-bottom: 26px; }
     .jm .talk-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: var(--space-column); align-items: center; }
     .jm .talk { background: #fffaf2; border: 1px solid var(--line); padding: 30px 32px 22px; }
     .jm .talk b { display: block; font: 600 14px/1.4 'DM Sans', sans-serif; color: var(--mid); margin-bottom: 2px; }
@@ -268,7 +267,7 @@
     /* Homepage. Loaded before site.css, so .home gives these rules priority.
        Identity (colours, labels, panels, bubbles, rounding) is the same on every screen.
        Only the column layouts change with width. */
-    .jm.home { --round: 24px; --deep: #17514a; --mint: #d9e7e0; --mid: #4a463f; }
+    .jm.home { --round: 24px; --deep: #123f39; --mint: #d9e7e0; --mid: #4a463f; }
     .jm.home .wrap p.eyebrow { font: italic 22px/1.3 'Instrument Serif', Georgia, serif; letter-spacing: 0; text-transform: none; color: var(--teal); margin-bottom: 8px; }
     .jm.home .wrap p.eyebrow::before { display: none; }
 
@@ -315,12 +314,12 @@
     .jm.home .meet-why p:not(.eyebrow) { font-size: 18px; color: var(--ink); }
 
     /* The hard sell, with the room to itself */
-    .jm.home .write { background: none; text-align: center; padding-top: var(--space-section); }
-    .jm.home .write .wrap { background: var(--deep); border-radius: var(--round); }
-    .jm.home .write h2 { max-width: 860px; margin: 0 auto; text-wrap: balance; font-size: clamp(36px, 4.2vw, 60px); }
-    .jm.home .sell-intro { font-size: 15px; color: #dbe7e3; margin: 0 auto 14px; }
-    .jm.home .sell-body { max-width: 620px; font-size: 19px; line-height: 1.65; color: #eef3f1; margin: 18px auto 0; text-wrap: pretty; }
-    .jm.home .sell-next { font: italic clamp(24px, 2.4vw, 34px)/1.25 'Instrument Serif', Georgia, serif; color: var(--sand); margin: 34px auto 0; text-wrap: balance; }
+    .jm.home .write { background: var(--deep); }
+    .jm.home .write .wrap { display: grid; gap: 22px; }
+    .jm.home .sell-intro { font: italic 23px/1.2 'Instrument Serif', Georgia, serif; color: #a9d3c6; margin: 0 0 16px; }
+    .jm.home .write h2 { font-size: clamp(46px, 6.3vw, 90px); line-height: .98; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+    .jm.home .sell-body { font-size: 18px; line-height: 1.6; color: #dbe7e3; margin: 0; }
+    .jm.home .sell-next { font: italic clamp(31px, 3.3vw, 46px)/1.08 'Instrument Serif', Georgia, serif; color: #f2b53c; border-top: 1px solid rgba(219,231,227,.28); padding-top: 22px; margin: 22px 0 0; text-wrap: balance; }
 
     /* Prices */
     .jm.home .offer { border-radius: var(--round); }
@@ -346,10 +345,7 @@
       .jm.home .talk .joe p { padding: 12px 18px 15px; font-size: 23px; }
       .jm.home .flow-intro { margin-top: 30px; }
       .jm.home .meet-why { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--line); }
-      .jm.home .write .wrap { margin: 0 16px; padding: 40px 20px 34px; }
-      .jm.home .write h2 { font-size: 34px; }
-      .jm.home .sell-body { font-size: 17px; }
-      .jm.home .sell-next { margin-top: 26px; }
+      .jm.home .write .wrap { padding-block: 44px; }
       .jm.home .gap-grid { padding: 30px 20px; }
       .jm.home .result { padding: 22px; margin: 4px 0 24px; }
       .jm.home .faq > div + div details:first-child { border-top: 0; }
@@ -394,7 +390,8 @@
       .jm.home .meet-why p:not(.eyebrow) { max-width: 620px; }
 
       /* The question */
-      .jm.home .write .wrap { width: min(1144px, 100% - 96px); padding: 64px 48px 56px; }
+      .jm.home .write .wrap { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-column); align-items: end; padding-block: 72px; }
+      .jm.home .sell-body { font-size: 20px; }
 
       /* Prices */
       .jm.home .offers { gap: 24px; }
@@ -581,10 +578,14 @@
 
     <section class="dark write" id="write" aria-labelledby="write-q">
       <div class="wrap section">
-        <p class="sell-intro">Right, here's the hard sell.</p>
-        <h2 id="write-q">How long have you been thinking about this?</h2>
-        <p class="sell-body">If you'd known then that you'd still be thinking about it now, would you have paid £125 for an hour to help you work out what to do next?</p>
-        <p class="sell-next">And what about this time next year?</p>
+        <div>
+          <p class="sell-intro">Right, here's the hard sell.</p>
+          <h2 id="write-q">How long have you been thinking about this?</h2>
+        </div>
+        <div>
+          <p class="sell-body">If you'd known then that you'd still be thinking about it now, would you have paid £125 for an hour to help you work out what to do next?</p>
+          <p class="sell-next">And what about this time next year?</p>
+        </div>
       </div>
     </section>
 
