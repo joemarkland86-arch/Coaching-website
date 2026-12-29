@@ -340,6 +340,11 @@
     .jm.home .sell-next { font: italic clamp(31px, 3.3vw, 46px)/1.08 'Instrument Serif', Georgia, serif; color: #f2b53c; border-top: 1px solid rgba(219,231,227,.28); padding-top: 22px; margin: 22px 0 0; text-wrap: balance; }
 
     /* Prices */
+    .jm.home .enquiry-options { border-top: 1px solid #ffffff40; margin-top: 24px; padding-top: 20px; }
+    .jm.home .enquiry-options h4 { margin: 0; font: 400 27px/1.2 'Instrument Serif', Georgia, serif; }
+    .jm.home .offer .enquiry-options p { margin: 6px 0 8px; }
+    .jm.home .enquiry-options a { display: block; width: fit-content; max-width: 100%; padding: 10px 0; font-weight: 600; line-height: 1.5; }
+    .jm.home .enquiry-options small { display: block; color: var(--pale); font-size: 14px; line-height: 1.5; }
     .jm.home .offer { border-radius: var(--round); }
     .jm.home .offer p + p:not(.offer-note) { margin-top: -8px; }
 
@@ -633,7 +638,13 @@
             <p>Bring one decision, a conversation you're putting off or a nagging sense that something needs to change.</p>
             <p>We'll work out what you want to leave with. That might be knowing what to ask your manager, how to explore a different career without handing your notice in, or whether you actually want the promotion you've spent months working towards.</p>
             <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session">See available times <span aria-hidden="true">→</span></a>
-            <p class="offer-note">Want to ask me something first?<br /><a href="mailto:joe@joemarkland.co.uk?subject=Coaching%20Enquiry">Email me</a> or <a href="https://calendly.com/joemarkland86/free-15-minute-career-coaching-chat">book a free 15-minute Zoom call</a>.</p>
+            <div class="enquiry-options">
+              <h4>Before you spend £125…</h4>
+              <p>You might quite reasonably want to speak to me first.</p>
+              <a href="https://calendly.com/joemarkland86/free-15-minute-career-coaching-chat">Book a free 15-minute chat <span aria-hidden="true">→</span></a>
+              <a href="mailto:joe@joemarkland.co.uk?subject=Coaching%20Enquiry&amp;body=Hi%20Joe%2C%0D%0A%0D%0AI%27m%20interested%20in%20exploring%20coaching.%0D%0A%0D%0AWhat%27s%20prompted%20me%20to%20get%20in%20touch%3A%0D%0A%0D%0A%0D%0AWhat%20I%27d%20like%20to%20be%20different%3A%0D%0A%0D%0A%0D%0AAnything%20I%27d%20like%20to%20ask%20you%3A%0D%0A%0D%0A%0D%0AThanks%2C%0D%0A" aria-describedby="email-prompts">Or send me an email <span aria-hidden="true">→</span></a>
+              <small id="email-prompts">I've put three optional prompts in the email in case you're wondering where to start.</small>
+            </div>
           </article>
           <article class="offer">
             <h3>Three coaching sessions</h3>
