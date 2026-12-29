@@ -197,8 +197,6 @@
     .jm .talk .you { font-size: 18px; line-height: 1.5; margin: 0; }
     .jm .talk .gap-line { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--mid); margin: 18px 0; }
     .jm .talk .gap-line::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
-    .jm .talk .joe { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: center; margin: 24px 0 20px; }
-    .jm .talk .joe img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
     .jm .talk .joe p { font: clamp(28px, 2.7vw, 38px)/1.12 'Instrument Serif', Georgia, serif; color: var(--navy); margin: 0; }
     .jm .talk figcaption { font-size: 14px; color: var(--mid); }
     .jm .flow { list-style: none; }
@@ -212,8 +210,6 @@
     @media (max-width: 800px) {
       .jm .talk-grid, .jm .after { grid-template-columns: minmax(0, 1fr); }
       .jm .talk { padding: 22px 20px 18px; }
-      .jm .talk .joe { grid-template-columns: 52px 1fr; gap: 14px; }
-      .jm .talk .joe img { width: 52px; height: 52px; }
       .jm .after { gap: 10px; }
       .book-bar:not([hidden]) { position: fixed; inset: auto 0 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fffaf2; border-top: 1px solid #d9d2c6; padding: 10px 23px calc(10px + env(safe-area-inset-bottom)); font: 500 15px 'DM Sans', sans-serif; color: #2c2a25; }
       .book-bar .btn { background: #e9a319; color: #1a1f3d; font-weight: 600; text-decoration: none; padding: 12px 18px; }
@@ -256,7 +252,7 @@
       .jm .talk-grid, .jm .offers, .jm .after, .jm .gap-grid { grid-template-columns: minmax(0, 1fr); }
       .jm .quote { font-size: 26px; margin-top: 22px; padding-left: 18px; }
       .jm .flow { margin-top: 6px; }
-      .jm .flow li { padding: 17px 0; grid-template-columns: 25px 1fr; gap: 10px; }
+      .jm .flow li { align-items: baseline; padding: 7px 0; grid-template-columns: 25px 1fr; gap: 10px; }
       .jm .flow h3 { font-size: 25px; }
       .jm .offer { padding: 28px 22px; }
       .jm .price { font-size: 52px; }
@@ -295,7 +291,7 @@
     /* How I coach: the conversation drawn as messages */
     .jm.home .talk-intro p:not(.eyebrow) { color: var(--mid); }
     .jm.home .quote { margin: 0; }
-    .jm.home .talk { background: var(--stone); border: 0; border-radius: var(--round); padding: 36px 36px 24px; }
+    .jm.home .talk { background: var(--stone); border: 0; border-radius: var(--round); padding: 28px 30px 16px; }
     .jm.home .talk-booking { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 24px; text-align: center; }
     .jm.home .talk-booking h3 { font-size: clamp(28px, 3vw, 36px); margin-bottom: 18px; text-wrap: balance; }
     .jm.home .talk-booking .btn { padding-inline: clamp(12px, 4vw, 28px); justify-content: center; }
@@ -304,12 +300,25 @@
     .jm.home .talk .you { width: fit-content; max-width: 82%; background: #fffaf2; border-radius: 20px 20px 20px 4px; padding: 14px 22px 16px; }
     .jm.home .talk .gap-line { justify-content: center; margin: 16px 0; }
     .jm.home .talk .gap-line::before { content: ''; flex: 1; border-top: 1px solid var(--line); }
-    .jm.home .talk .joe { grid-template-columns: auto 64px; justify-content: end; align-items: end; gap: 14px; margin: 18px 0; }
-    .jm.home .talk .joe img { order: 1; }
-    .jm.home .talk .joe p { background: var(--navy); color: #fff; border-radius: 20px 20px 4px 20px; padding: 16px 26px 20px; max-width: 360px; margin: 0; font-size: clamp(25px, 2.4vw, 34px); }
+    .jm.home .talk .joe { display: flex; justify-content: flex-end; margin: 14px 0; }
+    .jm.home .talk .joe p { background: var(--navy); color: #fff; border-radius: 20px 20px 4px 20px; padding: 13px 21px 16px; max-width: min(92%, 420px); margin: 0; font-size: clamp(25px, 2.1vw, 30px); }
     .jm.home .talk .joe b { color: var(--pale); }
+    .jm.home .talk-more, .jm.home .flow details { border: 0; padding: 0; }
+    .jm.home .talk-more summary {
+      justify-content: center; align-items: center; gap: 8px; min-height: 46px;
+      padding: 10px 0; color: var(--navy); font-size: 16px; font-weight: 600;
+    }
+    .jm.home .talk-more summary::after { content: '↓'; color: inherit; }
+    .jm.home .talk-more[open] summary::after { content: '↑'; }
+    .jm.home .talk-more[open] summary { margin-bottom: 12px; }
+    .jm.home .talk-more[open] .continue, .jm.home .talk-more:not([open]) .collapse { display: none; }
+    .jm.home .flow summary { gap: 12px; align-items: center; padding: 6px 0; min-height: 44px; }
+    .jm.home .flow summary::after { color: var(--teal); }
+    .jm.home .flow summary h3 { margin: 0; }
+    .jm.home .flow details p { margin: 8px 0 0; }
+    .jm.home #approach summary:hover { text-decoration: underline; text-underline-offset: 4px; }
     .jm.home .flow-intro { color: var(--mid); margin: 48px 0 0; max-width: 620px; }
-    .jm.home .flow { margin-top: 24px; }
+    .jm.home .flow { margin-top: 14px; }
 
     /* Meet Joe, and why he coaches */
     .jm.home .meet { gap: 0; }
@@ -344,12 +353,10 @@
       .jm.home #questions .section { padding-top: var(--space-section); }
       .jm.home .card .ask { font-size: 23px; }
       .jm.home .talk-grid { gap: 22px; }
-      .jm.home .talk { padding: 20px 14px 16px; }
+      .jm.home .talk { padding: 20px 14px 10px; }
       .jm.home .talk .you { max-width: 94%; padding: 12px 16px 14px; font-size: 16px; }
-      .jm.home .talk .joe { grid-template-columns: auto 46px; gap: 10px; }
-      .jm.home .talk .joe img { width: 46px; height: 46px; }
       .jm.home .talk .joe p { padding: 12px 18px 15px; font-size: 23px; }
-      .jm.home .flow-intro { margin-top: 30px; }
+      .jm.home .flow-intro { margin-top: 22px; }
       .jm.home .meet-why { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--line); }
       .jm.home .write .wrap { padding-block: 44px; }
       .jm.home .gap-grid { padding: 30px 20px; }
@@ -383,10 +390,10 @@
       .jm.home .talk-intro { grid-area: words; }
       .jm.home .quote { grid-area: quote; align-self: start; font-size: 32px; }
       .jm.home .talk { grid-area: talk; align-self: start; }
-      .jm.home .flow-intro { margin-top: 64px; }
-      .jm.home .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-column); margin-top: 28px; }
+      .jm.home .flow-intro { margin-top: 36px; }
+      .jm.home .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-column); margin-top: 16px; }
       .jm.home .flow li { display: block; border: 0; padding: 0; }
-      .jm.home .flow li > span { display: block; font-size: 64px; line-height: 1; margin-bottom: 10px; }
+      .jm.home .flow li > span { display: block; font-size: 42px; line-height: 1; margin-bottom: 4px; }
 
       /* Meet Joe | Why I coach */
       .jm.home .meet { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
@@ -549,27 +556,30 @@
           <p class="you"><b>You</b>I can't really see myself leaving. The pension's good, I know everyone and it's ten minutes from home.</p>
           <p class="gap-line">Twenty minutes later</p>
           <p class="you"><b>You</b>I mean, I look at jobs most Sundays. But everyone does that.</p>
-          <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
+          <div class="joe"><p><b>Joe</b>What are you hoping to find on a Sunday?</p></div>
           <p class="you"><b>You</b>A team leader job, I suppose. Which is daft, because there's one going here.</p>
-          <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>When you say ‘daft’, what do you notice?</p></div>
-          <p class="you"><b>You</b>That I'd apply if it was at any other company. I just don't think my manager sees me as a team leader.</p>
-          <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>And what do you see?</p></div>
-          <p class="you"><b>You</b>Honestly? A good team leader.</p>
-          <div class="joe"><img src="/images/joe-markland.jpg" width="800" height="800" alt="" /><p><b>Joe</b>So you see a good team leader, and you don't think your manager does. What do you make of that?</p></div>
-          <p class="you"><b>You</b>…Well, how would they know? I've been waiting for them to ask me. I've never told them I want the job.</p>
-          <div class="talk-booking">
-            <h3>Do you look at jobs on a Sunday too?</h3>
-            <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session" aria-describedby="talk-price">Book a first conversation <span aria-hidden="true">→</span></a>
-            <p id="talk-price">60 minutes · £125 · Zoom or Chorley</p>
-          </div>
+          <div class="joe"><p><b>Joe</b>When you say ‘daft’, what do you notice?</p></div>
+          <details class="talk-more">
+            <summary><span class="continue">Continue the conversation</span><span class="collapse">Show less</span></summary>
+            <p class="you"><b>You</b>That I'd apply if it was at any other company. I just don't think my manager sees me as a team leader.</p>
+            <div class="joe"><p><b>Joe</b>And what do you see?</p></div>
+            <p class="you"><b>You</b>Honestly? A good team leader.</p>
+            <div class="joe"><p><b>Joe</b>So you see a good team leader, and you don't think your manager does. What do you make of that?</p></div>
+            <p class="you"><b>You</b>…Well, how would they know? I've been waiting for them to ask me. I've never told them I want the job.</p>
+            <div class="talk-booking">
+              <h3>Do you look at jobs on a Sunday too?</h3>
+              <a class="btn" href="https://calendly.com/joemarkland86/career-coaching-session" aria-describedby="talk-price">Book a first conversation <span aria-hidden="true">→</span></a>
+              <p id="talk-price">60 minutes · £125 · Zoom or Chorley</p>
+            </div>
+          </details>
         </figure>
         <p class="quote">“I'll say what I notice. You get to decide what fits.”</p>
       </div>
       <p class="flow-intro">Every conversation is different, but these are usually the things we'll work through.</p>
       <ol class="flow">
-        <li><span aria-hidden="true">01</span><div><h3>Work out what matters today.</h3><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></div></li>
-        <li><span aria-hidden="true">02</span><div><h3>Look at what's in the way.</h3><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></div></li>
-        <li><span aria-hidden="true">03</span><div><h3>Decide what to do with it.</h3><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></div></li>
+        <li><span aria-hidden="true">01</span><details><summary><h3>Work out what matters today.</h3></summary><p>You might have spent the last six months wondering whether to leave your job. What would be useful to have worked out by the end of the next hour?</p></details></li>
+        <li><span aria-hidden="true">02</span><details><summary><h3>Look at what's in the way.</h3></summary><p>If you've ruled something out because you'd have to start again at the bottom, I'd be interested in how you came to that conclusion. You might be right. Have you had chance to find out?</p></details></li>
+        <li><span aria-hidden="true">03</span><details><summary><h3>Decide what to do with it.</h3></summary><p>That might mean speaking to somebody already doing the job, rehearsing a conversation with your manager or deciding that actually, you're quite happy where you are.</p></details></li>
       </ol>
     </section>
 
@@ -744,7 +754,7 @@
     es.forEach(e => e.isIntersecting ? hide.add(e.target) : hide.delete(e.target));
     bar.hidden = hide.size > 0;
   });
-  document.querySelectorAll('.opening .btn, .write, #sessions, .closing, .site-footer').forEach(el => watch.observe(el));
+  document.querySelectorAll('.opening .btn, .talk-booking, .write, #sessions, .closing, .site-footer').forEach(el => watch.observe(el));
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6ced955da76b4a9d8569de9f90bb3498"}'></script><!-- End Cloudflare Web Analytics -->
