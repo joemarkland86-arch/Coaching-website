@@ -464,6 +464,10 @@
       .jm.home .result { margin: 24px 0; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    .jm .also { border-top: 1px solid var(--line); padding-top: 22px; }
+    .jm .also ul { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); column-gap: 32px; }
+    .jm .also li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 17px; line-height: 1.45; }
+    .jm .also p { color: var(--mid); font-size: 17px; }
   </style>
   <link rel="stylesheet" href="/navigation.css" />
   <script defer src="/navigation.js"></script>
@@ -547,6 +551,18 @@
               <p class="ask">When did you last feel stretched in a way you enjoyed?</p>
             </details>
           </article>
+          <div class="also">
+            <h3>Or it might be one of these</h3>
+            <ul>
+              <li>I'm busy all the time but don't feel like I'm developing.</li>
+              <li>I want to be taken more seriously.</li>
+              <li>I struggle to speak up around more senior people.</li>
+              <li>I've got a difficult conversation coming up.</li>
+              <li>Have I left it too late?</li>
+              <li>I've worked towards this job for years. Is&nbsp;this&nbsp;it?</li>
+            </ul>
+            <p>A bit of everything? That's fine too.</p>
+          </div>
         </div>
       </div>
     </section>
